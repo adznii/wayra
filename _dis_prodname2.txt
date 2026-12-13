@@ -1,0 +1,40 @@
+﻿==== VA 0x1405c2fe6 file 0x5c23e6
+  0x1405c2fe6: call     0x1400010c0
+  0x1405c2feb: mov      ecx, 0x2c8
+  0x1405c2ff0: mov      edx, 8
+  0x1405c2ff5: call     0x140001080
+  0x1405c2ffa: test     rax, rax
+  0x1405c2ffd: mov      qword ptr [rbp + 0x1f18], r12
+  0x1405c3004: je       0x1406302cb
+  0x1405c300a: mov      qword ptr [rbp + 0x1f58], rax
+  0x1405c3011: call     0x1400010c0
+  0x1405c3016: mov      ecx, 4
+  0x1405c301b: mov      edx, 1
+  0x1405c3020: call     0x140001080
+  0x1405c3025: test     rax, rax
+  0x1405c3028: je       0x140638af3
+  0x1405c302e: mov      qword ptr [rbp + 0x3d60], rax
+  0x1405c3035: mov      dword ptr [rax], 0x6e69616d
+  0x1405c303b: lea      rdx, [rip + 0x851312]
+  0x1405c3042: lea      rcx, [rbp + 0x930]
+  0x1405c3049: mov      r8d, 0xa
+  0x1405c304f: call     0x140cfcf40
+  0x1405c3054: nop      
+  0x1405c3055: mov      qword ptr [rbp + 0x1e40], rbx
+  0x1405c305c: mov      rbx, qword ptr [rbp + 0x930]
+  0x1405c3063: mov      r14, qword ptr [rbp + 0x938]
+  0x1405c306a: movups   xmm0, xmmword ptr [rbp + 0x940]
+  0x1405c3071: movaps   xmmword ptr [rbp + 0x1f70], xmm0
+  0x1405c3078: call     0x1400010c0
+  0x1405c307d: mov      ecx, 9
+  0x1405c3082: mov      edx, 1
+  0x1405c3087: call     0x140001080
+  0x1405c308c: test     rax, rax
+  0x1405c308f: je       0x140638b08
+  0x1405c3095: mov      qword ptr [rax], rsi
+  0x1405c3098: mov      byte ptr [rax + 8], 0x33
+  0x1405c309c: mov      rcx, qword ptr [rbp + 0x1fb0]
+  0x1405c30a3: mov      qword ptr [rbp + 0x970], rcx
+  0x1405c30aa: movaps   xmm0, xmmword ptr [rbp + 0x1f70]
+  0x1405c30b1: movaps   xmm1, xmmword ptr [rbp + 0x1f80]
+==== VA 0x8c file -0x1

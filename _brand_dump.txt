@@ -1,0 +1,1293 @@
+
+#### file 0xd4d50d va 0x140d4e90d
+raw: b'cess failed: \xc0\x00\x1estart_solara: loading library \xc0\x00start_solara: library loaded, resolving Start symbolStart(start_solara: calling Start() with guid \xc0\x00\x1fstart_solara: Sta'
+  entry file 0xd4d50c va 0x140d4e90c preview "''"
+  site 0x14002c076 lens []
+   0x14002c05e: mov      al, 0xf
+   0x14002c060: adc      byte ptr [rbx + 8], al
+   0x14002c063: movups   xmmword ptr [rbp + 0x10], xmm0
+   0x14002c067: mov      qword ptr [rbp + 0x30], rdi
+   0x14002c06b: lea      rax, [rip + 0xcc453e]
+   0x14002c072: mov      qword ptr [rbp + 0x38], rax
+>> 0x14002c076: lea      rdx, [rip + 0xd2288f]
+   0x14002c07d: lea      r14, [rbp - 0x10]
+   0x14002c081: lea      r8, [rbp + 0x30]
+   0x14002c085: mov      rcx, r14
+   0x14002c088: call     0x140cfd1d0
+   0x14002c08d: nop      
+   0x14002c08e: mov      rax, qword ptr [rbp - 0x10]
+   0x14002c092: mov      qword ptr [rbp + 0x58], rax
+   0x14002c096: mov      rcx, qword ptr [rbp - 8]
+   0x14002c09a: mov      rdx, qword ptr [rbp]
+   0x14002c09e: mov      qword ptr [rbp + 0x50], rcx
+   0x14002c0a2: call     0x14002cb50
+   0x14002c0a7: nop      
+   0x14002c0a8: mov      rdx, qword ptr [rbp + 0x58]
+   0x14002c0ac: test     rdx, rdx
+   0x14002c0af: je       0x14002c0c1
+   0x14002c0b1: mov      r8d, 1
+   0x14002c0b7: mov      rcx, qword ptr [rbp + 0x50]
+   0x14002c0bb: call     0x140001090
+   0x14002c0c0: nop      
+   0x14002c0c1: lea      rcx, [rbp + 0x30]
+   0x14002c0c5: mov      rdx, rbx
+   0x14002c0c8: xor      r8d, r8d
+
+#### file 0xd4d52d va 0x140d4e92d
+raw: b'ading library \xc0\x00start_solara: library loaded, resolving Start symbolStart(start_solara: calling Start() with guid \xc0\x00\x1fstart_solara: Start() returned \xc0\x00&start_solara: S'
+  entry file 0xd4d52d va 0x140d4e92d preview "'start_solara: library loaded, resolving Start symbolStart(start_solara: calling Start() w"
+  site 0x14002c245 lens [5, 52, 61]
+   0x14002c22d: add      byte ptr [rax], al
+   0x14002c22f: add      byte ptr [rax - 0x73], cl
+   0x14002c232: or       eax, 0xdd3923
+   0x14002c237: xor      eax, eax
+   0x14002c239: xchg     byte ptr [rip + 0x12a2e45], al
+   0x14002c23f: call     0x14002cb50
+   0x14002c244: nop      
+>> 0x14002c245: lea      rcx, [rip + 0xd226e1]
+   0x14002c24c: mov      edx, 0x34
+   0x14002c251: call     0x14002cb50
+   0x14002c256: nop      
+   0x14002c257: lea      r8, [rip + 0xd22703]
+   0x14002c25e: lea      rcx, [rbp + 0x30]
+   0x14002c262: lea      rdx, [rbp - 0x28]
+   0x14002c266: mov      r9d, 5
+   0x14002c26c: call     0x140069000
+   0x14002c271: nop      
+   0x14002c272: mov      rax, qword ptr [rbp + 0x30]
+   0x14002c276: mov      r14, qword ptr [rbp + 0x38]
+   0x14002c27a: cmp      rax, r12
+   0x14002c27d: jne      0x14002c2e3
+   0x14002c27f: lea      rcx, [rbp + 0x30]
+   0x14002c283: lea      rbx, [rbp - 0x50]
+   0x14002c287: mov      rdx, rbx
+   0x14002c28a: call     0x140cfd4c0
+   0x14002c28f: nop      
+   0x14002c290: mov      rcx, qword ptr [rbp + 0x30]
+   0x14002c294: mov      r8, qword ptr [rbp + 0x38]
+   0x14002c298: mov      r12, qword ptr [rbp + 0x40]
+
+#### file 0xd4d566 va 0x140d4e966
+raw: b'tart symbolStart(start_solara: calling Start() with guid \xc0\x00\x1fstart_solara: Start() returned \xc0\x00&start_solara: Start symbol not found: \xc0\x00"start_solara: LoadLibrary faile'
+  entry file 0xd4d561 va 0x140d4e961 preview "'Start(start_solara: calling Start() with guid '"
+  site 0x14002c257 lens [5, 52]
+   0x14002c23f: call     0x14002cb50
+   0x14002c244: nop      
+   0x14002c245: lea      rcx, [rip + 0xd226e1]
+   0x14002c24c: mov      edx, 0x34
+   0x14002c251: call     0x14002cb50
+   0x14002c256: nop      
+>> 0x14002c257: lea      r8, [rip + 0xd22703]
+   0x14002c25e: lea      rcx, [rbp + 0x30]
+   0x14002c262: lea      rdx, [rbp - 0x28]
+   0x14002c266: mov      r9d, 5
+   0x14002c26c: call     0x140069000
+   0x14002c271: nop      
+   0x14002c272: mov      rax, qword ptr [rbp + 0x30]
+   0x14002c276: mov      r14, qword ptr [rbp + 0x38]
+   0x14002c27a: cmp      rax, r12
+   0x14002c27d: jne      0x14002c2e3
+   0x14002c27f: lea      rcx, [rbp + 0x30]
+   0x14002c283: lea      rbx, [rbp - 0x50]
+   0x14002c287: mov      rdx, rbx
+   0x14002c28a: call     0x140cfd4c0
+   0x14002c28f: nop      
+   0x14002c290: mov      rcx, qword ptr [rbp + 0x30]
+   0x14002c294: mov      r8, qword ptr [rbp + 0x38]
+   0x14002c298: mov      r12, qword ptr [rbp + 0x40]
+   0x14002c29c: cmp      r12, 0xf
+   0x14002c2a0: mov      qword ptr [rbp + 0x58], r8
+   0x14002c2a4: mov      qword ptr [rbp + 0x50], rcx
+   0x14002c2a8: ja       0x14002c3e0
+  entry file 0xd4d566 va 0x140d4e966 preview "'(start_solara: calling Start() with guid '"
+  site 0x14002c4dd lens []
+   0x14002c4c5: nop      
+   0x14002c4c6: mov      qword ptr [rbp + 0x50], rdx
+   0x14002c4ca: mov      qword ptr [rbp + 0x58], rax
+   0x14002c4ce: mov      qword ptr [rbp + 0x30], rbx
+   0x14002c4d2: lea      rax, [rip - 0x2b089]
+   0x14002c4d9: mov      qword ptr [rbp + 0x38], rax
+>> 0x14002c4dd: lea      rdx, [rip + 0xd22482]
+   0x14002c4e4: lea      rcx, [rbp - 0x10]
+   0x14002c4e8: lea      r8, [rbp + 0x30]
+   0x14002c4ec: call     0x140cfd1d0
+   0x14002c4f1: nop      
+   0x14002c4f2: mov      rax, qword ptr [rbp - 0x10]
+   0x14002c4f6: mov      qword ptr [rbp - 0x18], rax
+   0x14002c4fa: mov      rcx, qword ptr [rbp - 8]
+   0x14002c4fe: mov      rdx, qword ptr [rbp]
+   0x14002c502: mov      qword ptr [rbp - 0x20], rcx
+   0x14002c506: call     0x14002cb50
+   0x14002c50b: nop      
+   0x14002c50c: mov      rdx, qword ptr [rbp - 0x18]
+   0x14002c510: test     rdx, rdx
+   0x14002c513: je       0x14002c524
+   0x14002c515: mov      r8d, 1
+   0x14002c51b: mov      rcx, qword ptr [rbp - 0x20]
+   0x14002c51f: call     0x140001090
+   0x14002c524: mov      rcx, qword ptr [rbp + 0x58]
+   0x14002c528: call     r14
+   0x14002c52b: mov      dword ptr [rbp - 0x2c], eax
+   0x14002c52e: lea      rax, [rbp - 0x2c]
+
+#### file 0xd4d567 va 0x140d4e967
+raw: b'art symbolStart(start_solara: calling Start() with guid \xc0\x00\x1fstart_solara: Start() returned \xc0\x00&start_solara: Start symbol not found: \xc0\x00"start_solara: LoadLibrary failed'
+  entry file 0xd4d561 va 0x140d4e961 preview "'Start(start_solara: calling Start() with guid '"
+  site 0x14002c257 lens [5, 52]
+   0x14002c23f: call     0x14002cb50
+   0x14002c244: nop      
+   0x14002c245: lea      rcx, [rip + 0xd226e1]
+   0x14002c24c: mov      edx, 0x34
+   0x14002c251: call     0x14002cb50
+   0x14002c256: nop      
+>> 0x14002c257: lea      r8, [rip + 0xd22703]
+   0x14002c25e: lea      rcx, [rbp + 0x30]
+   0x14002c262: lea      rdx, [rbp - 0x28]
+   0x14002c266: mov      r9d, 5
+   0x14002c26c: call     0x140069000
+   0x14002c271: nop      
+   0x14002c272: mov      rax, qword ptr [rbp + 0x30]
+   0x14002c276: mov      r14, qword ptr [rbp + 0x38]
+   0x14002c27a: cmp      rax, r12
+   0x14002c27d: jne      0x14002c2e3
+   0x14002c27f: lea      rcx, [rbp + 0x30]
+   0x14002c283: lea      rbx, [rbp - 0x50]
+   0x14002c287: mov      rdx, rbx
+   0x14002c28a: call     0x140cfd4c0
+   0x14002c28f: nop      
+   0x14002c290: mov      rcx, qword ptr [rbp + 0x30]
+   0x14002c294: mov      r8, qword ptr [rbp + 0x38]
+   0x14002c298: mov      r12, qword ptr [rbp + 0x40]
+   0x14002c29c: cmp      r12, 0xf
+   0x14002c2a0: mov      qword ptr [rbp + 0x58], r8
+   0x14002c2a4: mov      qword ptr [rbp + 0x50], rcx
+   0x14002c2a8: ja       0x14002c3e0
+  entry file 0xd4d566 va 0x140d4e966 preview "'(start_solara: calling Start() with guid '"
+  site 0x14002c4dd lens []
+   0x14002c4c5: nop      
+   0x14002c4c6: mov      qword ptr [rbp + 0x50], rdx
+   0x14002c4ca: mov      qword ptr [rbp + 0x58], rax
+   0x14002c4ce: mov      qword ptr [rbp + 0x30], rbx
+   0x14002c4d2: lea      rax, [rip - 0x2b089]
+   0x14002c4d9: mov      qword ptr [rbp + 0x38], rax
+>> 0x14002c4dd: lea      rdx, [rip + 0xd22482]
+   0x14002c4e4: lea      rcx, [rbp - 0x10]
+   0x14002c4e8: lea      r8, [rbp + 0x30]
+   0x14002c4ec: call     0x140cfd1d0
+   0x14002c4f1: nop      
+   0x14002c4f2: mov      rax, qword ptr [rbp - 0x10]
+   0x14002c4f6: mov      qword ptr [rbp - 0x18], rax
+   0x14002c4fa: mov      rcx, qword ptr [rbp - 8]
+   0x14002c4fe: mov      rdx, qword ptr [rbp]
+   0x14002c502: mov      qword ptr [rbp - 0x20], rcx
+   0x14002c506: call     0x14002cb50
+   0x14002c50b: nop      
+   0x14002c50c: mov      rdx, qword ptr [rbp - 0x18]
+   0x14002c510: test     rdx, rdx
+   0x14002c513: je       0x14002c524
+   0x14002c515: mov      r8d, 1
+   0x14002c51b: mov      rcx, qword ptr [rbp - 0x20]
+   0x14002c51f: call     0x140001090
+   0x14002c524: mov      rcx, qword ptr [rbp + 0x58]
+   0x14002c528: call     r14
+   0x14002c52b: mov      dword ptr [rbp - 0x2c], eax
+   0x14002c52e: lea      rax, [rbp - 0x2c]
+
+#### file 0xd4d592 va 0x140d4e992
+raw: b'() with guid \xc0\x00\x1fstart_solara: Start() returned \xc0\x00&start_solara: Start symbol not found: \xc0\x00"start_solara: LoadLibrary failed: \xc0\x00bin%Y-%m-%d %H:%M:%S%.3f\x01[\xc0\x02] \xc0\x02\r\n\x00UIDE'
+  entry file 0xd4d591 va 0x140d4e991 preview "''"
+  site 0x14002c541 lens []
+   0x14002c529: call     rsi
+   0x14002c52b: mov      dword ptr [rbp - 0x2c], eax
+   0x14002c52e: lea      rax, [rbp - 0x2c]
+   0x14002c532: mov      qword ptr [rbp + 0x30], rax
+   0x14002c536: lea      rax, [rip + 0xcddd03]
+   0x14002c53d: mov      qword ptr [rbp + 0x38], rax
+>> 0x14002c541: lea      rdx, [rip + 0xd22449]
+   0x14002c548: lea      rcx, [rbp - 0x10]
+   0x14002c54c: lea      r8, [rbp + 0x30]
+   0x14002c550: call     0x140cfd1d0
+   0x14002c555: nop      
+   0x14002c556: mov      rax, qword ptr [rbp - 0x10]
+   0x14002c55a: mov      qword ptr [rbp - 0x18], rax
+   0x14002c55e: mov      rcx, qword ptr [rbp - 8]
+   0x14002c562: mov      rdx, qword ptr [rbp]
+   0x14002c566: mov      qword ptr [rbp - 0x20], rcx
+   0x14002c56a: call     0x14002cb50
+   0x14002c56f: nop      
+   0x14002c570: mov      rdx, qword ptr [rbp - 0x18]
+   0x14002c574: test     rdx, rdx
+   0x14002c577: je       0x14002c588
+   0x14002c579: mov      r8d, 1
+   0x14002c57f: mov      rcx, qword ptr [rbp - 0x20]
+   0x14002c583: call     0x140001090
+   0x14002c588: mov      rcx, qword ptr [rbp + 0x58]
+   0x14002c58c: mov      byte ptr [rcx], 0
+   0x14002c58f: mov      rdx, qword ptr [rbp + 0x50]
+   0x14002c593: test     rdx, rdx
+   0x14002c596: je       0x14002c5a3
+
+#### file 0xd4d5b3 va 0x140d4e9b3
+raw: b'rt() returned \xc0\x00&start_solara: Start symbol not found: \xc0\x00"start_solara: LoadLibrary failed: \xc0\x00bin%Y-%m-%d %H:%M:%S%.3f\x01[\xc0\x02] \xc0\x02\r\n\x00UIDEBUG.txt\x10[attach_client] \xc0\x01\n\x00\tatta'
+  entry file 0xd4d5b3 va 0x140d4e9b3 preview "'&start_solara: Start symbol not found: '"
+  site 0x14002c302 lens []
+   0x14002c2ea: add      byte ptr [rax - 0x77], cl
+
+#### file 0xd4d5b4 va 0x140d4e9b4
+raw: b't() returned \xc0\x00&start_solara: Start symbol not found: \xc0\x00"start_solara: LoadLibrary failed: \xc0\x00bin%Y-%m-%d %H:%M:%S%.3f\x01[\xc0\x02] \xc0\x02\r\n\x00UIDEBUG.txt\x10[attach_client] \xc0\x01\n\x00\tattac'
+  entry file 0xd4d5b3 va 0x140d4e9b3 preview "'&start_solara: Start symbol not found: '"
+  site 0x14002c302 lens []
+   0x14002c2ea: add      byte ptr [rax - 0x77], cl
+
+#### file 0xd4d5dc va 0x140d4e9dc
+raw: b'ol not found: \xc0\x00"start_solara: LoadLibrary failed: \xc0\x00bin%Y-%m-%d %H:%M:%S%.3f\x01[\xc0\x02] \xc0\x02\r\n\x00UIDEBUG.txt\x10[attach_client] \xc0\x01\n\x00\tattached \xc0\x00\x10[detach_client] \xc0\x01\n\x00\tdetached \xc0\x00i'
+  entry file 0xd4d5dc va 0x140d4e9dc preview '\'"start_solara: LoadLibrary failed: \''
+  site 0x14002c13c lens []
+   0x14002c124: add      byte ptr [rax - 0x77], cl
+
+#### file 0xd4d9b3 va 0x140d4edb3
+raw: b'p or bmp).activedll load: preparing SolaraV3.dlldll load: Start() returned 2 \xe2\x80\x94 user is banned\x00\x00\x00\x00\x00\x00\xb0\xea\xd4@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00m\x02\x00\x00&\x00\x00\x00\xb0\xea\xd4@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00n\x02\x00\x00$\x00\x00\x00\xb0\xea\xd4@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00o'
+  entry file 0xd4d9ac va 0x140d4edac preview "'.activedll load: preparing SolaraV3.dlldll load: Start() returned 2 '"
+  site 0x140032da8 lens []
+   0x140032d90: fsubr    st(0)
+   0x140032d92: stosb    byte ptr [rdi], al
+   0x140032d93: push     rcx
+   0x140032d94: retf     0x9000
+   0x140032d97: mov      rdx, qword ptr [rbp - 0x30]
+   0x140032d9b: mov      r8, qword ptr [rbp - 0x28]
+   0x140032d9f: mov      qword ptr [rsp + 0x20], 7
+>> 0x140032da8: lea      r9, [rip + 0xd1bffd]
+   0x140032daf: lea      rcx, [rbp - 0x58]
+   0x140032db3: mov      qword ptr [rbp + 0xb8], rdx
+   0x140032dba: call     0x140cd7f40
+   0x140032dbf: nop      
+   0x140032dc0: mov      rdx, qword ptr [rbp - 0x38]
+   0x140032dc4: test     rdx, rdx
+   0x140032dc7: je       0x140032ddb
+   0x140032dc9: mov      r8d, 1
+   0x140032dcf: mov      rcx, qword ptr [rbp + 0xb8]
+   0x140032dd6: call     0x140001090
+   0x140032ddb: mov      rdx, qword ptr [rbp + 0xc8]
+   0x140032de2: test     rdx, rdx
+   0x140032de5: mov      rcx, qword ptr [rbp + 0xb0]
+   0x140032dec: je       0x140032df9
+   0x140032dee: mov      r8d, 1
+   0x140032df4: call     0x140001090
+   0x140032df9: mov      rdx, qword ptr [rbp - 0x50]
+  site 0x1400346b1 lens [7]
+   0x140034699: adc      byte ptr [rcx], al
+   0x14003469b: add      byte ptr [rax], al
+   0x14003469d: pop      rbx
+   0x14003469e: pop      rdi
+   0x14003469f: pop      rsi
+   0x1400346a0: pop      r14
+   0x1400346a2: pop      rbp
+   0x1400346a3: ret      
+   0x1400346a4: mov      byte ptr [rbp + 0x76], 1
+   0x1400346a8: mov      qword ptr [rsp + 0x20], 7
+>> 0x1400346b1: lea      r9, [rip + 0xd1a6f4]
+   0x1400346b8: lea      rcx, [rbp - 0x10]
+   0x1400346bc: mov      rdx, qword ptr [rbp + 0x68]
+   0x1400346c0: mov      r8, rbx
+   0x1400346c3: call     0x140cd7f40
+   0x1400346c8: nop      
+   0x1400346c9: mov      rax, qword ptr [rbp - 0x18]
+   0x1400346cd: mov      rcx, qword ptr [rax]
+   0x1400346d0: mov      qword ptr [rbp + 0x58], rcx
+   0x1400346d4: mov      r8, qword ptr [rax + 8]
+   0x1400346d8: mov      r9, qword ptr [rax + 0x10]
+   0x1400346dc: mov      rcx, qword ptr [rbp - 8]
+   0x1400346e0: mov      rdx, qword ptr [rbp]
+   0x1400346e4: mov      qword ptr [rbp - 0x28], rcx
+   0x1400346e8: mov      qword ptr [rbp - 0x20], r8
+   0x1400346ec: call     0x140cee700
+   0x1400346f1: nop      
+   0x1400346f2: mov      rbx, rax
+   0x1400346f5: mov      rdx, qword ptr [rbp + 0x58]
+   0x1400346f9: test     rdx, rdx
+   0x1400346fc: je       0x14003470d
+   0x1400346fe: mov      r8d, 1
+   0x140034704: mov      rcx, qword ptr [rbp - 0x20]
+  entry file 0xd4d9b3 va 0x140d4edb3 preview "'dll load: preparing SolaraV3.dlldll load: Start() returned 2 '"
+  site 0x140035c21 lens [32]
+   0x140035c09: shl      eax, 1
+   0x140035c0b: test     rax, rax
+   0x140035c0e: jne      0x140036a74
+   0x140035c14: xor      eax, eax
+   0x140035c16: xchg     byte ptr [r14], al
+   0x140035c19: cmp      al, 2
+   0x140035c1b: je       0x140036a67
+>> 0x140035c21: lea      rcx, [rip + 0xd1918b]
+   0x140035c28: mov      edx, 0x20
+   0x140035c2d: call     0x14002cb50
+   0x140035c32: lea      rcx, [rbp - 0x50]
+   0x140035c36: mov      rdx, rbx
+   0x140035c39: call     0x14022b020
+   0x140035c3e: xor      eax, eax
+   0x140035c40: cmp      rax, qword ptr [rbp - 0x50]
+   0x140035c44: jno      0x140035d5c
+   0x140035c4a: mov      rax, qword ptr [rbp - 0x38]
+   0x140035c4e: mov      qword ptr [rbp], rax
+   0x140035c52: movups   xmm0, xmmword ptr [rbp - 0x48]
+   0x140035c56: movaps   xmmword ptr [rbp - 0x10], xmm0
+   0x140035c5a: lea      rsi, [rbp - 0x10]
+   0x140035c5e: mov      qword ptr [rbp + 0x70], rsi
+   0x140035c62: lea      rdi, [rip - 0x34819]
+   0x140035c69: mov      qword ptr [rbp + 0x78], rdi
+   0x140035c6d: lea      rcx, [rip + 0xd194eb]
+   0x140035c74: lea      rdx, [rbp + 0x70]
+
+#### file 0xd4db31 va 0x140d4ef31
+raw: b" failed to load\x00Solara V3 \xe2\x80\x94 failed to loadSolara failed to load. Please restart Solara and try again.'dll load: Start() returned bridge port \xc0\x1b \xe2\x80\x94 storing library "
+  entry file 0xd4db31 va 0x140d4ef31 preview "'Solara V3 '"
+  site 0x140036739 lens [28, 59]
+   0x140036721: add      byte ptr [rax], al
+   0x140036723: add      byte ptr [rax - 0x7b], cl
+   0x140036726: sal      byte ptr [rax + rdx + 0x41], cl
+   0x14003672a: mov      eax, 1
+   0x14003672f: mov      rcx, qword ptr [rbp + 0x48]
+   0x140036733: call     0x140001090
+   0x140036738: nop      
+>> 0x140036739: lea      rcx, [rip + 0xd187f1]
+   0x140036740: lea      r8, [rip + 0xd18806]
+   0x140036747: mov      edx, 0x1c
+   0x14003674c: mov      r9d, 0x3b
+   0x140036752: call     0x140037d00
+   0x140036757: nop      
+   0x140036758: mov      rdx, qword ptr [rbp + 0xa8]
+   0x14003675f: test     rdx, rdx
+   0x140036762: je       0x140036777
+   0x140036764: mov      r8d, 1
+   0x14003676a: mov      rcx, qword ptr [rbp + 0xa0]
+   0x140036771: call     0x140001090
+   0x140036776: nop      
+   0x140036777: lea      rcx, [rbp + 0x28]
+   0x14003677b: call     0x14080dcb0
+   0x140036780: nop      
+   0x140036781: jmp      0x140036808
+   0x140036786: call     0x1400010c0
+   0x14003678b: mov      ecx, 0x13
+
+#### file 0xd4db4d va 0x140d4ef4d
+raw: b"\x94 failed to loadSolara failed to load. Please restart Solara and try again.'dll load: Start() returned bridge port \xc0\x1b \xe2\x80\x94 storing library handle\x00\x00\x00\xb0\xea\xd4@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x88\x02\x00"
+  entry file 0xd4db4d va 0x140d4ef4d preview '"Solara failed to load. Please restart Solara and try again.\'dll load: Start() returned br'
+  site 0x140036740 lens [28, 59]
+   0x140036728: adc      byte ptr [rcx - 0x48], al
+   0x14003672b: add      dword ptr [rax], eax
+   0x14003672d: add      byte ptr [rax], al
+   0x14003672f: mov      rcx, qword ptr [rbp + 0x48]
+   0x140036733: call     0x140001090
+   0x140036738: nop      
+   0x140036739: lea      rcx, [rip + 0xd187f1]
+>> 0x140036740: lea      r8, [rip + 0xd18806]
+   0x140036747: mov      edx, 0x1c
+   0x14003674c: mov      r9d, 0x3b
+   0x140036752: call     0x140037d00
+   0x140036757: nop      
+   0x140036758: mov      rdx, qword ptr [rbp + 0xa8]
+   0x14003675f: test     rdx, rdx
+   0x140036762: je       0x140036777
+   0x140036764: mov      r8d, 1
+   0x14003676a: mov      rcx, qword ptr [rbp + 0xa0]
+   0x140036771: call     0x140001090
+   0x140036776: nop      
+   0x140036777: lea      rcx, [rbp + 0x28]
+   0x14003677b: call     0x14080dcb0
+   0x140036780: nop      
+   0x140036781: jmp      0x140036808
+   0x140036786: call     0x1400010c0
+   0x14003678b: mov      ecx, 0x13
+   0x140036790: mov      edx, 1
+
+#### file 0xd4dc36 va 0x140d4f036
+raw: b'adysolara:ready\x1a[solara] failed to start: \xc0\x01\n\x00\x1fdll load: Start()/load failed: \xc0\x00#SolaraV3.dll could not be loaded:\n\n\xc0\x80\x9b\x00\n\nThe app will keep running, but attach/execut'
+  entry file 0xd4dc35 va 0x140d4f035 preview "''"
+  site 0x140035db0 lens []
+   0x140035d98: clc      
+   0x140035d99: movaps   xmmword ptr [rbp + 0x50], xmm0
+   0x140035d9d: lea      rsi, [rbp + 0x50]
+   0x140035da1: mov      qword ptr [rbp + 0x70], rsi
+   0x140035da5: lea      rdi, [rip - 0x3495c]
+   0x140035dac: mov      qword ptr [rbp + 0x78], rdi
+>> 0x140035db0: lea      rcx, [rip + 0xd1927e]
+   0x140035db7: lea      rdx, [rbp + 0x70]
+   0x140035dbb: call     0x140ce7500
+   0x140035dc0: nop      
+   0x140035dc1: mov      qword ptr [rbp + 0x28], rsi
+   0x140035dc5: mov      qword ptr [rbp + 0x30], rdi
+   0x140035dc9: lea      rdx, [rip + 0xd19284]
+   0x140035dd0: lea      rcx, [rbp + 0x70]
+   0x140035dd4: lea      r8, [rbp + 0x28]
+   0x140035dd8: call     0x140cfd1d0
+   0x140035ddd: nop      
+   0x140035dde: mov      rax, qword ptr [rbp + 0x70]
+   0x140035de2: mov      qword ptr [rbp + 0xa8], rax
+   0x140035de9: mov      rcx, qword ptr [rbp + 0x78]
+   0x140035ded: mov      rdx, qword ptr [rbp + 0x80]
+   0x140035df4: mov      qword ptr [rbp + 0xb0], rcx
+   0x140035dfb: call     0x14002cb50
+   0x140035e00: nop      
+   0x140035e01: mov      rdx, qword ptr [rbp + 0xa8]
+
+#### file 0xd4dc77 va 0x140d4f077
+raw: b"load failed: \xc0\x00#SolaraV3.dll could not be loaded:\n\n\xc0\x80\x9b\x00\n\nThe app will keep running, but attach/execute won't work.\nCommon causes: missing Visual C++ 2015-2022 x64 red"
+  entry file 0xd4dc76 va 0x140d4f076 preview "'#SolaraV3.dll could not be loaded:'"
+  site 0x140035e27 lens [37]
+   0x140035e0f: add      dword ptr [rax], eax
+   0x140035e11: add      byte ptr [rax], al
+   0x140035e13: mov      rcx, qword ptr [rbp + 0xb0]
+   0x140035e1a: call     0x140001090
+   0x140035e1f: mov      qword ptr [rbp + 0x28], rsi
+   0x140035e23: mov      qword ptr [rbp + 0x30], rdi
+>> 0x140035e27: lea      rdx, [rip + 0xd19248]
+   0x140035e2e: lea      rcx, [rbp + 0x70]
+   0x140035e32: lea      r8, [rbp + 0x28]
+   0x140035e36: call     0x140cfd1d0
+   0x140035e3b: nop      
+   0x140035e3c: mov      rax, qword ptr [rbp + 0x70]
+   0x140035e40: mov      qword ptr [rbp + 0xa8], rax
+   0x140035e47: mov      r8, qword ptr [rbp + 0x78]
+   0x140035e4b: mov      r9, qword ptr [rbp + 0x80]
+   0x140035e52: lea      rcx, [rip + 0xd192e1]
+   0x140035e59: mov      edx, 0x25
+   0x140035e5e: mov      qword ptr [rbp + 0xb0], r8
+   0x140035e65: call     0x140037d00
+   0x140035e6a: nop      
+   0x140035e6b: mov      rdx, qword ptr [rbp + 0xa8]
+   0x140035e72: test     rdx, rdx
+   0x140035e75: je       0x140035e89
+   0x140035e77: mov      r8d, 1
+
+#### file 0xd4dd3a va 0x140d4f13a
+raw: b'ocking the DLL.\x00Solara V3 \xe2\x80\x94 core DLL failed to load\x18[solara] DLL not ready: \xc0\x01\n\x00\x19dll load: DLL not ready: \xc0\x00 SolaraV3.dll is not available:\n\n\xc0\x80\xe0\x00\n\nThe app will keep'
+  entry file 0xd4dd3a va 0x140d4f13a preview "'Solara V3 '"
+  site 0x140035e52 lens [37]
+   0x140035e3a: add      byte ptr [rax + 0x70458b48], dl
+   0x140035e40: mov      qword ptr [rbp + 0xa8], rax
+   0x140035e47: mov      r8, qword ptr [rbp + 0x78]
+   0x140035e4b: mov      r9, qword ptr [rbp + 0x80]
+>> 0x140035e52: lea      rcx, [rip + 0xd192e1]
+   0x140035e59: mov      edx, 0x25
+   0x140035e5e: mov      qword ptr [rbp + 0xb0], r8
+   0x140035e65: call     0x140037d00
+   0x140035e6a: nop      
+   0x140035e6b: mov      rdx, qword ptr [rbp + 0xa8]
+   0x140035e72: test     rdx, rdx
+   0x140035e75: je       0x140035e89
+   0x140035e77: mov      r8d, 1
+   0x140035e7d: mov      rcx, qword ptr [rbp + 0xb0]
+   0x140035e84: call     0x140001090
+   0x140035e89: mov      rdx, qword ptr [rbp + 0x50]
+   0x140035e8d: test     rdx, rdx
+   0x140035e90: je       0x140036808
+   0x140035e96: mov      rcx, qword ptr [rbp + 0x58]
+   0x140035e9a: mov      r8d, 1
+   0x140035ea0: jmp      0x140036803
+   0x140035ea5: mov      eax, dword ptr [rbp + 0x10]
+
+#### file 0xd4dd99 va 0x140d4f199
+raw: b"L not ready: \xc0\x00 SolaraV3.dll is not available:\n\n\xc0\x80\xe0\x00\n\nThe app will keep running, but attach/execute won't work.\nCommon causes: antivirus quarantined the DLL, or the f"
+  entry file 0xd4dd98 va 0x140d4f198 preview "' SolaraV3.dll is not available:'"
+  site 0x140035ce4 lens [30]
+   0x140035ccc: add      dword ptr [rax], eax
+   0x140035cce: add      byte ptr [rax], al
+   0x140035cd0: mov      rcx, qword ptr [rbp + 0xb0]
+   0x140035cd7: call     0x140001090
+   0x140035cdc: mov      qword ptr [rbp - 0x30], rsi
+   0x140035ce0: mov      qword ptr [rbp - 0x28], rdi
+>> 0x140035ce4: lea      rdx, [rip + 0xd194ad]
+   0x140035ceb: lea      rcx, [rbp + 0x70]
+   0x140035cef: lea      r8, [rbp - 0x30]
+   0x140035cf3: call     0x140cfd1d0
+   0x140035cf8: nop      
+   0x140035cf9: mov      rax, qword ptr [rbp + 0x70]
+   0x140035cfd: mov      qword ptr [rbp + 0xa8], rax
+   0x140035d04: mov      r8, qword ptr [rbp + 0x78]
+   0x140035d08: mov      r9, qword ptr [rbp + 0x80]
+   0x140035d0f: lea      rcx, [rip + 0xd19588]
+   0x140035d16: mov      edx, 0x1e
+   0x140035d1b: mov      qword ptr [rbp + 0xb0], r8
+   0x140035d22: call     0x140037d00
+   0x140035d27: nop      
+   0x140035d28: mov      rdx, qword ptr [rbp + 0xa8]
+   0x140035d2f: test     rdx, rdx
+   0x140035d32: je       0x140035d46
+   0x140035d34: mov      r8d, 1
+
+#### file 0xd4de9e va 0x140d4f29e
+raw: b"start the app).\x00Solara V3 \xe2\x80\x94 core DLL missing\x10unknown folder '\xc0\x01'\x00explorer\x19could not open Explorer: \xc0\x00\x11could not create \xc0\x02: \xc0\x00theme-imagesinvalid theme image referen"
+  entry file 0xd4de9e va 0x140d4f29e preview "'Solara V3 '"
+  site 0x140035d0f lens [30]
+   0x140035cf7: add      byte ptr [rax + 0x70458b48], dl
+   0x140035cfd: mov      qword ptr [rbp + 0xa8], rax
+   0x140035d04: mov      r8, qword ptr [rbp + 0x78]
+   0x140035d08: mov      r9, qword ptr [rbp + 0x80]
+>> 0x140035d0f: lea      rcx, [rip + 0xd19588]
+   0x140035d16: mov      edx, 0x1e
+   0x140035d1b: mov      qword ptr [rbp + 0xb0], r8
+   0x140035d22: call     0x140037d00
+   0x140035d27: nop      
+   0x140035d28: mov      rdx, qword ptr [rbp + 0xa8]
+   0x140035d2f: test     rdx, rdx
+   0x140035d32: je       0x140035d46
+   0x140035d34: mov      r8d, 1
+   0x140035d3a: mov      rcx, qword ptr [rbp + 0xb0]
+   0x140035d41: call     0x140001090
+   0x140035d46: mov      rdx, qword ptr [rbp - 0x10]
+   0x140035d4a: test     rdx, rdx
+   0x140035d4d: je       0x140036821
+   0x140035d53: mov      rcx, qword ptr [rbp - 8]
+   0x140035d57: jmp      0x140036815
+   0x140035d5c: movups   xmm0, xmmword ptr [rbp - 0x50]
+   0x140035d60: movups   xmm1, xmmword ptr [rbp - 0x40]
+
+#### file 0xdaf00b va 0x140db040b
+raw: b'\x00\n\x00\x00\x00\x07PANIC: \xc0\x00/Solara V3 hit a fatal error and has to close.\n\n\xc0\x80\x91\x00\n\nIf this mentions WebView2, install the WebView2 Runtime.\nIf it mentions VCRUNTIME140.dll, install'
+  entry file 0xdaf00a va 0x140db040a preview "'/Solara V3 hit a fatal error and has to close.'"
+  site 0x14003db15 lens [25]
+   0x14003dafd: cmovno   edi, dword ptr [rax + 1]
+   0x14003db04: mov      rcx, qword ptr [rbp - 8]
+   0x14003db08: call     0x140001090
+   0x14003db0d: mov      qword ptr [rbp - 0x38], rdi
+   0x14003db11: mov      qword ptr [rbp - 0x30], rbx
+>> 0x14003db15: lea      rdx, [rip + 0xd728ee]
+   0x14003db1c: lea      rcx, [rbp - 0x20]
+   0x14003db20: lea      r8, [rbp - 0x38]
+   0x14003db24: call     0x140cfd1d0
+   0x14003db29: mov      r8, qword ptr [rbp - 0x18]
+   0x14003db2d: mov      r9, qword ptr [rbp - 0x10]
+   0x14003db31: lea      rcx, [rip + 0xd72998]
+   0x14003db38: mov      edx, 0x19
+   0x14003db3d: mov      qword ptr [rbp - 8], r8
+   0x14003db41: call     0x140037d00
+   0x14003db46: nop      
+   0x14003db47: mov      rdx, qword ptr [rbp - 0x20]
+   0x14003db4b: test     rdx, rdx
+   0x14003db4e: je       0x14003db5f
+   0x14003db50: mov      r8d, 1
+   0x14003db56: mov      rcx, qword ptr [rbp - 8]
+   0x14003db5a: call     0x140001090
+   0x14003db5f: mov      rdx, qword ptr [rbp - 0x28]
+   0x14003db63: mov      rcx, qword ptr [rsi]
+   0x14003db66: mov      rax, qword ptr [rsi + 8]
+   0x14003db6a: call     qword ptr [rax + 0x28]
+
+#### file 0xdaf0d0 va 0x140db04d0
+raw: b'edistributable.\x00Solara V3 \xe2\x80\x94 fatal error\rUNAVAILABLE (\xc0\x01)\x00generated tauri context creationunable to create thread with 8MiB stack\x00\x00\x00\x00\x00\x00\xb0\xea\xd4@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xf4\x01\x00\x00\x10\x00\x00\x00the ge'
+  entry file 0xdaf0d0 va 0x140db04d0 preview "'Solara V3 '"
+  site 0x14003db31 lens [25]
+   0x14003db19: sub      bh, dl
+   0x14003db1b: add      byte ptr [rax - 0x73], cl
+   0x14003db1e: loopne   0x14003db6d
+   0x14003db21: lea      eax, [rbp - 0x38]
+   0x14003db24: call     0x140cfd1d0
+   0x14003db29: mov      r8, qword ptr [rbp - 0x18]
+   0x14003db2d: mov      r9, qword ptr [rbp - 0x10]
+>> 0x14003db31: lea      rcx, [rip + 0xd72998]
+   0x14003db38: mov      edx, 0x19
+   0x14003db3d: mov      qword ptr [rbp - 8], r8
+   0x14003db41: call     0x140037d00
+   0x14003db46: nop      
+   0x14003db47: mov      rdx, qword ptr [rbp - 0x20]
+   0x14003db4b: test     rdx, rdx
+   0x14003db4e: je       0x14003db5f
+   0x14003db50: mov      r8d, 1
+   0x14003db56: mov      rcx, qword ptr [rbp - 8]
+   0x14003db5a: call     0x140001090
+   0x14003db5f: mov      rdx, qword ptr [rbp - 0x28]
+   0x14003db63: mov      rcx, qword ptr [rsi]
+   0x14003db66: mov      rax, qword ptr [rsi + 8]
+   0x14003db6a: call     qword ptr [rax + 0x28]
+   0x14003db6d: nop      
+   0x14003db6e: add      rsp, 0x68
+   0x14003db72: pop      rbx
+   0x14003db73: pop      rdi
+   0x14003db74: pop      rsi
+   0x14003db75: pop      rbp
+   0x14003db76: ret      
+   0x14003db77: nop      word ptr [rax + rax]
+   0x14003db80: mov      qword ptr [rsp + 0x10], rdx
+   0x14003db85: push     rbp
+   0x14003db86: push     rsi
+   0x14003db87: push     rdi
+   0x14003db88: push     rbx
+
+#### file 0xdb48d0 va 0x140db5cd0
+raw: b'\x02: \xc0\x00mcp:status\xc0& is not a Roblox client Solara can see\x00pidsrc\\mcp_bridge.rs\x00\x00\x00\x00\xfb\\\xdb@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\xfa\x00\x00\x00+\x00\x00\x00 mcp: user turned off asking for \xc0\x00\x00\x00\x00\x00\x00\xf0\xd4\x04@\x01\x00\x00\x00id\x00\x00\x00\x00\x00\x00\xfb\\\xdb@\x01\x00'
+  entry file 0xdb48cf va 0x140db5ccf preview "''"
+  site 0x14010754d lens [64]
+   0x140107535: jmp      0x140107561
+   0x140107537: lea      rax, [rsp + 0x28]
+   0x14010753c: mov      qword ptr [rsp + 0x30], rax
+   0x140107541: lea      rax, [rip + 0xc037e8]
+   0x140107548: mov      qword ptr [rsp + 0x38], rax
+>> 0x14010754d: lea      rdx, [rip + 0xcae77b]
+   0x140107554: lea      r8, [rsp + 0x30]
+   0x140107559: mov      rcx, rsi
+   0x14010755c: call     0x140cfd1d0
+   0x140107561: mov      rax, rsi
+   0x140107564: add      rsp, 0x40
+   0x140107568: pop      rbx
+   0x140107569: pop      rdi
+   0x14010756a: pop      rsi
+   0x14010756b: pop      r12
+   0x14010756d: pop      r13
+   0x14010756f: pop      r14
+   0x140107571: pop      r15
+   0x140107573: ret      
+   0x140107574: int3     
+   0x140107575: int3     
+   0x140107576: int3     
+   0x140107577: int3     
+   0x140107578: int3     
+   0x140107579: int3     
+   0x14010757a: int3     
+   0x14010757b: int3     
+   0x14010757c: int3     
+   0x14010757d: int3     
+   0x14010757e: int3     
+   0x14010757f: int3     
+   0x140107580: push     rbp
+   0x140107581: push     r15
+   0x140107583: push     r14
+   0x140107585: push     r13
+   0x140107587: push     r12
+   0x140107589: push     rsi
+   0x14010758a: push     rdi
+   0x14010758b: push     rbx
+   0x14010758c: sub      rsp, 0x158
+   0x140107593: lea      rbp, [rsp + 0x80]
+
+#### file 0xdb4ae8 va 0x140db5ee8
+raw: b"\x11\x00\x00\x00\x00\x00\x00\x00\x0e\x01\x00\x00-\x00\x00\x00Solara's editor reported an errorAnother program is already using Solara's MCP pipe.queryquery can't be emptyworkspacescriptsautoexec\x00\x00\x00U_\xdb@\x01\x00\x00\x00\t\x00\x00\x00\x00\x00"
+  NO RECS
+
+#### file 0xdb5010 va 0x140db6410
+raw: b"e\x00\xc0\n not found\x00\xc0T isn't a JSON object, so Solara left it alone. Use Copy config to add Solara by hand\x00\xc0\x13 isn't plain JSON (\xc0A), so Solara left it alone. Use Copy conf"
+  entry file 0xdb500f va 0x140db640f preview "''"
+  site 0x1401196e2 lens []
+   0x1401196ca: push     0x707d8948
+   0x1401196cf: lea      rax, [rbp + 0x68]
+   0x1401196d3: mov      qword ptr [rbp + 0x38], rax
+   0x1401196d7: lea      rax, [rip + 0xbd6ed2]
+   0x1401196de: mov      qword ptr [rbp + 0x40], rax
+>> 0x1401196e2: lea      rdx, [rip + 0xc9cd26]
+   0x1401196e9: lea      rcx, [rbp - 0x40]
+   0x1401196ed: lea      r8, [rbp + 0x38]
+   0x1401196f1: call     0x140cfd1d0
+   0x1401196f6: nop      
+   0x1401196f7: mov      rax, qword ptr [rbp - 0x30]
+   0x1401196fb: mov      qword ptr [rsi + 0x18], rax
+   0x1401196ff: movups   xmm0, xmmword ptr [rbp - 0x40]
+   0x140119703: movups   xmmword ptr [rsi + 8], xmm0
+   0x140119707: movabs   rax, 0x8000000000000000
+   0x140119711: mov      qword ptr [rsi], rax
+   0x140119714: jmp      0x140119737
+   0x140119716: mov      rcx, qword ptr [rcx + 8]
+   0x14011971a: call     0x14012b320
+   0x14011971f: nop      
+   0x140119720: mov      edx, 0x28
+   0x140119725: mov      r8d, 8
+   0x14011972b: mov      rcx, qword ptr [rbp + 0x80]
+   0x140119732: call     0x140001090
+
+#### file 0xdb507c va 0x140db647c
+raw: b"'t plain JSON (\xc0A), so Solara left it alone. Use Copy config to add Solara by hand\x00\x0eCouldn't read \xc0\x02: \xc0\x00.solara-tmpnameinstalledaddedotherCommandconfigPathreloadHintL"
+  NO RECS
+
+#### file 0xdb5223 va 0x140db6623
+raw: b'ervers\x01"\xc0\x05" in \xc01 isn\'t a list of servers, so Solara left it alone\x00claude_desktopclaude_codecursorvscodeClaude DesktopClaude CodeCursorVS CodeQuit Claude from the tra'
+  NO RECS
+
+#### file 0xdb55ab va 0x140db69ab
+raw: b' \xc0\x01 \xc0\x01 \xc0\x01 \xc0\x01 \xc0\x00!Nothing in Solara\'s API matches "\xc0M". Try a single word, or call solara_api with no arguments for the full list.\x00\x00\x00\x00\x00^g\xdb@\x01\x00\x00\x00\x0f\x00\x00\x00\x00\x00\x00\x006\x01\x00\x00\x13\x00\x00\x00^g\xdb@\x01\x00\x00\x00\x0f'
+  entry file 0xdb55aa va 0x140db69aa preview '\'!Nothing in Solara\\\'s API matches "\''
+  site 0x140123150 lens []
+   0x140123138: add      byte ptr [rax], al
+   0x14012313a: add      byte ptr [rax - 0x77], cl
+   0x14012313d: test     dword ptr [rax + 1], edx
+   0x140123140: add      byte ptr [rax], al
+   0x140123142: lea      rax, [rip + 0x3b527]
+   0x140123149: mov      qword ptr [rbp + 0x158], rax
+>> 0x140123150: lea      rdx, [rip + 0xc93853]
+   0x140123157: lea      rcx, [rbp - 0x50]
+   0x14012315b: lea      r8, [rbp + 0x150]
+   0x140123162: call     0x140cfd1d0
+   0x140123167: nop      
+   0x140123168: mov      rax, qword ptr [rbp - 0x40]
+   0x14012316c: mov      rcx, qword ptr [rbp + 0x148]
+   0x140123173: mov      qword ptr [rcx + 0x18], rax
+   0x140123177: movups   xmm0, xmmword ptr [rbp - 0x50]
+   0x14012317b: movups   xmmword ptr [rcx + 8], xmm0
+   0x14012317f: movabs   rax, 0x8000000000000005
+   0x140123189: mov      qword ptr [rcx], rax
+   0x14012318c: mov      rax, qword ptr [rbp + 0x230]
+   0x140123193: test     rax, rax
+   0x140123196: je       0x1401231b2
+   0x140123198: mov      rcx, qword ptr [rbp + 0x238]
+   0x14012319f: shl      rax, 3
+   0x1401231a3: lea      rdx, [rax + rax*2]
+
+#### file 0xdb5663 va 0x140db6a63
+raw: b'oMatchesaliases\x1fSolara has no function called "\xc0P". Call solara_api with query to search, or with no arguments for the full list.\x00\x0c  (aliases: \xc0\x01)\x00  [compatibility]wi'
+  entry file 0xdb565b va 0x140db6a5b preview "'aliases'"
+  site 0x140122811 lens []
+   0x1401227f9: adc      byte ptr [rbx + rcx*4 + 0x40], cl
+   0x1401227fd: sbb      bl, ch
+   0x1401227ff: add      eax, dword ptr [rbp + 0x31]
+   0x140122802: ror      byte ptr [rcx + rcx*4 - 0xf], 0xe8
+   0x140122807: and      eax, 0x9000bd8f
+   0x14012280c: mov      edx, 7
+>> 0x140122811: lea      rcx, [rip + 0xc94243]
+   0x140122818: mov      r8, rsi
+   0x14012281b: call     0x140c92be0
+   0x140122820: nop      
+   0x140122821: test     rax, rax
+   0x140122824: mov      qword ptr [rbp + 0xc8], rbx
+   0x14012282b: je       0x1401228d0
+   0x140122831: movabs   rcx, 0x8000000000000004
+   0x14012283b: cmp      qword ptr [rax], rcx
+   0x14012283e: jne      0x1401228d0
+   0x140122844: mov      rdx, qword ptr [rax + 0x10]
+   0x140122848: mov      rax, qword ptr [rax + 0x18]
+   0x14012284c: lea      rax, [rax + rax*8]
+   0x140122850: lea      r8, [rdx + rax*8]
+   0x140122854: lea      rcx, [rbp + 0x1d0]
+   0x14012285b: call     0x140028260
+   0x140122860: nop      
+   0x140122861: mov      rax, qword ptr [rbp + 0x1d8]
+  site 0x14012424b lens []
+   0x140124233: sal      byte ptr [rax + rdx + 0x48], cl
+   0x140124237: mov      ecx, dword ptr [rbp]
+   0x14012423a: mov      r8d, 1
+   0x140124240: call     0x140001090
+   0x140124245: nop      
+   0x140124246: mov      edx, 7
+>> 0x14012424b: lea      rcx, [rip + 0xc92809]
+   0x140124252: mov      r8, qword ptr [rbp + 0x88]
+   0x140124259: call     0x140c92be0
+   0x14012425e: nop      
+   0x14012425f: test     rax, rax
+   0x140124262: je       0x140124180
+   0x140124268: movabs   rcx, 0x8000000000000004
+   0x140124272: cmp      qword ptr [rax], rcx
+   0x140124275: jne      0x140124180
+   0x14012427b: mov      rdx, qword ptr [rax + 0x10]
+   0x14012427f: mov      rax, qword ptr [rax + 0x18]
+   0x140124283: lea      rax, [rax + rax*8]
+   0x140124287: lea      r8, [rdx + rax*8]
+   0x14012428b: lea      rcx, [rbp + 0x40]
+   0x14012428f: call     0x140028260
+   0x140124294: nop      
+   0x140124295: mov      rax, qword ptr [rbp + 0x48]
+   0x140124299: mov      qword ptr [rbp + 0x80], rax
+  site 0x1401246e1 lens [7]
+   0x1401246c9: mov      esi, 0xffff51e9
+   0x1401246ce: push     qword ptr [rcx]
+   0x1401246d0: dec      dword ptr [rax - 0x77]
+   0x1401246d3: jge      0x1401246f5
+   0x1401246d5: mov      qword ptr [rbp + 0x28], r14
+   0x1401246d9: mov      qword ptr [rbp + 0x30], rdi
+   0x1401246dd: mov      qword ptr [rbp + 0x10], rdi
+>> 0x1401246e1: lea      rcx, [rip + 0xc92373]
+   0x1401246e8: mov      edx, 7
+   0x1401246ed: mov      r8, rbx
+   0x1401246f0: call     0x140c92be0
+   0x1401246f5: nop      
+   0x1401246f6: test     rax, rax
+   0x1401246f9: je       0x1401247d9
+   0x1401246ff: movabs   rcx, 0x8000000000000004
+   0x140124709: cmp      qword ptr [rax], rcx
+   0x14012470c: jne      0x1401247d9
+   0x140124712: mov      rdx, qword ptr [rax + 0x10]
+   0x140124716: mov      rax, qword ptr [rax + 0x18]
+   0x14012471a: lea      rax, [rax + rax*8]
+   0x14012471e: lea      r8, [rdx + rax*8]
+   0x140124722: mov      qword ptr [rbp + 0x10], rdi
+   0x140124726: lea      rcx, [rbp - 0x10]
+   0x14012472a: call     0x140028260
+   0x14012472f: nop      
+   0x140124730: mov      r8, qword ptr [rbp]
+   0x140124734: test     r8, r8
+  entry file 0xdb5662 va 0x140db6a62 preview "''"
+  site 0x140124482 lens []
+   0x14012446a: adc      byte ptr [rax - 0x77], cl
+   0x14012446d: js       0x1401244b8
+   0x140124470: lea      eax, [rbp - 0x50]
+   0x140124473: mov      qword ptr [rbp + 0x40], rax
+   0x140124477: lea      rax, [rip + 0x3a1f2]
+   0x14012447e: mov      qword ptr [rbp + 0x48], rax
+>> 0x140124482: lea      rdx, [rip + 0xc925d9]
+   0x140124489: lea      rcx, [rbp - 8]
+   0x14012448d: lea      r8, [rbp + 0x40]
+   0x140124491: call     0x140cfd1d0
+   0x140124496: nop      
+   0x140124497: lea      rdi, [rbx + 8]
+   0x14012449b: mov      rdx, qword ptr [rbp + 0x88]
+   0x1401244a2: test     rdx, rdx
+   0x1401244a5: je       0x1401244b6
+   0x1401244a7: mov      r8d, 1
+   0x1401244ad: mov      rcx, qword ptr [rbp + 0x78]
+   0x1401244b1: call     0x140001090
+   0x1401244b6: mov      rax, qword ptr [rbp + 8]
+   0x1401244ba: mov      qword ptr [rdi + 0x10], rax
+   0x1401244be: movups   xmm0, xmmword ptr [rbp - 8]
+   0x1401244c2: movups   xmmword ptr [rdi], xmm0
+   0x1401244c5: mov      qword ptr [rbx], rsi
+   0x1401244c8: jmp      0x1401243e1
+   0x1401244cd: nop      dword ptr [rax]
+   0x1401244d0: mov      qword ptr [rsp + 0x10], rdx
+   0x1401244d5: push     rbp
+   0x1401244d6: push     r15
+   0x1401244d8: push     r14
+
+#### file 0xdbf9f8 va 0x140dc0df8
+raw: b"\x11\x00\x00\x00\x00\x00\x00\x00T\x03\x00\x00F\x00\x00\x00rawSolara couldn't read the Roblox process's version info. Roblox may be running as administrator while Solara isn't.This Roblox version isn't support"
+  entry file 0xdbf9f8 va 0x140dc0df8 preview '"rawSolara couldn\'t read the Roblox process\'s version info. Roblox may be running as admin'
+  site 0x14020f207 lens []
+   0x14020f1ef: or       eax, 0x8b480000
+   0x14020f1f4: test     eax, eax
+   0x14020f1f6: sldt     word ptr [rax]
+   0x14020f1f9: mov      qword ptr [rbp + 0xe00], rax
+   0x14020f200: mov      qword ptr [rbp + 0xe08], r14
+>> 0x14020f207: lea      rcx, [rip + 0xbb1bea]
+   0x14020f20e: lea      r8, [rbp + 0xdf0]
+   0x14020f215: mov      edx, 3
+   0x14020f21a: call     0x140c92be0
+   0x14020f21f: nop      
+   0x14020f220: movabs   r14, 0x8000000000000000
+   0x14020f22a: test     rax, rax
+   0x14020f22d: je       0x14020f2e3
+   0x14020f233: movabs   rcx, 0x8000000000000003
+   0x14020f23d: cmp      qword ptr [rax], rcx
+   0x14020f240: jne      0x14020f2e3
+   0x14020f246: mov      rcx, qword ptr [rax + 0x10]
+   0x14020f24a: mov      rdx, qword ptr [rax + 0x18]
+   0x14020f24e: call     0x14005a0d0
+   0x14020f253: nop      
+   0x14020f254: test     rax, rax
+   0x14020f257: setne    cl
+   0x14020f25a: cmp      rdx, 1
+
+#### file 0xdbfdf0 va 0x140dc11f0
+raw: b"\x11\x00\x00\x00\x00\x00\x00\x00\xf0\x03\x00\x00\\\x00\x00\x00fileThis tab isn't saved to a file yet. Pass folder and path to choose where to save it.This tab's file is outside Solara's workspace, scripts and aut"
+  entry file 0xdbfdf0 va 0x140dc11f0 preview '"fileThis tab isn\'t saved to a file yet. Pass folder and path to choose where to save it.T'
+  site 0x1402094bf lens [4]
+   0x1402094a7: imul     eax, dword ptr [rax], 0
+   0x1402094aa: mov      rax, qword ptr [rbp + 0xfe8]
+   0x1402094b1: mov      qword ptr [rbp + 0xc78], rax
+   0x1402094b8: mov      qword ptr [rbp + 0xc70], r13
+>> 0x1402094bf: lea      rcx, [rip + 0xbb7d2a]
+   0x1402094c6: mov      edx, 4
+   0x1402094cb: mov      r8, rbx
+   0x1402094ce: call     0x140c92be0
+   0x1402094d3: nop      
+   0x1402094d4: test     rax, rax
+   0x1402094d7: jne      0x1402094e0
+   0x1402094d9: mov      rax, qword ptr [rip + 0x10c5888]
+   0x1402094e0: cmp      qword ptr [rax], rdi
+   0x1402094e3: mov      rcx, qword ptr [rbp + 0xfe8]
+   0x1402094ea: jne      0x14020a44f
+   0x1402094f0: mov      rdx, qword ptr [rax + 0x10]
+   0x1402094f4: mov      r8, qword ptr [rax + 0x18]
+   0x1402094f8: mov      qword ptr [rbp + 0xc78], rcx
+   0x1402094ff: mov      qword ptr [rbp + 0xc70], r13
+   0x140209506: lea      rcx, [rbp + 0x7c0]
+   0x14020950d: call     0x140115e60
+   0x140209512: nop      
+  entry file 0xdbfdf4 va 0x140dc11f4 preview '"This tab isn\'t saved to a file yet. Pass folder and path to choose where to save it.This '
+  site 0x14020a45d lens [84]
+   0x14020a445: add      byte ptr [rbp + rcx*4 + 0x42], cl
+   0x14020a449: xor      cl, ch
+   0x14020a44b: xchg     ebp, eax
+   0x14020a44c: push     rbx
+
+#### file 0xdbfe48 va 0x140dc1248
+raw: b"here to save it.This tab's file is outside Solara's workspace, scripts and autoexec folders, so MCP can't write it. Pass folder and path to save a copy.\xc0\x04.lua\x00overwri"
+  entry file 0xdbfe48 va 0x140dc1248 preview '"This tab\'s file is outside Solara\'s workspace, scripts and autoexec folders, so MCP can\'t'
+  site 0x14020953b lens [136]
+
+
+#### file 0xdbff77 va 0x140dc1377
+raw: b'll be saved as \xc0C. Scripts in autoexec run automatically every time Solara attaches.\x00Save\xbc\x13\xdc@\x01\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x1d\x04\x00\x00\x1e\x00\x00\x00idlink_tabto_folderto_path\xc0\n not foun'
+  NO RECS
+
+#### file 0xdc004e va 0x140dc144e
+raw: b"c?\x00\x05Move \xc0\x04 to \xc0C. Scripts in autoexec run automatically every time Solara attaches.\x00Move\x00\x93\x14\xdc@\x01\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00Can't move a folder into itself\xc0\x0f already exists\x00\x00\x00\x00\x00\x00\x00\x00\xc0\r\xdc@"
+  NO RECS
+
+#### file 0xdc0193 va 0x140dc1593
+raw: b'ateOverwrite\xc0\x01 \xc0C. Scripts in autoexec run automatically every time Solara attaches.\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x14\x05\x00\x00^\x00\x00\x00a filea folder\x04Let \xc0\x08 delete \xc0\x01?\x00 and everything in it\xc0\xc0"'
+  entry file 0xdc018f va 0x140dc158f preview "''"
+  site 0x14020ad48 lens []
+   0x14020ad30: cmp      ebp, esi
+   0x14020ad32: dec      dword ptr [rax - 0x77]
+   0x14020ad35: test     eax, ebx
+
+#### file 0xdc03c0 va 0x140dc17c0
+raw: b"\x11\x00\x00\x00\x00\x00\x00\x00I\x02\x00\x00g\x00\x00\x00The user declined this in Solara. Don't retry it unless they ask you to.\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x84\x02\x00\x00\x19\x00\x00\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x85\x02\x00\x00(\x00\x00\x00opargsmcp:ui-request\x00\x00\x00\x00\xc0\r\xdc@\x01\x00"
+  NO RECS
+
+#### file 0xdc0498 va 0x140dc1898
+raw: b"\x11\x00\x00\x00\x00\x00\x00\x00\x87\x02\x00\x00\x19\x00\x00\x00Solara's window didn't answerSolara's window took too long to answer\x00\x00\x00\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00;\x02\x00\x00\x18\x00\x00\x00mcp:prompt\x00\x00\x00\x00\x00\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00@\x02\x00\x00\x1c\x00\x00\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00"
+  NO RECS
+
+#### file 0xdc090b va 0x140dc1d0b
+raw: b"nsport error: \xc0\x00Couldn't reach Solara's local server.\x0csolara_post \xc0\n returned \xc0\x07 (body \xc0\x08 bytes: \xc0\x01)\x00\x0csolara_post \xc0\x0c: 401 (body \xc0\x17 bytes) \xe2\x80\x94 GUID sent: \xc0\x00Solara's lo"
+  NO RECS
+
+#### file 0xdc0996 va 0x140dc1d96
+raw: b'\x80\x94 GUID sent: \xc0\x00Solara\'s local server rejected this session. Please restart Solara.solara_post: 401 "B" \xe2\x80\x94 user is bannedsolara:banned\x10Solara returned \xc0\x00okSolara\'s l'
+  NO RECS
+
+#### file 0xdc0a0e va 0x140dc1e0e
+raw: b"edsolara:banned\x10Solara returned \xc0\x00okSolara's local server is not ready.\x0csolara_post \xc0\x13 body read failed: \xc0\x00settings.bindiscordRpcEnableddiscord: worker thread running"
+  entry file 0xdc0a0d va 0x140dc1e0d preview "''"
+  site 0x14021d16e lens [100]
+   0x14021d156: cmp      eax, 0x64
+   0x14021d159: mov      r13, qword ptr [rbp + 0x3b0]
+   0x14021d160: jb       0x14021ce04
+   0x14021d166: mov      qword ptr [rbp + 0x70], r15
+   0x14021d16a: mov      qword ptr [rbp + 0x78], r12
+>> 0x14021d16e: lea      rdx, [rip + 0xba4c98]
+   0x14021d175: lea      rcx, [rbp + 0x1d0]
+   0x14021d17c: lea      r8, [rbp + 0x70]
+   0x14021d180: call     0x140cfd1d0
+   0x14021d185: nop      
+   0x14021d186: mov      r15, qword ptr [rbp + 0x1d0]
+   0x14021d18d: mov      rbx, qword ptr [rbp + 0x1d8]
+   0x14021d194: mov      r14, qword ptr [rbp + 0x1e0]
+   0x14021d19b: movabs   rdi, 0x8000000000000005
+   0x14021d1a5: jmp      0x14021d421
+   0x14021d1aa: lea      rcx, [rip + 0xba33bf]
+   0x14021d1b1: call     0x140361f60
+   0x14021d1b6: nop      
+   0x14021d1b7: mov      qword ptr [rbp + 0x180], 0
+
+#### file 0xdc0a20 va 0x140dc1e20
+raw: b"lara returned \xc0\x00okSolara's local server is not ready.\x0csolara_post \xc0\x13 body read failed: \xc0\x00settings.bindiscordRpcEnableddiscord: worker thread running[discord] connecte"
+  entry file 0xdc0a20 va 0x140dc1e20 preview '"okSolara\'s local server is not ready."'
+  site 0x14021d202 lens []
+   0x14021d1ea: jl       0x14021d1a9
+   0x14021d1ec: add      byte ptr [rdi], cl
+   0x14021d1ee: adc      dword ptr [rbp + 0x1a8], eax
+   0x14021d1f4: mov      qword ptr [rbp + 0x1b8], rax
+   0x14021d1fb: mov      qword ptr [rbp + 0x1c0], rdx
+>> 0x14021d202: lea      rdx, [rip + 0xba4c17]
+   0x14021d209: lea      rcx, [rbp + 0x28]
+   0x14021d20d: mov      r8d, 2
+   0x14021d213: call     0x140242260
+   0x14021d218: nop      
+   0x14021d219: mov      byte ptr [rbp + 0x78], 1
+   0x14021d21d: mov      qword ptr [rbp + 0x70], r14
+   0x14021d221: lea      rcx, [rbp + 0x1d0]
+   0x14021d228: lea      rdx, [rbp + 0x180]
+   0x14021d22f: lea      r8, [rbp + 0x28]
+   0x14021d233: lea      r9, [rbp + 0x70]
+   0x14021d237: call     0x1401ecf10
+   0x14021d23c: nop      
+   0x14021d23d: mov      rax, qword ptr [rbp + 0x218]
+   0x14021d244: mov      qword ptr [rbp + 0x340], rax
+   0x14021d24b: movups   xmm0, xmmword ptr [rbp + 0x1d8]
+   0x14021d252: movups   xmm1, xmmword ptr [rbp + 0x1e8]
+
+#### file 0xdc0b13 va 0x140dc1f13
+raw: b'ent\xc0\n connected\x00Solara V3\x1f[discord] set_activity failed: \xc0\x01\n\x00\x18[discord] activity set (\xc0\x02)\n\x00wayra.dev\x00\x00\x00\x00wayra.gg\x00\x00\x00\x00wayra.net^\x1f\xdc@\x01\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00k\x1f\xdc@\x01\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00w\x1f\xdc@\x01\x00\x00\x00\t'
+  entry file 0xdc0b13 va 0x140dc1f13 preview "'Solara V3'"
+  site 0x14021f584 lens []
+   0x14021f56c: movabs   rax, 0x8000000000000001
+   0x14021f576: mov      qword ptr [rbp + 0x9a0], rax
+   0x14021f57d: mov      qword ptr [rbp + 0x9b8], rsi
+>> 0x14021f584: lea      rcx, [rip + 0xba2988]
+   0x14021f58b: mov      qword ptr [rbp + 0x9c0], rcx
+   0x14021f592: mov      qword ptr [rbp + 0x9c8], 9
+   0x14021f59d: mov      qword ptr [rbp + 0x9d0], rax
+   0x14021f5a4: mov      qword ptr [rbp + 0x9e8], rax
+   0x14021f5ab: mov      qword ptr [rbp + 0xa00], rax
+   0x14021f5b2: mov      qword ptr [rbp + 0xa18], rax
+   0x14021f5b9: mov      rcx, qword ptr [rbp + 0xc88]
+   0x14021f5c0: test     rcx, rcx
+   0x14021f5c3: je       0x14021f5e1
+   0x14021f5c5: mov      qword ptr [rbp + 0x9a0], rsi
+   0x14021f5cc: mov      rax, qword ptr [rbp + 0xcf8]
+   0x14021f5d3: mov      qword ptr [rbp + 0x9a8], rax
+  site 0x14021f5f0 lens [9, 20, 1539]
+   0x14021f5d8: add      byte ptr [rax], al
+   0x14021f5da: mov      qword ptr [rbp + 0x9b0], rcx
+   0x14021f5e1: movups   xmm0, xmmword ptr [rbp + 0xba8]
+   0x14021f5e8: mov      qword ptr [rbp - 0x38], rsi
+   0x14021f5ec: mov      qword ptr [rbp - 0x20], rsi
+>> 0x14021f5f0: lea      rax, [rip + 0xba291c]
+   0x14021f5f7: mov      qword ptr [rbp - 0x18], rax
+   0x14021f5fb: mov      qword ptr [rbp - 0x10], 9
+   0x14021f603: mov      qword ptr [rbp - 8], rsi
+   0x14021f607: movups   xmmword ptr [rbp], xmm0
+   0x14021f60b: movabs   rax, 0x8000000000000001
+   0x14021f615: mov      qword ptr [rbp + 0x10], rax
+   0x14021f619: mov      qword ptr [rbp + 0x28], rax
+   0x14021f61d: mov      qword ptr [rbp + 0x40], rax
+   0x14021f621: mov      qword ptr [rbp + 0x58], r15
+   0x14021f625: mov      qword ptr [rbp + 0x80], r15
+   0x14021f62c: mov      qword ptr [rbp + 0x110], r15
+   0x14021f633: mov      word ptr [rbp + 0x158], 0x603
+   0x14021f63c: mov      qword ptr [rbp - 0x58], 1
+
+#### file 0xdc1298 va 0x140dc2698
+raw: b'u&\xdc@\x01\x00\x00\x00\x12\x00\x00\x00\x00\x00\x00\x00copy_dll: canonical DLL missing, seeding from bundled resourcecopy_dll: no bundled DLL eitherSolaraV3.dll not found\x10SolaraV3_loaded_\xc0\x04.dll\x00\x1dcopy_dll: '
+  entry file 0xdc1298 va 0x140dc2698 preview "'copy_dll: canonical DLL missing, seeding from bundled resourcecopy_dll: no bundled DLL ei"
+  site 0x14022b271 lens [16, 62]
+   0x14022b259: ror      byte ptr [rbx], 1
+   0x14022b25b: add      byte ptr [rax], al
+   0x14022b25d: add      cl, byte ptr [rdi]
+   0x14022b25f: test     dword ptr [rbp + 2], esp
+   0x14022b262: add      byte ptr [rax], al
+   0x14022b264: lea      rcx, [rbp + 0xbd8]
+   0x14022b26b: call     0x140050a50
+   0x14022b270: nop      
+>> 0x14022b271: lea      rcx, [rip + 0xb97420]
+   0x14022b278: mov      edx, 0x3e
+   0x14022b27d: call     0x14002cb50
+   0x14022b282: nop      
+   0x14022b283: mov      rax, qword ptr [r15 + 0x88]
+   0x14022b28a: mov      rcx, qword ptr [rax + 0x1370]
+   0x14022b291: add      rcx, 0x10
+   0x14022b295: call     0x140136420
+   0x14022b29a: nop      
+   0x14022b29b: test     rax, rax
+   0x14022b29e: je       0x14022be8b
+   0x14022b2a4: lea      rcx, [rbp + 0xbd0]
+   0x14022b2ab: mov      rdx, rax
+   0x14022b2ae: call     0x14012f230
+   0x14022b2b3: nop      
+   0x14022b2b4: movabs   rax, 0x8000000000000023
+   0x14022b2be: cmp      qword ptr [rbp + 0xbd0], rax
+
+#### file 0xdc130c va 0x140dc270c
+raw: b'3.dll not found\x10SolaraV3_loaded_\xc0\x04.dll\x00\x1dcopy_dll: temp copy ready at \xc0\x00\x1ccopy_dll: temp copy failed: \xc0\x00\x11startup: removed \xc0\x00\x00\x005"\xdc@\x01\x00\x00\x00\x0e\x00\x00\x00\x00\x00\x00\x00\xf9\x00\x00\x00M\x00\x00\x00--cleanup-old\x1cstar'
+  entry file 0xdc130b va 0x140dc270b preview "''"
+  site 0x14022b7e6 lens []
+   0x14022b7ce: sldt     word ptr [rax]
+   0x14022b7d1: mov      qword ptr [rbp + 0x460], rax
+   0x14022b7d8: lea      rax, [rip - 0x22a38f]
+   0x14022b7df: mov      qword ptr [rbp + 0x468], rax
+>> 0x14022b7e6: lea      rdx, [rip + 0xb96f1e]
+   0x14022b7ed: lea      rcx, [rbp + 0xeb8]
+   0x14022b7f4: lea      r8, [rbp + 0x460]
+   0x14022b7fb: call     0x140cfd1d0
+   0x14022b800: nop      
+   0x14022b801: mov      r9, qword ptr [rbp + 0xec0]
+   0x14022b808: mov      rax, qword ptr [rbp + 0xec8]
+   0x14022b80f: mov      qword ptr [rsp + 0x20], rax
+   0x14022b814: lea      rcx, [rbp + 0xf50]
+   0x14022b81b: mov      rdx, qword ptr [rbp + 0xf88]
+   0x14022b822: mov      r8, rbx
+   0x14022b825: mov      qword ptr [rbp + 0xfb0], r9
+   0x14022b82c: call     0x140cd7f40
+   0x14022b831: nop      
+   0x14022b832: mov      rdx, qword ptr [rbp + 0xeb8]
+   0x14022b839: test     rdx, rdx
+   0x14022b83c: je       0x14022b850
+
+#### file 0xdf25dc va 0x140df39dc
+raw: b"fetch failed: \xc0\x00&Couldn't load Solara's API reference (\xc0\x19). Try again in a moment.\x00no Solara domains configured\x00\x00\x00\x00\x00@9\xdf@\x01\x00\x00\x00\x0f\x00\x00\x00\x00\x00\x00\x00U\x00\x00\x00+\x00\x00\x00\xc0\x02: \xc0\x00docs/api.js\x00\x00\x00\x00\x00\x00\x00^:"
+  entry file 0xdf25dc va 0x140df39dc preview '"&Couldn\'t load Solara\'s API reference ("'
+  site 0x14020e808 lens []
+   0x14020e7f0: add      dl, cl
+
+#### file 0xdf261f va 0x140df3a1f
+raw: b"in in a moment.\x00no Solara domains configured\x00\x00\x00\x00\x00@9\xdf@\x01\x00\x00\x00\x0f\x00\x00\x00\x00\x00\x00\x00U\x00\x00\x00+\x00\x00\x00\xc0\x02: \xc0\x00docs/api.js\x00\x00\x00\x00\x00\x00\x00^:\xdf@\x01\x00\x00\x00\x0b\x00\x00\x00\x00\x00\x00\x00@9\xdf@\x01\x00\x00\x00\x0f\x00\x00\x00\x00\x00\x00\x00 \x00\x00\x00<\x00\x00\x00sectionsSolara's API referenc"
+  NO RECS
+
+#### file 0xdf2698 va 0x140df3a98
+raw: b"\x0f\x00\x00\x00\x00\x00\x00\x00 \x00\x00\x00<\x00\x00\x00sectionsSolara's API reference has no sectionssectionworkspacescripts\x00\x00\x00\x17\x13\xdc@\x01\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\xcd:\xdf@\x01\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\xd6:\xdf@\x01\x00\x00\x00\x07\x00\x00\x00\x00\x00\x00\x00SOLARA_BOOTSTRAPPEREnvironment"
+  entry file 0xdf2698 va 0x140df3a98 preview '"sectionsSolara\'s API reference has no sectionssectionworkspacescripts"'
+  site 0x14020d252 lens [8, 16]
+   0x14020d23a: add      eax, 0
+   0x14020d23f: add      byte ptr [rax], al
+   0x14020d241: sub      cl, 0xf3
+   0x14020d244: add      al, byte ptr [rax]
+   0x14020d246: add      byte ptr [rcx + rcx*4 - 0x7b], cl
+   0x14020d24a: js       0x14020d253
+   0x14020d24c: add      byte ptr [rax], al
+   0x14020d24e: add      r8, 0x10
+>> 0x14020d252: lea      rcx, [rip + 0xbe683f]
+   0x14020d259: mov      edx, 8
+   0x14020d25e: call     0x140c92be0
+   0x14020d263: nop      
+   0x14020d264: test     rax, rax
+   0x14020d267: mov      rbx, qword ptr [rbp + 0xfc0]
+   0x14020d26e: je       0x14020d2f9
+   0x14020d274: movabs   rcx, 0x8000000000000004
+   0x14020d27e: cmp      qword ptr [rax], rcx
+   0x14020d281: jne      0x14020d2f9
+   0x14020d283: mov      rdx, qword ptr [rax + 0x10]
+   0x14020d287: mov      rax, qword ptr [rax + 0x18]
+   0x14020d28b: lea      rax, [rax + rax*8]
+   0x14020d28f: lea      r8, [rdx + rax*8]
+   0x14020d293: lea      rcx, [rbp + 0xed0]
+   0x14020d29a: call     0x140064980
+   0x14020d29f: nop      
+   0x14020d2a0: mov      rax, qword ptr [rbp + 0xff0]
+
+#### file 0xdfe441 va 0x140dff841
+raw: b'ropped\x08Skipped \xc0> lines: this client printed faster than Solara could take them\x00mtst\x00\x00\x00\xa0\xf7\xdf@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x90\x01\x00\x00$\x00\x00\x00idlevelclienttext\x00\x00\x00\x00\x00\x00\x00\xa0\xf7\xdf@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00r\x01\x00\x00\x05\x00\x00\x00\xa0\xf7\xdf@\x01\x00\x00'
+  NO RECS
+
+#### file 0xdfe5f0 va 0x140dff9f0
+raw: b'\x11\x00\x00\x00\x00\x00\x00\x00R\x01\x00\x00\x16\x00\x00\x00More lines match. Call again with since set to lastId.Older lines match too. Narrow with min_level, pid or query, or raise limit.moresince is newer th'
+  entry file 0xdfe5f0 va 0x140dff9f0 preview "'More lines match. Call again with since set to lastId.Older lines match too. Narrow with "
+  site 0x140397ad1 lens []
+   0x140397ab9: add      dword ptr [rax], eax
+   0x140397abb: add      byte ptr [rax], al
+   0x140397abd: mov      rcx, rdi
+   0x140397ac0: call     0x140001080
+   0x140397ac5: test     rax, rax
+   0x140397ac8: je       0x140398150
+   0x140397ace: mov      rbx, rax
+>> 0x140397ad1: lea      rax, [rip + 0xa67f18]
+   0x140397ad8: lea      rdx, [rip + 0xa67f47]
+   0x140397adf: test     r15b, r15b
+   0x140397ae2: cmovne   rdx, rax
+   0x140397ae6: mov      rcx, rbx
+   0x140397ae9: mov      r8, rdi
+   0x140397aec: call     0x140d1ee80
+   0x140397af1: movabs   rax, 0x8000000000000003
+   0x140397afb: mov      qword ptr [rbp + 0x200], rax
+   0x140397b02: mov      qword ptr [rbp + 0x208], rdi
+   0x140397b09: mov      qword ptr [rbp + 0x210], rbx
+   0x140397b10: mov      qword ptr [rbp + 0x218], rdi
+   0x140397b17: mov      byte ptr [rbp + 0x2b9], 1
+   0x140397b1e: lea      rcx, [rip + 0xa67f4c]
+
+#### file 0xe04550 va 0x140e05950
+raw: b'\x11\x00\x00\x00\x00\x00\x00\x00\xd5\x01\x00\x00\x0e\x00\x00\x00The user did not allow this connection in Solara.connection not approvedserverall branches are disabled and there is no else branch\x00\x00\x00\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00'
+  entry file 0xe04550 va 0x140e05950 preview "'The user did not allow this connection in Solara.connection not approvedserverall branche"
+  site 0x140449788 lens [49]
+   0x140449770: add      al, byte ptr [rax]
+   0x140449772: add      byte ptr [rax - 0x73], cl
+   0x140449775: mov      eax, 0x2a0
+   0x14044977a: mov      qword ptr [rbp + 0x2b8], r13
+   0x140449781: mov      qword ptr [rbp + 0x2b0], r15
+>> 0x140449788: lea      r8, [rip + 0x9bc1c1]
+   0x14044978f: mov      r9d, 0x31
+   0x140449795: mov      rcx, rdi
+   0x140449798: call     0x14010b800
+   0x14044979d: nop      
+   0x14044979e: mov      r14, qword ptr [rbp + 0x2d0]
+   0x1404497a5: mov      qword ptr [r14 + 0x2e8], rbx
+   0x1404497ac: mov      qword ptr [r14 + 0x2f0], rdi
+   0x1404497b3: mov      byte ptr [r14 + 0x318], 0
+   0x1404497bb: lea      rdx, [r14 + 0x2e8]
+   0x1404497c2: lea      rcx, [rbp + 0x1e0]
+   0x1404497c9: mov      qword ptr [rbp + 0x2a8], rdx
+   0x1404497d0: mov      r8, qword ptr [rbp + 0x298]
+   0x1404497d7: call     0x140447360
+   0x1404497dc: nop      
+
+#### file 0xe046f9 va 0x140e05af9
+raw: b'er \xc0\x07, host \xc0\x01)\x00Too many MCP clients are connected to Solara.\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x91\x01\x00\x00G\x00\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\xb2\x01\x00\x00\x19\x00\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\xb5\x01\x00\x00.\x00\x00\x00\rmcp: session \xc0\x07 closed\x00\rmcp: s'
+  entry file 0xe046f9 va 0x140e05af9 preview "'Too many MCP clients are connected to Solara.'"
+  site 0x140447ebb lens [45]
+   0x140447ea3: add      al, 0x24
+   0x140447ea5: cmp      al, 2
+   0x140447ea7: je       0x14044851f
+   0x140447ead: mov      rax, qword ptr [rbp + 0x2d0]
+   0x140447eb4: lea      rbx, [rax + 0x1b0]
+>> 0x140447ebb: lea      r8, [rip + 0x9bdc37]
+   0x140447ec2: mov      r9d, 0x2d
+   0x140447ec8: mov      rcx, rbx
+   0x140447ecb: xor      edx, edx
+   0x140447ecd: call     0x14010b800
+   0x140447ed2: nop      
+   0x140447ed3: mov      rax, qword ptr [rbp + 0x2c8]
+   0x140447eda: mov      r14, qword ptr [rbp + 0x2d0]
+   0x140447ee1: mov      qword ptr [r14 + 0x1f8], rax
+   0x140447ee8: mov      qword ptr [r14 + 0x200], rbx
+   0x140447eef: mov      byte ptr [r14 + 0x228], 0
+   0x140447ef7: lea      rdx, [r14 + 0x1f8]
+   0x140447efe: lea      rcx, [rbp + 0x1e0]
+   0x140447f05: mov      qword ptr [rbp + 0x2c8], rdx
+   0x140447f0c: mov      r8, qword ptr [rbp + 0x298]
+
+#### file 0xe049fb va 0x140e05dfb
+raw: b"nsport error: \xc0\x00Couldn't reach Solara's local server.\x0csolara_post \xc0\n returned \xc0\x07 (body \xc0\x08 bytes: \xc0\x01)\x00\x0csolara_post \xc0\x0c: 401 (body \xc0\x17 bytes) \xe2\x80\x94 GUID sent: \xc0\x00Solara's lo"
+  NO RECS
+
+#### file 0xe04afe va 0x140e05efe
+raw: b"edsolara:banned\x10Solara returned \xc0\x00Solara's local server is not ready.\x00\x00\x00\x00\x00\xf0\xd4\x04@\x01\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xbe\x04\x00\x00\x1d\x00\x00\x00\x0csolara_post \xc0\x13 body read failed: \xc0\x00User-AgentMozilla/5.0 (W"
+  entry file 0xe04afd va 0x140e05efd preview "''"
+  site 0x1405600b4 lens [8, 100]
+
+
+#### file 0xe04a86 va 0x140e05e86
+raw: b'\x80\x94 GUID sent: \xc0\x00Solara\'s local server rejected this session. Please restart Solara.solara_post: 401 "B" \xe2\x80\x94 user is bannedsolara:banned\x10Solara returned \xc0\x00Solara\'s loc'
+  NO RECS
+
+#### file 0xe04b10 va 0x140e05f10
+raw: b"lara returned \xc0\x00Solara's local server is not ready.\x00\x00\x00\x00\x00\xf0\xd4\x04@\x01\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xbe\x04\x00\x00\x1d\x00\x00\x00\x0csolara_post \xc0\x13 body read failed: \xc0\x00User-AgentMozilla/5.0 (Windows NT 10.0; Wi"
+  NO RECS
+
+#### file 0xe04c68 va 0x140e06068
+raw: b'A`\xe0@\x01\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00Solara theme\x00\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x14\x08\x00\x00\x1b\x00\x00\x00lualuau\x00\x90`\xe0@\x01\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00\x93`\xe0@\x01\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00Lua scriptstxt\x00\x00\xc3`\xe0@\x01\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00Text files\x00\x00\x00\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xd7\x07\x00\x00M\x00'
+  entry file 0xe04c68 va 0x140e06068 preview "'Solara theme'"
+  site 0x140523b18 lens [4, 12, 13]
+   0x140523b00: add      byte ptr [rax], al
+   0x140523b02: add      dword ptr [rax - 0x73], ecx
+   0x140523b05: add      eax, 0x8e253e
+   0x140523b0a: mov      qword ptr [rsp + 0x20], rax
+   0x140523b0f: mov      qword ptr [rsp + 0x28], 2
+>> 0x140523b18: lea      r8, [rip + 0x8e2549]
+   0x140523b1f: lea      rcx, [rbp + 0x2f0]
+   0x140523b26: mov      r9d, 0xc
+   0x140523b2c: mov      rdx, rbx
+   0x140523b2f: call     0x1403cd0f0
+   0x140523b34: nop      
+   0x140523b35: mov      rax, qword ptr [rbp + 0x8a0]
+   0x140523b3c: mov      byte ptr [rax + 0x290b], 0
+   0x140523b43: mov      rdx, qword ptr [rbp + 0x3c0]
+   0x140523b4a: mov      rcx, qword ptr [rbp + 0x3c8]
+   0x140523b51: mov      rax, qword ptr [rbp + 0x878]
+   0x140523b58: mov      qword ptr [rbp + 0x3c0], rax
+   0x140523b5f: mov      rax, qword ptr [rbp + 0x888]
+   0x140523b66: mov      qword ptr [rbp + 0x3c8], rax
+
+#### file 0xe04da8 va 0x140e061a8
+raw: b'\n\x00\x00\x00\x00\x00\x00\x00\\\x08\x00\x009\x00\x00\x00SolaraUI/3.0\x00\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xd4\x05\x00\x00C\x00\x00\x00\x10server returned \xc0\x00that URL is not a supported image (png, jpg, gif, webp or bmp)\x15theme image: fetched \xc0\x08 byte'
+  entry file 0xe04da8 va 0x140e061a8 preview "'SolaraUI/3.0'"
+  site 0x1404c7a03 lens [10, 12]
+   0x1404c79eb: lea      r8, [rip + 0x8ed42e]
+   0x1404c79f2: lea      rcx, [rbp + 0x3e0]
+   0x1404c79f9: lea      r9, [rbp - 0x50]
+   0x1404c79fd: call     0x1400f84f0
+   0x1404c7a02: nop      
+>> 0x1404c7a03: lea      rax, [rip + 0x93e79e]
+   0x1404c7a0a: mov      qword ptr [rsp + 0x20], rax
+   0x1404c7a0f: mov      qword ptr [rsp + 0x28], 0xc
+   0x1404c7a18: lea      r8, [rip + 0x93e55d]
+   0x1404c7a1f: lea      rcx, [rbp - 0x50]
+   0x1404c7a23: lea      rdx, [rbp + 0x3e0]
+   0x1404c7a2a: mov      r9d, 0xa
+   0x1404c7a30: call     0x1401a0010
+   0x1404c7a35: nop      
+   0x1404c7a36: lea      rcx, [rbp - 0x50]
+   0x1404c7a3a: call     0x14082fe90
+   0x1404c7a3f: nop      
+   0x1404c7a40: mov      r12, qword ptr [rbp + 0x910]
+   0x1404c7a47: mov      qword ptr [r12 + 0xd78], rax
+   0x1404c7a4f: mov      qword ptr [r12 + 0xd80], rdx
+
+#### file 0xe05200 va 0x140e06600
+raw: b'\n\x00\x00\x00\x00\x00\x00\x00a\x08\x00\x009\x00\x00\x00no reachable Solara domain\x08https://\xc0\x01/\x00background.\x0bbackground.\xc0\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\xa6\x06\x00\x00%\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x07\x00\x00\x19\x00\x00\x00editor_background.\x12editor_background.\xc0'
+  NO RECS
+
+#### file 0xe05c71 va 0x140e07071
+raw: b"s, \xc0\n creators)\x00Solara's MCP server isn't downloaded yet. It arrives with Solara's updatessrc\\mcp_apps.rs\x00removedfromto\x05mcp: \xc0\x08 solara \xc0\x01 \xc0\x00\x00\x00\x00\xbbp\xe0@\x01\x00\x00\x00\x0f\x00\x00\x00\x00\x00\x00\x00%\x01\x00\x00R\x00\x00"
+  NO RECS
+
+#### file 0x5c2362 va 0x1405c2f62
+raw: b'\xa3\xffH\x85\xc0\x0f\x84[[\x07\x00I\x89\xc6H\xbeSolara VH\x890\xc6@\x083\xe8J\xe1\xa3\xff\xb9\x05\x00\x00\x00\xba\x01\x00\x00\x00\xe8\xfb\xe0\xa3\xffH\x85\xc0L\x89\xb5P=\x00\x00\x0f\x844[\x07\x00I\x89\xc7\xc6@\x040\xc7\x000.1.\xe8\x19\xe1\xa3\xff\xb9\r\x00\x00\x00\xba\x01\x00\x00\x00\xe8\xca\xe0\xa3\xffH\x85\xc0L\x89\xbdH=\x00\x00\x0f\x84\x18[\x07\x00I\x89\xc4H\xb8olara.v3I\x89D$\x05H\xb8com.solaI\x89\x04$\xe8\xd5\xe0\xa3\xff\xb9\xc8\x02\x00\x00\xba\x08\x00\x00\x00\xe8\x86\xe0'
+  NO RECS
+
+#### file 0x5c2f62 va 0x1405c3b62
+raw: b'H\x89\x85\xe0\x19\x00\x00H\xc7\x85\xe8\x19\x00\x00\t\x00\x00\x00H\x89\x8d\xf0\x19\x00\x00H\xc7\x85\x08\x1a\x00\x00\x05\x00\x00\x00H\x8b\x85H=\x00\x00H\x89\x85\x10\x1a\x00\x00H\xc7\x85\x18\x1a\x00\x00\x05\x00\x00\x00H\xc7\x85\xe0\x17\x00\x00\r\x00\x00\x00H\x8b\x85\x18\x1f\x00\x00H\x89\x85\xe8\x17\x00\x00H\xc7\x85\xf0\x17\x00\x00\r\x00\x00\x00H\x8d\x8d0\t\x00\x00H\x8d\x9504\x00\x00A\xb8p\x04\x00\x00\xe8\xb4\xb2u\x00H\x8d\x8d\xf8\x17\x00\x00H\x8d\x95 ;\x00\x00A\xb8\xc8\x01\x00\x00\xe8\x9b\xb2u\x00H\x8d\x8d\xa0\r\x00\x00H\x8d\x95p\x1f\x00\x00A\xb8@\n\x00'
+  NO RECS

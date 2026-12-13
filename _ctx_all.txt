@@ -1,0 +1,150 @@
+﻿==== Solara V3 ====
+0x00d4db31 b'to load\x00' [b'Solara V3'] b' \xe2\x80\x94 failed to loadSolar'
+0x00d4dd3a b'he DLL.\x00' [b'Solara V3'] b' \xe2\x80\x94 core DLL failed to '
+0x00d4de9e b'e app).\x00' [b'Solara V3'] b' \xe2\x80\x94 core DLL missing\x10un'
+0x00daf00b b'NIC: \xc0\x00/' [b'Solara V3'] b' hit a fatal error and h'
+0x00daf0d0 b'utable.\x00' [b'Solara V3'] b' \xe2\x80\x94 fatal error\rUNAVAIL'
+0x00dc0b13 b'nnected\x00' [b'Solara V3'] b'\x1f[discord] set_activity '
+0x00e1403b b'\x00\x00\x00\x00\x02you' [b'Solara V3'] b' IDEsolara-v3core:path:d'
+-- count 7
+==== Solara's ====
+0x00db4ae8 b'\x0e\x01\x00\x00-\x00\x00\x00' [b"Solara's"] b' editor reported an erro'
+0x00db4b2a b'y using ' [b"Solara's"] b' MCP pipe.queryquery can'
+0x00db55b6 b'hing in ' [b"Solara's"] b' API matches "\xc0M". Try a'
+0x00dbfe63 b'outside ' [b"Solara's"] b' workspace, scripts and '
+0x00dc0498 b'\x87\x02\x00\x00\x19\x00\x00\x00' [b"Solara's"] b" window didn't answerSol"
+0x00dc04b5 b't answer' [b"Solara's"] b' window took too long to'
+0x00dc091a b't reach ' [b"Solara's"] b' local server.\x0csolara_po'
+0x00dc0996 b'sent: \xc0\x00' [b"Solara's"] b' local server rejected t'
+0x00dc0a22 b'ned \xc0\x00ok' [b"Solara's"] b' local server is not rea'
+0x00df25eb b"'t load " [b"Solara's"] b' API reference (\xc0\x19). Try'
+0x00df26a0 b'sections' [b"Solara's"] b' API reference has no se'
+0x00dfe727 b'so only ' [b"Solara's"] b' own messages appear her'
+0x00e04a0a b't reach ' [b"Solara's"] b' local server.\x0csolara_po'
+0x00e04a86 b'sent: \xc0\x00' [b"Solara's"] b' local server rejected t'
+0x00e04b10 b'urned \xc0\x00' [b"Solara's"] b' local server is not rea'
+0x00e05c71 b'eators)\x00' [b"Solara's"] b" MCP server isn't downlo"
+0x00e05cab b'es with ' [b"Solara's"] b' updatessrc\\mcp_apps.rs\x00'
+-- count 17
+==== Solara. ====
+0x00dc03da b'this in ' [b'Solara.'] b" Don't retry it unless t"
+0x00dc09d2 b'restart ' [b'Solara.'] b'solara_post: 401 "B" \xe2\x80\x94'
+0x00e0457a b'tion in ' [b'Solara.'] b'connection not approveds'
+0x00e0471f b'cted to ' [b'Solara.'] b'\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x91\x01\x00\x00G\x00'
+0x00e04ac2 b'restart ' [b'Solara.'] b'solara_post: 401 "B" \xe2\x80\x94'
+-- count 5
+==== SolaraTab ====
+0x00d4d73c b'ed on \xc0\x00' [b'SolaraTab'] b'\x05port \xc07 owner: nothing '
+-- count 1
+==== Solara ====
+0x0022268c b'\x0f\x85\r\x01\x00\x00H\xb8' [b'Solara'] b'V3H\x8b\x0fH1\xc1\x8bW\x08H\x81\xf2.exeH\t\xca\x0f\x84\xd9'
+0x00226dd5 b'\x0f\x1f\x00I\x8b;H\xbb' [b'Solara'] b'V3H1\xdfA\x8b[\x08H\x81\xf3.dllH\t\xfb\x0f\x84c\x01\x00'
+0x00226df9 b'\x01\x00\x00I\x8b;H\xbb' [b'Solara'] b'V3H1\xdfE\x8b[\x08I\x81\xf3.exe\xe9i\xff\xff\xffA\x80\xbe'
+0x002277ae b'\x0cu$L\x8b\x08I\xba' [b'Solara'] b'V3M1\xd1D\x8bP\x08I\x81\xf2.exeM\t\xca\x0f\x84\x0c\x03\x00'
+0x002280d8 b'\x8b@\x18H\x8b\x08H\xba' [b'Solara'] b'V3H1\xd1\x8b@\x08H5.exeH\t\xc8\x0f\x844\xec\xff\xffA'
+0x004485e4 b'\x00\x00H\x8d}`H\xb9' [b'Solara'] b'V3H\x89\x08H\xbb\x03\x00\x00\x00\x00\x00\x00\x80H\x89\x9d\xe0\x00\x00\x00H\xc7'
+0x0044fcca b'c\x04\x81H\x01\xc8I\xbc' [b'Solara'] b'V3L\x89\xbd\xb8\x04\x00\x00\xff\xe0H\x8d\rVe\x9b\x00\xba\x1c\x00\x00\x00\xe8'
+0x004a81f4 b'\x8d\x9d\x80\x03\x00\x00I\xbc' [b'Solara'] b'V3\x0f\x1f@\x00H\x8b\x86\xb0&\x00\x00H;\x86\xb8&\x00\x00\x0f\x84f\x02'
+0x004b7003 b'\x0cu\xd2H\x8b\x02H\xb9' [b'Solara'] b'V3H1\xc8\x8bJ\x08H\x81\xf1.dllH\t\xc1\x0f\x84\x89\x00\x00\x00'
+0x004b7026 b'\x00\x00\x00H\x8b\x02H\xb9' [b'Solara'] b'V3H1\xc8\x8bJ\x08H\x81\xf1.exeH\t\xc1u\x90\xebhff'
+0x004b71da b'tKH\x83\xf9\x0cI\xb8' [b'Solara'] b'V3ueH\x8b\x08L1\xc1\x8bP\x08H\x81\xf2.exeH\t\xca\x0f'
+0x005bc025 b'\x0f\x1f\x00I\x8b;H\xbb' [b'Solara'] b'V3H1\xdfA\x8b[\x08H\x81\xf3.dllH\t\xfb\x0f\x847\x01\x00'
+0x005bc049 b'\x01\x00\x00I\x8b;H\xbb' [b'Solara'] b'V3H1\xdfE\x8b[\x08I\x81\xf3.exe\xe9i\xff\xff\xffA\x80\xbe'
+0x005bc875 b'\x0cu$L\x8b\tI\xba' [b'Solara'] b'V3M1\xd1D\x8bQ\x08I\x81\xf2.exeM\t\xca\x0f\x84\x0b\x03\x00'
+0x005bd1a2 b'\x8b@\x18H\x8b\x08H\xba' [b'Solara'] b'V3H1\xd1\x8b@\x08H5.exeH\t\xc8\x0f\x84\xbf\xed\xff\xffA'
+0x005c2362 b'[\x07\x00I\x89\xc6H\xbe' [b'Solara'] b' VH\x890\xc6@\x083\xe8J\xe1\xa3\xff\xb9\x05\x00\x00\x00\xba\x01\x00\x00\x00'
+0x00d4d73c b'ed on \xc0\x00' [b'Solara'] b'Tab\x05port \xc07 owner: nothi'
+0x00d4d9c7 b'eparing ' [b'Solara'] b'V3.dlldll load: Start() '
+0x00d4db31 b'to load\x00' [b'Solara'] b' V3 \xe2\x80\x94 failed to loadSo'
+0x00d4db4d b' to load' [b'Solara'] b' failed to load. Please '
+0x00d4db73 b'restart ' [b'Solara'] b" and try again.'dll load"
+0x00d4dc77 b'led: \xc0\x00#' [b'Solara'] b'V3.dll could not be load'
+0x00d4dd3a b'he DLL.\x00' [b'Solara'] b' V3 \xe2\x80\x94 core DLL failed '
+0x00d4dd99 b'ady: \xc0\x00 ' [b'Solara'] b'V3.dll is not available:'
+0x00d4de9e b'e app).\x00' [b'Solara'] b' V3 \xe2\x80\x94 core DLL missing'
+0x00daf00b b'NIC: \xc0\x00/' [b'Solara'] b' V3 hit a fatal error an'
+0x00daf0d0 b'utable.\x00' [b'Solara'] b' V3 \xe2\x80\x94 fatal error\rUNAV'
+0x00db48e9 b' client ' [b'Solara'] b' can see\x00pidsrc\\mcp_brid'
+0x00db4ae8 b'\x0e\x01\x00\x00-\x00\x00\x00' [b'Solara'] b"'s editor reported an er"
+0x00db4b2a b'y using ' [b'Solara'] b"'s MCP pipe.queryquery c"
+0x00db4fca b'\\.\\pipe\\' [b'Solara'] b'V3.MCP.\xc0\x00\xc0\x10 is larger th'
+0x00db502a b'ect, so ' [b'Solara'] b' left it alone. Use Copy'
+0x00db5057 b' to add ' [b'Solara'] b" by hand\x00\xc0\x13 isn't plain "
+0x00db5083 b'\xc0A), so ' [b'Solara'] b' left it alone. Use Copy'
+0x00db50b0 b' to add ' [b'Solara'] b" by hand\x00\x0eCouldn't read "
+0x00db5241 b'ers, so ' [b'Solara'] b' left it alone\x00claude_de'
+0x00db55b6 b'hing in ' [b'Solara'] b'\'s API matches "\xc0M". Try'
+0x00db5663 b'aliases\x1f' [b'Solara'] b' has no function called '
+0x00dbf120 b'\x05\x05\x05\x05\x05\x05\x05\x05' [b'Solara'] b'V3_loaded_cBlocked\x00\x00\x00\x00\x00\x00'
+0x00dbf9fb b'\x00F\x00\x00\x00raw' [b'Solara'] b" couldn't read the Roblo"
+0x00dbfa60 b'r while ' [b'Solara'] b" isn't.This Roblox versi"
+0x00dbfaa4 b'sion of ' [b'Solara'] b' (version mismatch).scri'
+0x00dbfe63 b'outside ' [b'Solara'] b"'s workspace, scripts an"
+0x00dbffab b'ry time ' [b'Solara'] b' attaches.\x00Save\xbc\x13\xdc@\x01\x00\x00\x00\x04'
+0x00dc0082 b'ry time ' [b'Solara'] b' attaches.\x00Move\x00\x93\x14\xdc@\x01\x00\x00\x00'
+0x00dc01c7 b'ry time ' [b'Solara'] b' attaches.\x00\xc0\r\xdc@\x01\x00\x00\x00\x11\x00\x00\x00\x00'
+0x00dc03da b'this in ' [b'Solara'] b". Don't retry it unless "
+0x00dc0498 b'\x87\x02\x00\x00\x19\x00\x00\x00' [b'Solara'] b"'s window didn't answerS"
+0x00dc04b5 b't answer' [b'Solara'] b"'s window took too long "
+0x00dc091a b't reach ' [b'Solara'] b"'s local server.\x0csolara_"
+0x00dc0996 b'sent: \xc0\x00' [b'Solara'] b"'s local server rejected"
+0x00dc09d2 b'restart ' [b'Solara'] b'.solara_post: 401 "B" \xe2\x80'
+0x00dc0a0e b':banned\x10' [b'Solara'] b" returned \xc0\x00okSolara's l"
+0x00dc0a22 b'ned \xc0\x00ok' [b'Solara'] b"'s local server is not r"
+0x00dc0b13 b'nnected\x00' [b'Solara'] b' V3\x1f[discord] set_activi'
+0x00dc0e0b b'pdate=\xc0\x00' [b'Solara'] b'V3.exe\x00\x0b"\xdc@\x01\x00\x00\x00\x0c\x00\x00\x00\x00\x00\x00\x00u'
+0x00dc0eef b'yslaunch' [b'Solara'] b'V3.dllSLaunch.exesolara-'
+0x00dc12f5 b'L either' [b'Solara'] b'V3.dll not found\x10SolaraV'
+0x00dc130c b't found\x10' [b'Solara'] b'V3_loaded_\xc0\x04.dll\x00\x1dcopy_d'
+0x00df25eb b"'t load " [b'Solara'] b"'s API reference (\xc0\x19). T"
+0x00df2622 b'ent.\x00no ' [b'Solara'] b' domains configured\x00\x00\x00\x00\x00'
+0x00df26a0 b'sections' [b'Solara'] b"'s API reference has no "
+0x00dfe46a b'er than ' [b'Solara'] b' could take them\x00mtst\x00\x00\x00'
+0x00dfe693 b'y line: ' [b'Solara'] b' restarted or the consol'
+0x00dfe6f2 b'on.This ' [b'Solara'] b" build doesn't stream ga"
+0x00dfe727 b'so only ' [b'Solara'] b"'s own messages appear h"
+0x00e0457a b'tion in ' [b'Solara'] b'.connection not approved'
+0x00e0471f b'cted to ' [b'Solara'] b'.\x00\x00\xf6X\xe0@\x01\x00\x00\x00\x11\x00\x00\x00\x00\x00\x00\x00\x91\x01\x00\x00G'
+0x00e04a0a b't reach ' [b'Solara'] b"'s local server.\x0csolara_"
+0x00e04a86 b'sent: \xc0\x00' [b'Solara'] b"'s local server rejected"
+0x00e04ac2 b'restart ' [b'Solara'] b'.solara_post: 401 "B" \xe2\x80'
+0x00e04afe b':banned\x10' [b'Solara'] b" returned \xc0\x00Solara's loc"
+0x00e04b10 b'urned \xc0\x00' [b'Solara'] b"'s local server is not r"
+0x00e04c68 b'\x04\x00\x00\x00\x00\x00\x00\x00' [b'Solara'] b' theme\x00\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00'
+0x00e04da8 b'\\\x08\x00\x009\x00\x00\x00' [b'Solara'] b'UI/3.0\x00\x00\x00\x00`]\xe0@\x01\x00\x00\x00\n\x00\x00\x00\x00\x00'
+0x00e0520d b'achable ' [b'Solara'] b' domain\x08https://\xc0\x01/\x00back'
+0x00e05c71 b'eators)\x00' [b'Solara'] b"'s MCP server isn't down"
+0x00e05cab b'es with ' [b'Solara'] b"'s updatessrc\\mcp_apps.r"
+0x00e1403b b'\x00\x00\x00\x00\x02you' [b'Solara'] b' V3 IDEsolara-v3core:pat'
+0x00fdc694 b'ist\x9c\x01\x00\x00\x00' [b'Solara'] b'V3.pdb\x00\x00\x00\x00\xc2\x02\x00\x00H\x00\x00\x00H\x00\x00\x00\x00\x00'
+-- count 80
+
+==== start_solara: ====
+0x00d4d50d b'led: \xc0\x00\x1e' [b'start_solara:'] b' loading library \xc0\x00start'
+0x00d4d52d b'brary \xc0\x00' [b'start_solara:'] b' library loaded, resolvi'
+0x00d4d567 b'olStart(' [b'start_solara:'] b' calling Start() with gu'
+0x00d4d592 b'guid \xc0\x00\x1f' [b'start_solara:'] b' Start() returned \xc0\x00&sta'
+0x00d4d5b4 b'rned \xc0\x00&' [b'start_solara:'] b' Start symbol not found:'
+0x00d4d5dd b'und: \xc0\x00"' [b'start_solara:'] b' LoadLibrary failed: \xc0\x00b'
+-- count 6
+==== [solara] ====
+0x00d4dc36 b'a:ready\x1a' [b'[solara]'] b' failed to start: \xc0\x01\n\x00\x1fd'
+0x00d4dd60 b'to load\x18' [b'[solara]'] b' DLL not ready: \xc0\x01\n\x00\x19dll'
+-- count 2
+==== .solara-tmp ====
+0x00db50d4 b'd \xc0\x02: \xc0\x00' [b'.solara-tmp'] b'nameinstalledaddedotherC'
+-- count 1
+==== .solara- ====
+0x0011d10a b'\x8b\xa5 \x01\x00\x00H\xb8' [b'.solara-'] b'J\x89\x04!B\xc7D!\x07-tmpI\x83\xc4\x0bH\x8b\x85\x10\x01\x00\x00'
+0x00db50d4 b'd \xc0\x02: \xc0\x00' [b'.solara-'] b'tmpnameinstalledaddedoth'
+-- count 2
+==== -tmp ====
+0x0011d11b b'\x89\x04!B\xc7D!\x07' [b'-tmp'] b'I\x83\xc4\x0bH\x8b\x85\x10\x01\x00\x00H\x89E@H\x89M8L\x89\xe2L\x8b'
+0x00db50db b'\x00.solara' [b'-tmp'] b'nameinstalledaddedotherC'
+-- count 2
+==== SOLARA_ ====
+0x00db5512 b' search.' [b'SOLARA_'] b'DOCSnot the API referenc'
+0x00df2710 b'\x07\x00\x00\x00\x00\x00\x00\x00' [b'SOLARA_'] b'BOOTSTRAPPEREnvironmentm'
+0x00df2741 b'removed ' [b'SOLARA_'] b'BOOTSTRAPPER from user e'
+0x00df28cb b'ration: ' [b'SOLARA_'] b'BOOTSTRAPPER not set; ma'
+-- count 4

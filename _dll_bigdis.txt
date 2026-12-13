@@ -1,0 +1,3047 @@
+00018017f000: 29 84 6b 73 b4 45 49           sub dword ptr [rbx + rbp*2 + 0x4945b473], eax
+00018017f007: 03 c2                          add eax, edx
+00018017f009: 22 c2                          and al, dl
+00018017f00b: 0f b6 c0                       movzx eax, al
+00018017f00e: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f014: 41 02 ca                       add cl, r10b
+00018017f017: 02 d1                          add dl, cl
+00018017f019: 80 c2 a4                       add dl, 0xa4
+00018017f01c: 80 ea 7c                       sub dl, 0x7c
+00018017f01f: e9 59 ff ff ff                 jmp 0x18017ef7d
+00018017f024: 41 0f b6 d3                    movzx edx, r11b
+00018017f028: 48 b8 9a ee 65 cd 83 94 8a 3c  movabs rax, 0x3c8a9483cd65ee9a
+00018017f032: 49 03 c2                       add rax, r10
+00018017f035: 22 c2                          and al, dl
+00018017f037: 0f b6 c0                       movzx eax, al
+00018017f03a: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f040: 41 02 ca                       add cl, r10b
+00018017f043: 02 d1                          add dl, cl
+00018017f045: 80 c2 9a                       add dl, 0x9a
+00018017f048: 80 ea 36                       sub dl, 0x36
+00018017f04b: 0f b6 fa                       movzx edi, dl
+00018017f04e: 49 8d 04 19                    lea rax, [r9 + rbx]
+00018017f052: 48 83 f8 40                    cmp rax, 0x40
+00018017f056: 0f 84 14 06 00 00              je 0x18017f670
+00018017f05c: 49 8d 81 00 04 00 00           lea rax, [r9 + 0x400]
+00018017f063: 48 3b d8                       cmp rbx, rax
+00018017f066: 0f 86 f8 02 00 00              jbe 0x18017f364
+00018017f06c: 41 0f b6 d3                    movzx edx, r11b
+00018017f070: 48 b8 fa d5 24 91 78 e5 63 8e  movabs rax, 0x8e63e5789124d5fa
+00018017f07a: 49 03 c2                       add rax, r10
+00018017f07d: 22 c2                          and al, dl
+00018017f07f: 0f b6 c0                       movzx eax, al
+00018017f082: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f088: 41 02 ca                       add cl, r10b
+00018017f08b: 02 d1                          add dl, cl
+00018017f08d: 80 c2 fa                       add dl, 0xfa
+00018017f090: 80 c2 2a                       add dl, 0x2a
+00018017f093: e9 46 ff ff ff                 jmp 0x18017efde
+00018017f098: 41 0f b6 d3                    movzx edx, r11b
+00018017f09c: 48 b8 fc b9 19 b2 b1 53 e3 4b  movabs rax, 0x4be353b1b219b9fc
+00018017f0a6: 49 03 c2                       add rax, r10
+00018017f0a9: 22 c2                          and al, dl
+00018017f0ab: 0f b6 c0                       movzx eax, al
+00018017f0ae: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f0b4: 41 02 ca                       add cl, r10b
+00018017f0b7: 02 d1                          add dl, cl
+00018017f0b9: 80 c2 fc                       add dl, 0xfc
+00018017f0bc: 80 c2 1c                       add dl, 0x1c
+00018017f0bf: e9 d8 07 00 00                 jmp 0x18017f89c
+00018017f0c4: 41 0f b6 d3                    movzx edx, r11b
+00018017f0c8: 48 b8 f8 b2 31 6a 51 8f 55 b4  movabs rax, 0xb4558f516a31b2f8
+00018017f0d2: 49 03 c2                       add rax, r10
+00018017f0d5: 22 c2                          and al, dl
+00018017f0d7: 0f b6 c0                       movzx eax, al
+00018017f0da: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f0e0: 41 02 ca                       add cl, r10b
+00018017f0e3: 02 d1                          add dl, cl
+00018017f0e5: 80 c2 f8                       add dl, 0xf8
+00018017f0e8: 80 c2 38                       add dl, 0x38
+00018017f0eb: 0f b6 fa                       movzx edi, dl
+00018017f0ee: e9 3d 07 00 00                 jmp 0x18017f830
+00018017f0f3: 41 0f b6 d3                    movzx edx, r11b
+00018017f0f7: 48 b8 f4 ab 49 22 f1 ca c7 1c  movabs rax, 0x1cc7caf12249abf4
+00018017f101: 49 03 c2                       add rax, r10
+00018017f104: 22 c2                          and al, dl
+00018017f106: 0f b6 c0                       movzx eax, al
+00018017f109: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f10f: 41 02 ca                       add cl, r10b
+00018017f112: 02 d1                          add dl, cl
+00018017f114: 80 c2 f4                       add dl, 0xf4
+00018017f117: 80 c2 54                       add dl, 0x54
+00018017f11a: e9 d6 06 00 00                 jmp 0x18017f7f5
+00018017f11f: 41 0f b6 d3                    movzx edx, r11b
+00018017f123: 48 b8 f0 a4 61 da 90 06 3a 85  movabs rax, 0x853a0690da61a4f0
+00018017f12d: 49 03 c2                       add rax, r10
+00018017f130: 22 c2                          and al, dl
+00018017f132: 0f b6 c0                       movzx eax, al
+00018017f135: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f13b: 41 02 ca                       add cl, r10b
+00018017f13e: 02 d1                          add dl, cl
+00018017f140: 80 c2 f0                       add dl, 0xf0
+00018017f143: 80 c2 70                       add dl, 0x70
+00018017f146: 0f b6 fa                       movzx edi, dl
+00018017f149: 0f b6 c2                       movzx eax, dl
+00018017f14c: 49 ff ca                       dec r10
+00018017f14f: 4c 2b d0                       sub r10, rax
+00018017f152: 49 ff c2                       inc r10
+00018017f155: e9 e9 f8 ff ff                 jmp 0x18017ea43
+00018017f15a: 41 0f b6 d3                    movzx edx, r11b
+00018017f15e: 48 b8 ec 9d 79 92 30 42 ac ed  movabs rax, 0xedac423092799dec
+00018017f168: 49 03 c2                       add rax, r10
+00018017f16b: 22 c2                          and al, dl
+00018017f16d: 0f b6 c0                       movzx eax, al
+00018017f170: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f176: 41 02 ca                       add cl, r10b
+00018017f179: 02 d1                          add dl, cl
+00018017f17b: 80 c2 ec                       add dl, 0xec
+00018017f17e: 80 ea 74                       sub dl, 0x74
+00018017f181: 0f b6 fa                       movzx edi, dl
+00018017f184: 49 03 d9                       add rbx, r9
+00018017f187: 0f b6 c2                       movzx eax, dl
+00018017f18a: 49 ff ca                       dec r10
+00018017f18d: 4c 2b d0                       sub r10, rax
+00018017f190: 49 ff c2                       inc r10
+00018017f193: e9 ab f8 ff ff                 jmp 0x18017ea43
+00018017f198: 41 0f b6 d3                    movzx edx, r11b
+00018017f19c: 48 b8 e8 96 91 4a d0 7d 1e 56  movabs rax, 0x561e7dd04a9196e8
+00018017f1a6: 49 03 c2                       add rax, r10
+00018017f1a9: 22 c2                          and al, dl
+00018017f1ab: 0f b6 c0                       movzx eax, al
+00018017f1ae: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f1b4: 41 02 ca                       add cl, r10b
+00018017f1b7: 02 d1                          add dl, cl
+00018017f1b9: 80 c2 e8                       add dl, 0xe8
+00018017f1bc: 80 ea 58                       sub dl, 0x58
+00018017f1bf: e9 62 04 00 00                 jmp 0x18017f626
+00018017f1c4: 41 0f b6 d3                    movzx edx, r11b
+00018017f1c8: 48 b8 e4 8f a9 02 70 b9 90 be  movabs rax, 0xbe90b97002a98fe4
+00018017f1d2: 49 03 c2                       add rax, r10
+00018017f1d5: 22 c2                          and al, dl
+00018017f1d7: 0f b6 c0                       movzx eax, al
+00018017f1da: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f1e0: 41 02 ca                       add cl, r10b
+00018017f1e3: 02 d1                          add dl, cl
+00018017f1e5: 80 c2 e4                       add dl, 0xe4
+00018017f1e8: 80 ea 3c                       sub dl, 0x3c
+00018017f1eb: 0f b6 fa                       movzx edi, dl
+00018017f1ee: 49 ff ca                       dec r10
+00018017f1f1: 49 ff c2                       inc r10
+00018017f1f4: e9 4a f8 ff ff                 jmp 0x18017ea43
+00018017f1f9: 41 0f b6 d3                    movzx edx, r11b
+00018017f1fd: 48 b8 e0 88 c1 ba 0f f5 02 27  movabs rax, 0x2702f50fbac188e0
+00018017f207: 49 03 c2                       add rax, r10
+00018017f20a: 22 c2                          and al, dl
+00018017f20c: 0f b6 c0                       movzx eax, al
+00018017f20f: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f215: 41 02 ca                       add cl, r10b
+00018017f218: 02 d1                          add dl, cl
+00018017f21a: 80 c2 e0                       add dl, 0xe0
+00018017f21d: 80 ea 20                       sub dl, 0x20
+00018017f220: 0f b6 fa                       movzx edi, dl
+00018017f223: 49 ff c1                       inc r9
+00018017f226: 49 ff ca                       dec r10
+00018017f229: 49 ff c2                       inc r10
+00018017f22c: e9 12 f8 ff ff                 jmp 0x18017ea43
+00018017f231: 41 0f b6 d3                    movzx edx, r11b
+00018017f235: 48 b8 dc 81 d9 72 af 30 75 8f  movabs rax, 0x8f7530af72d981dc
+00018017f23f: 49 03 c2                       add rax, r10
+00018017f242: 22 c2                          and al, dl
+00018017f244: 0f b6 c0                       movzx eax, al
+00018017f247: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f24d: 41 02 ca                       add cl, r10b
+00018017f250: 02 d1                          add dl, cl
+00018017f252: 80 c2 dc                       add dl, 0xdc
+00018017f255: 80 ea 04                       sub dl, 4
+00018017f258: e9 fd 04 00 00                 jmp 0x18017f75a
+00018017f25d: 49 8d 41 10                    lea rax, [r9 + 0x10]
+00018017f261: 48 3b d8                       cmp rbx, rax
+00018017f264: 73 23                          jae 0x18017f289
+00018017f266: 41 0f b6 d3                    movzx edx, r11b
+00018017f26a: 4b 8d 04 2a                    lea rax, [r10 + r13]
+00018017f26e: 22 c2                          and al, dl
+00018017f270: 0f b6 c0                       movzx eax, al
+00018017f273: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f279: 41 02 ca                       add cl, r10b
+00018017f27c: 02 d1                          add dl, cl
+00018017f27e: 80 c2 82                       add dl, 0x82
+00018017f281: 80 c2 72                       add dl, 0x72
+00018017f284: e9 c2 fd ff ff                 jmp 0x18017f04b
+00018017f289: 49 8d 41 01                    lea rax, [r9 + 1]
+00018017f28d: 48 3b d8                       cmp rbx, rax
+00018017f290: 75 2c                          jne 0x18017f2be
+00018017f292: 41 0f b6 d3                    movzx edx, r11b
+00018017f296: 48 b8 54 93 08 e6 e5 1b a1 6e  movabs rax, 0x6ea11be5e6089354
+00018017f2a0: 49 03 c2                       add rax, r10
+00018017f2a3: 22 c2                          and al, dl
+00018017f2a5: 0f b6 c0                       movzx eax, al
+00018017f2a8: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f2ae: 41 02 ca                       add cl, r10b
+00018017f2b1: 02 d1                          add dl, cl
+00018017f2b3: 80 c2 54                       add dl, 0x54
+00018017f2b6: 80 ea 4c                       sub dl, 0x4c
+00018017f2b9: e9 de 05 00 00                 jmp 0x18017f89c
+00018017f2be: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017f2c2: 48 3b d8                       cmp rbx, rax
+00018017f2c5: 75 2f                          jne 0x18017f2f6
+00018017f2c7: 41 0f b6 d3                    movzx edx, r11b
+00018017f2cb: 48 b8 58 9a f0 2d 46 e0 2e 06  movabs rax, 0x62ee0462df09a58
+00018017f2d5: 49 03 c2                       add rax, r10
+00018017f2d8: 22 c2                          and al, dl
+00018017f2da: 0f b6 c0                       movzx eax, al
+00018017f2dd: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f2e3: 41 02 ca                       add cl, r10b
+00018017f2e6: 02 d1                          add dl, cl
+00018017f2e8: 80 c2 58                       add dl, 0x58
+00018017f2eb: 80 ea 68                       sub dl, 0x68
+00018017f2ee: 0f b6 fa                       movzx edi, dl
+00018017f2f1: e9 3a 05 00 00                 jmp 0x18017f830
+00018017f2f6: 49 8d 41 04                    lea rax, [r9 + 4]
+00018017f2fa: 48 3b d8                       cmp rbx, rax
+00018017f2fd: 75 2c                          jne 0x18017f32b
+00018017f2ff: 41 0f b6 d3                    movzx edx, r11b
+00018017f303: 48 b8 68 b6 90 4d c7 f1 65 64  movabs rax, 0x6465f1c74d90b668
+00018017f30d: 49 03 c2                       add rax, r10
+00018017f310: 22 c2                          and al, dl
+00018017f312: 0f b6 c0                       movzx eax, al
+00018017f315: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f31b: 41 02 ca                       add cl, r10b
+00018017f31e: 02 d1                          add dl, cl
+00018017f320: 80 c2 68                       add dl, 0x68
+00018017f323: 80 c2 28                       add dl, 0x28
+00018017f326: e9 fb 02 00 00                 jmp 0x18017f626
+00018017f32b: 49 8d 41 08                    lea rax, [r9 + 8]
+00018017f32f: 48 3b d8                       cmp rbx, rax
+00018017f332: 0f 85 16 fd ff ff              jne 0x18017f04e
+00018017f338: 41 0f b6 d3                    movzx edx, r11b
+00018017f33c: 48 b8 74 cb 48 25 e8 3e 0f 2b  movabs rax, 0x2b0f3ee82548cb74
+00018017f346: 49 03 c2                       add rax, r10
+00018017f349: 22 c2                          and al, dl
+00018017f34b: 0f b6 c0                       movzx eax, al
+00018017f34e: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f354: 41 02 ca                       add cl, r10b
+00018017f357: 02 d1                          add dl, cl
+00018017f359: 80 c2 74                       add dl, 0x74
+00018017f35c: 80 ea 2c                       sub dl, 0x2c
+00018017f35f: e9 f6 03 00 00                 jmp 0x18017f75a
+00018017f364: 49 8d 41 01                    lea rax, [r9 + 1]
+00018017f368: 48 3b d8                       cmp rbx, rax
+00018017f36b: 75 2c                          jne 0x18017f399
+00018017f36d: 41 0f b6 d3                    movzx edx, r11b
+00018017f371: 48 b8 fe dc 0c d9 d8 a9 f1 25  movabs rax, 0x25f1a9d8d90cdcfe
+00018017f37b: 49 03 c2                       add rax, r10
+00018017f37e: 22 c2                          and al, dl
+00018017f380: 0f b6 c0                       movzx eax, al
+00018017f383: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f389: 41 02 ca                       add cl, r10b
+00018017f38c: 02 d1                          add dl, cl
+00018017f38e: 80 c2 fe                       add dl, 0xfe
+00018017f391: 80 c2 0e                       add dl, 0xe
+00018017f394: e9 c1 03 00 00                 jmp 0x18017f75a
+00018017f399: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017f39d: 48 3b d8                       cmp rbx, rax
+00018017f3a0: 75 35                          jne 0x18017f3d7
+00018017f3a2: 41 0f b6 d3                    movzx edx, r11b
+00018017f3a6: 48 b8 06 eb dc 68 99 32 0d 55  movabs rax, 0x550d329968dceb06
+00018017f3b0: 49 03 c2                       add rax, r10
+00018017f3b3: 22 c2                          and al, dl
+00018017f3b5: 0f b6 c0                       movzx eax, al
+00018017f3b8: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f3be: 41 02 ca                       add cl, r10b
+00018017f3c1: 02 d1                          add dl, cl
+00018017f3c3: 80 c2 06                       add dl, 6
+00018017f3c6: 80 ea 2a                       sub dl, 0x2a
+00018017f3c9: 0f b6 fa                       movzx edi, dl
+00018017f3cc: 49 ff ca                       dec r10
+00018017f3cf: 49 ff c2                       inc r10
+00018017f3d2: e9 6c f6 ff ff                 jmp 0x18017ea43
+00018017f3d7: 49 8d 41 03                    lea rax, [r9 + 3]
+00018017f3db: 48 3b d8                       cmp rbx, rax
+00018017f3de: 75 3e                          jne 0x18017f41e
+00018017f3e0: 41 0f b6 d3                    movzx edx, r11b
+00018017f3e4: 48 b8 0e f9 ac f8 59 bb 28 84  movabs rax, 0x8428bb59f8acf90e
+00018017f3ee: 49 03 c2                       add rax, r10
+00018017f3f1: 22 c2                          and al, dl
+00018017f3f3: 0f b6 c0                       movzx eax, al
+00018017f3f6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f3fc: 41 02 ca                       add cl, r10b
+00018017f3ff: 02 d1                          add dl, cl
+00018017f401: 80 c2 0e                       add dl, 0xe
+00018017f404: 80 ea 62                       sub dl, 0x62
+00018017f407: 0f b6 fa                       movzx edi, dl
+00018017f40a: 49 03 d9                       add rbx, r9
+00018017f40d: 0f b6 c2                       movzx eax, dl
+00018017f410: 49 ff ca                       dec r10
+00018017f413: 4c 2b d0                       sub r10, rax
+00018017f416: 49 ff c2                       inc r10
+00018017f419: e9 25 f6 ff ff                 jmp 0x18017ea43
+00018017f41e: 49 8d 41 06                    lea rax, [r9 + 6]
+00018017f422: 48 3b d8                       cmp rbx, rax
+00018017f425: 75 3b                          jne 0x18017f462
+00018017f427: 41 0f b6 d3                    movzx edx, r11b
+00018017f42b: 48 b8 12 00 95 40 ba 7f b6 1b  movabs rax, 0x1bb67fba40950012
+00018017f435: 49 03 c2                       add rax, r10
+00018017f438: 22 c2                          and al, dl
+00018017f43a: 0f b6 c0                       movzx eax, al
+00018017f43d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f443: 41 02 ca                       add cl, r10b
+00018017f446: 02 d1                          add dl, cl
+00018017f448: 80 c2 12                       add dl, 0x12
+00018017f44b: 80 ea 7e                       sub dl, 0x7e
+00018017f44e: 0f b6 fa                       movzx edi, dl
+00018017f451: 0f b6 c2                       movzx eax, dl
+00018017f454: 49 ff ca                       dec r10
+00018017f457: 4c 2b d0                       sub r10, rax
+00018017f45a: 49 ff c2                       inc r10
+00018017f45d: e9 e1 f5 ff ff                 jmp 0x18017ea43
+00018017f462: 49 8d 41 07                    lea rax, [r9 + 7]
+00018017f466: 48 3b d8                       cmp rbx, rax
+00018017f469: 0f 85 72 fb ff ff              jne 0x18017efe1
+00018017f46f: 41 0f b6 d3                    movzx edx, r11b
+00018017f473: 48 b8 1e 15 4d 18 db cc 5f e2  movabs rax, 0xe25fccdb184d151e
+00018017f47d: 49 03 c2                       add rax, r10
+00018017f480: 22 c2                          and al, dl
+00018017f482: 0f b6 c0                       movzx eax, al
+00018017f485: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f48b: 41 02 ca                       add cl, r10b
+00018017f48e: 02 d1                          add dl, cl
+00018017f490: 80 c2 1e                       add dl, 0x1e
+00018017f493: 80 c2 2e                       add dl, 0x2e
+00018017f496: e9 01 04 00 00                 jmp 0x18017f89c
+00018017f49b: 49 8d 41 01                    lea rax, [r9 + 1]
+00018017f49f: 48 3b d8                       cmp rbx, rax
+00018017f4a2: 75 2c                          jne 0x18017f4d0
+00018017f4a4: 41 0f b6 d3                    movzx edx, r11b
+00018017f4a8: 48 b8 a8 26 11 cc cb 37 42 dd  movabs rax, 0xdd4237cbcc1126a8
+00018017f4b2: 49 03 c2                       add rax, r10
+00018017f4b5: 22 c2                          and al, dl
+00018017f4b7: 0f b6 c0                       movzx eax, al
+00018017f4ba: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f4c0: 41 02 ca                       add cl, r10b
+00018017f4c3: 02 d1                          add dl, cl
+00018017f4c5: 80 c2 a8                       add dl, 0xa8
+00018017f4c8: 80 c2 68                       add dl, 0x68
+00018017f4cb: e9 cc 03 00 00                 jmp 0x18017f89c
+00018017f4d0: 49 8d 41 03                    lea rax, [r9 + 3]
+00018017f4d4: 48 3b d8                       cmp rbx, rax
+00018017f4d7: 75 2c                          jne 0x18017f505
+00018017f4d9: 41 0f b6 d3                    movzx edx, r11b
+00018017f4dd: 48 b8 b0 34 e1 5b 8c c0 5d 0c  movabs rax, 0xc5dc08c5be134b0
+00018017f4e7: 49 03 c2                       add rax, r10
+00018017f4ea: 22 c2                          and al, dl
+00018017f4ec: 0f b6 c0                       movzx eax, al
+00018017f4ef: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f4f5: 41 02 ca                       add cl, r10b
+00018017f4f8: 02 d1                          add dl, cl
+00018017f4fa: 80 c2 b0                       add dl, 0xb0
+00018017f4fd: 80 c2 30                       add dl, 0x30
+00018017f500: e9 f0 02 00 00                 jmp 0x18017f7f5
+00018017f505: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017f509: 48 3b d8                       cmp rbx, rax
+00018017f50c: 75 3e                          jne 0x18017f54c
+00018017f50e: 41 0f b6 d3                    movzx edx, r11b
+00018017f512: 48 b8 b8 42 b1 eb 4c 49 79 3b  movabs rax, 0x3b79494cebb142b8
+00018017f51c: 49 03 c2                       add rax, r10
+00018017f51f: 22 c2                          and al, dl
+00018017f521: 0f b6 c0                       movzx eax, al
+00018017f524: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f52a: 41 02 ca                       add cl, r10b
+00018017f52d: 02 d1                          add dl, cl
+00018017f52f: 80 c2 b8                       add dl, 0xb8
+00018017f532: 80 ea 08                       sub dl, 8
+00018017f535: 0f b6 fa                       movzx edi, dl
+00018017f538: 49 03 d9                       add rbx, r9
+00018017f53b: 0f b6 c2                       movzx eax, dl
+00018017f53e: 49 ff ca                       dec r10
+00018017f541: 4c 2b d0                       sub r10, rax
+00018017f544: 49 ff c2                       inc r10
+00018017f547: e9 f7 f4 ff ff                 jmp 0x18017ea43
+00018017f54c: 49 8d 41 05                    lea rax, [r9 + 5]
+00018017f550: 48 3b d8                       cmp rbx, rax
+00018017f553: 75 2c                          jne 0x18017f581
+00018017f555: 41 0f b6 d3                    movzx edx, r11b
+00018017f559: 48 b8 bc 49 99 33 ad 0d 07 d3  movabs rax, 0xd3070dad339949bc
+00018017f563: 49 03 c2                       add rax, r10
+00018017f566: 22 c2                          and al, dl
+00018017f568: 0f b6 c0                       movzx eax, al
+00018017f56b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f571: 41 02 ca                       add cl, r10b
+00018017f574: 02 d1                          add dl, cl
+00018017f576: 80 c2 bc                       add dl, 0xbc
+00018017f579: 80 ea 24                       sub dl, 0x24
+00018017f57c: e9 a5 00 00 00                 jmp 0x18017f626
+00018017f581: 49 8d 41 04                    lea rax, [r9 + 4]
+00018017f585: 48 3b d8                       cmp rbx, rax
+00018017f588: 75 38                          jne 0x18017f5c2
+00018017f58a: 41 0f b6 d3                    movzx edx, r11b
+00018017f58e: 48 b8 c4 57 69 c3 6d 96 22 02  movabs rax, 0x222966dc36957c4
+00018017f598: 49 03 c2                       add rax, r10
+00018017f59b: 22 c2                          and al, dl
+00018017f59d: 0f b6 c0                       movzx eax, al
+00018017f5a0: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f5a6: 41 02 ca                       add cl, r10b
+00018017f5a9: 02 d1                          add dl, cl
+00018017f5ab: 80 c2 c4                       add dl, 0xc4
+00018017f5ae: 80 ea 5c                       sub dl, 0x5c
+00018017f5b1: 0f b6 fa                       movzx edi, dl
+00018017f5b4: 49 ff c1                       inc r9
+00018017f5b7: 49 ff ca                       dec r10
+00018017f5ba: 49 ff c2                       inc r10
+00018017f5bd: e9 81 f4 ff ff                 jmp 0x18017ea43
+00018017f5c2: 49 8d 41 07                    lea rax, [r9 + 7]
+00018017f5c6: 48 3b d8                       cmp rbx, rax
+00018017f5c9: 0f 85 b1 f9 ff ff              jne 0x18017ef80
+00018017f5cf: 41 0f b6 d3                    movzx edx, r11b
+00018017f5d3: 48 b8 c8 5e 51 0b ce 5a b0 99  movabs rax, 0x99b05ace0b515ec8
+00018017f5dd: 49 03 c2                       add rax, r10
+00018017f5e0: 22 c2                          and al, dl
+00018017f5e2: 0f b6 c0                       movzx eax, al
+00018017f5e5: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f5eb: 41 02 ca                       add cl, r10b
+00018017f5ee: 02 d1                          add dl, cl
+00018017f5f0: 80 c2 c8                       add dl, 0xc8
+00018017f5f3: 80 ea 78                       sub dl, 0x78
+00018017f5f6: e9 5f 01 00 00                 jmp 0x18017f75a
+00018017f5fb: 41 0f b6 d3                    movzx edx, r11b
+00018017f5ff: 48 b8 d0 6c 21 9b 8e e3 cb c8  movabs rax, 0xc8cbe38e9b216cd0
+00018017f609: 49 03 c2                       add rax, r10
+00018017f60c: 22 c2                          and al, dl
+00018017f60e: 0f b6 c0                       movzx eax, al
+00018017f611: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f617: 41 02 ca                       add cl, r10b
+00018017f61a: 02 d1                          add dl, cl
+00018017f61c: 80 c2 d0                       add dl, 0xd0
+00018017f61f: 41 02 14 32                    add dl, byte ptr [r10 + rsi]
+00018017f623: 80 c2 50                       add dl, 0x50
+00018017f626: 0f b6 fa                       movzx edi, dl
+00018017f629: 41 0f b6 d3                    movzx edx, r11b
+00018017f62d: 48 b8 52 70 15 bf be c5 92 94  movabs rax, 0x9492c5bebf157052
+00018017f637: 49 03 c2                       add rax, r10
+00018017f63a: 22 c2                          and al, dl
+00018017f63c: 0f b6 c0                       movzx eax, al
+00018017f63f: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f645: 41 02 ca                       add cl, r10b
+00018017f648: 02 d1                          add dl, cl
+00018017f64a: 80 c2 14                       add dl, 0x14
+00018017f64d: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018017f651: 40 0f b6 c7                    movzx eax, dil
+00018017f655: 02 c2                          add al, dl
+00018017f657: 41 88 04 32                    mov byte ptr [r10 + rsi], al
+00018017f65b: 49 03 d9                       add rbx, r9
+00018017f65e: 40 0f b6 c7                    movzx eax, dil
+00018017f662: 49 ff ca                       dec r10
+00018017f665: 4c 2b d0                       sub r10, rax
+00018017f668: 49 ff c2                       inc r10
+00018017f66b: e9 d3 f3 ff ff                 jmp 0x18017ea43
+00018017f670: 41 0f b6 d3                    movzx edx, r11b
+00018017f674: 48 b8 d4 73 09 e3 ee a7 59 60  movabs rax, 0x6059a7eee30973d4
+00018017f67e: 49 03 c2                       add rax, r10
+00018017f681: 22 c2                          and al, dl
+00018017f683: 0f b6 c0                       movzx eax, al
+00018017f686: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f68c: 41 02 ca                       add cl, r10b
+00018017f68f: 02 d1                          add dl, cl
+00018017f691: 80 c2 d4                       add dl, 0xd4
+00018017f694: 80 c2 34                       add dl, 0x34
+00018017f697: 41 2a 14 32                    sub dl, byte ptr [r10 + rsi]
+00018017f69b: e9 55 01 00 00                 jmp 0x18017f7f5
+00018017f6a0: 41 0f b6 d3                    movzx edx, r11b
+00018017f6a4: 48 b8 ce 88 2c 7a 55 75 4c 0b  movabs rax, 0xb4c75557a2c88ce
+00018017f6ae: 49 03 c2                       add rax, r10
+00018017f6b1: 22 c2                          and al, dl
+00018017f6b3: 0f b6 c0                       movzx eax, al
+00018017f6b6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f6bc: 41 02 ca                       add cl, r10b
+00018017f6bf: 02 d1                          add dl, cl
+00018017f6c1: 80 c2 ce                       add dl, 0xce
+00018017f6c4: 80 c2 5e                       add dl, 0x5e
+00018017f6c7: e9 d0 01 00 00                 jmp 0x18017f89c
+00018017f6cc: 41 0f b6 d3                    movzx edx, r11b
+00018017f6d0: 48 b8 c6 7a 5c ea 94 ec 30 dc  movabs rax, 0xdc30ec94ea5c7ac6
+00018017f6da: 49 03 c2                       add rax, r10
+00018017f6dd: 22 c2                          and al, dl
+00018017f6df: 0f b6 c0                       movzx eax, al
+00018017f6e2: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f6e8: 41 02 ca                       add cl, r10b
+00018017f6eb: 02 d1                          add dl, cl
+00018017f6ed: 80 c2 c6                       add dl, 0xc6
+00018017f6f0: 80 ea 6a                       sub dl, 0x6a
+00018017f6f3: e9 fd 00 00 00                 jmp 0x18017f7f5
+00018017f6f8: 41 0f b6 d3                    movzx edx, r11b
+00018017f6fc: 48 b8 c2 73 74 a2 34 28 a3 44  movabs rax, 0x44a32834a27473c2
+00018017f706: 49 03 c2                       add rax, r10
+00018017f709: 22 c2                          and al, dl
+00018017f70b: 0f b6 c0                       movzx eax, al
+00018017f70e: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f714: 41 02 ca                       add cl, r10b
+00018017f717: 02 d1                          add dl, cl
+00018017f719: 80 c2 c2                       add dl, 0xc2
+00018017f71c: 80 ea 4e                       sub dl, 0x4e
+00018017f71f: 0f b6 fa                       movzx edi, dl
+00018017f722: 0f b6 c2                       movzx eax, dl
+00018017f725: 49 ff ca                       dec r10
+00018017f728: 4c 2b d0                       sub r10, rax
+00018017f72b: 49 ff c2                       inc r10
+00018017f72e: e9 10 f3 ff ff                 jmp 0x18017ea43
+00018017f733: 41 0f b6 d3                    movzx edx, r11b
+00018017f737: 48 b8 ae 50 ec 3a 53 52 de 4e  movabs rax, 0x4ede52533aec50ae
+00018017f741: 49 03 c2                       add rax, r10
+00018017f744: 22 c2                          and al, dl
+00018017f746: 0f b6 c0                       movzx eax, al
+00018017f749: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f74f: 41 02 ca                       add cl, r10b
+00018017f752: 02 d1                          add dl, cl
+00018017f754: 80 c2 ae                       add dl, 0xae
+00018017f757: 80 c2 3e                       add dl, 0x3e
+00018017f75a: 0f b6 fa                       movzx edi, dl
+00018017f75d: 41 0f b6 d3                    movzx edx, r11b
+00018017f761: 48 b8 4e 69 2d 77 5e 01 05 fd  movabs rax, 0xfd05015e772d694e
+00018017f76b: 49 03 c2                       add rax, r10
+00018017f76e: 22 c2                          and al, dl
+00018017f770: 0f b6 c0                       movzx eax, al
+00018017f773: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f779: 41 02 ca                       add cl, r10b
+00018017f77c: 02 d1                          add dl, cl
+00018017f77e: 80 c2 2c                       add dl, 0x2c
+00018017f781: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018017f785: 49 ff c1                       inc r9
+00018017f788: 49 ff ca                       dec r10
+00018017f78b: 49 ff c2                       inc r10
+00018017f78e: e9 b0 f2 ff ff                 jmp 0x18017ea43
+00018017f793: 41 0f b6 d3                    movzx edx, r11b
+00018017f797: 48 b8 92 1f 94 43 b1 f3 fd 29  movabs rax, 0x29fdf3b143941f92
+00018017f7a1: 49 03 c2                       add rax, r10
+00018017f7a4: 22 c2                          and al, dl
+00018017f7a6: 0f b6 c0                       movzx eax, al
+00018017f7a9: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f7af: 41 02 ca                       add cl, r10b
+00018017f7b2: 02 d1                          add dl, cl
+00018017f7b4: 80 c2 92                       add dl, 0x92
+00018017f7b7: 80 c2 02                       add dl, 2
+00018017f7ba: 0f b6 fa                       movzx edi, dl
+00018017f7bd: 0f b6 c2                       movzx eax, dl
+00018017f7c0: 49 ff ca                       dec r10
+00018017f7c3: 4c 2b d0                       sub r10, rax
+00018017f7c6: 49 ff c2                       inc r10
+00018017f7c9: e9 75 f2 ff ff                 jmp 0x18017ea43
+00018017f7ce: 41 0f b6 d3                    movzx edx, r11b
+00018017f7d2: 48 b8 8e 18 ac fb 50 2f 70 92  movabs rax, 0x92702f50fbac188e
+00018017f7dc: 49 03 c2                       add rax, r10
+00018017f7df: 22 c2                          and al, dl
+00018017f7e1: 0f b6 c0                       movzx eax, al
+00018017f7e4: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f7ea: 41 02 ca                       add cl, r10b
+00018017f7ed: 02 d1                          add dl, cl
+00018017f7ef: 80 c2 8e                       add dl, 0x8e
+00018017f7f2: 80 c2 1e                       add dl, 0x1e
+00018017f7f5: 0f b6 fa                       movzx edi, dl
+00018017f7f8: 41 0f b6 d3                    movzx edx, r11b
+00018017f7fc: 48 b8 56 77 fd 06 1f 8a 20 2c  movabs rax, 0x2c208a1f06fd7756
+00018017f806: 49 03 c2                       add rax, r10
+00018017f809: 22 c2                          and al, dl
+00018017f80b: 0f b6 c0                       movzx eax, al
+00018017f80e: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f814: 41 02 ca                       add cl, r10b
+00018017f817: 02 d1                          add dl, cl
+00018017f819: 80 c2 fc                       add dl, 0xfc
+00018017f81c: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018017f820: 49 8d 49 01                    lea rcx, [r9 + 1]
+00018017f824: 4c 8b c9                       mov r9, rcx
+00018017f827: 0f b6 c2                       movzx eax, dl
+00018017f82a: 4c 2b d0                       sub r10, rax
+00018017f82d: 4c 2b d1                       sub r10, rcx
+00018017f830: 41 0f b6 d3                    movzx edx, r11b
+00018017f834: 48 b8 d8 7a f1 2a 4f 6c e7 f7  movabs rax, 0xf7e76c4f2af17ad8
+00018017f83e: 49 03 c2                       add rax, r10
+00018017f841: 22 c2                          and al, dl
+00018017f843: 0f b6 c0                       movzx eax, al
+00018017f846: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f84c: 41 02 ca                       add cl, r10b
+00018017f84f: 02 d1                          add dl, cl
+00018017f851: 80 c2 f0                       add dl, 0xf0
+00018017f854: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018017f858: 48 ff c3                       inc rbx
+00018017f85b: 49 ff ca                       dec r10
+00018017f85e: 4c 2b d3                       sub r10, rbx
+00018017f861: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+00018017f866: 49 03 c2                       add rax, r10
+00018017f869: 4e 8d 14 08                    lea r10, [rax + r9]
+00018017f86d: 49 ff c2                       inc r10
+00018017f870: e9 ce f1 ff ff                 jmp 0x18017ea43
+00018017f875: 41 0f b6 d3                    movzx edx, r11b
+00018017f879: 48 b8 86 0a dc 6b 90 a6 54 63  movabs rax, 0x6354a6906bdc0a86
+00018017f883: 49 03 c2                       add rax, r10
+00018017f886: 22 c2                          and al, dl
+00018017f888: 0f b6 c0                       movzx eax, al
+00018017f88b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f891: 41 02 ca                       add cl, r10b
+00018017f894: 02 d1                          add dl, cl
+00018017f896: 80 c2 86                       add dl, 0x86
+00018017f899: 80 c2 56                       add dl, 0x56
+00018017f89c: 0f b6 fa                       movzx edi, dl
+00018017f89f: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+00018017f8a4: 49 03 c2                       add rax, r10
+00018017f8a7: 4e 8d 14 08                    lea r10, [rax + r9]
+00018017f8ab: 49 ff c2                       inc r10
+00018017f8ae: e9 90 f1 ff ff                 jmp 0x18017ea43
+00018017f8b3: 41 0f b6 d3                    movzx edx, r11b
+00018017f8b7: 48 b8 8a d2 c5 ad 02 83 53 de  movabs rax, 0xde538302adc5d28a
+00018017f8c1: 49 03 c2                       add rax, r10
+00018017f8c4: 22 c2                          and al, dl
+00018017f8c6: 0f b6 c0                       movzx eax, al
+00018017f8c9: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f8cf: 41 02 ca                       add cl, r10b
+00018017f8d2: 02 d1                          add dl, cl
+00018017f8d4: 80 c2 8a                       add dl, 0x8a
+00018017f8d7: 80 c2 3a                       add dl, 0x3a
+00018017f8da: 0f b6 fa                       movzx edi, dl
+00018017f8dd: e9 5e f1 ff ff                 jmp 0x18017ea40
+00018017f8e2: 41 0f b6 d3                    movzx edx, r11b
+00018017f8e6: 48 b8 86 cb dd 65 a2 be c5 46  movabs rax, 0x46c5bea265ddcb86
+00018017f8f0: 49 03 c2                       add rax, r10
+00018017f8f3: 22 c2                          and al, dl
+00018017f8f5: 0f b6 c0                       movzx eax, al
+00018017f8f8: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017f8fe: 41 02 ca                       add cl, r10b
+00018017f901: 02 d1                          add dl, cl
+00018017f903: 80 c2 86                       add dl, 0x86
+00018017f906: 80 c2 56                       add dl, 0x56
+00018017f909: 0f b6 fa                       movzx edi, dl
+00018017f90c: e9 16 f1 ff ff                 jmp 0x18017ea27
+00018017f911: 48 81 c6 58 5b 72 01           add rsi, 0x1725b58
+00018017f918: eb 07                          jmp 0x18017f921
+00018017f91a: 48 81 c6 da 5e a6 00           add rsi, 0xa65eda
+00018017f921: 48 8b d6                       mov rdx, rsi
+00018017f924: 48 8d 8d a0 02 00 00           lea rcx, [rbp + 0x2a0]
+00018017f92b: e8 d0 bb 02 00                 call 0x1801ab500
+00018017f930: 90                             nop 
+00018017f931: 41 b8 01 00 00 00              mov r8d, 1
+00018017f937: 49 6b c0 00                    imul rax, r8, 0
+00018017f93b: 48 8d 15 be 06 e8 ff           lea rdx, [rip - 0x17f942]
+00018017f942: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f94a: 80 c1 fa                       add cl, 0xfa
+00018017f94d: 80 f1 b6                       xor cl, 0xb6
+00018017f950: 88 8d 50 01 00 00              mov byte ptr [rbp + 0x150], cl
+00018017f956: 49 6b c0 01                    imul rax, r8, 1
+00018017f95a: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f962: 80 c1 fa                       add cl, 0xfa
+00018017f965: 80 f1 b7                       xor cl, 0xb7
+00018017f968: 88 8d 51 01 00 00              mov byte ptr [rbp + 0x151], cl
+00018017f96e: b8 02 00 00 00                 mov eax, 2
+00018017f973: 48 6b c0 01                    imul rax, rax, 1
+00018017f977: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f97f: 80 c1 fa                       add cl, 0xfa
+00018017f982: 80 f1 b8                       xor cl, 0xb8
+00018017f985: 88 8d 52 01 00 00              mov byte ptr [rbp + 0x152], cl
+00018017f98b: b8 03 00 00 00                 mov eax, 3
+00018017f990: 48 6b c0 01                    imul rax, rax, 1
+00018017f994: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f99c: 80 c1 fa                       add cl, 0xfa
+00018017f99f: 80 f1 b9                       xor cl, 0xb9
+00018017f9a2: 88 8d 53 01 00 00              mov byte ptr [rbp + 0x153], cl
+00018017f9a8: b8 04 00 00 00                 mov eax, 4
+00018017f9ad: 48 6b c0 01                    imul rax, rax, 1
+00018017f9b1: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f9b9: 80 c1 fa                       add cl, 0xfa
+00018017f9bc: 80 f1 ba                       xor cl, 0xba
+00018017f9bf: 88 8d 54 01 00 00              mov byte ptr [rbp + 0x154], cl
+00018017f9c5: b8 05 00 00 00                 mov eax, 5
+00018017f9ca: 48 6b c0 01                    imul rax, rax, 1
+00018017f9ce: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f9d6: 80 c1 fa                       add cl, 0xfa
+00018017f9d9: 80 f1 bb                       xor cl, 0xbb
+00018017f9dc: 88 8d 55 01 00 00              mov byte ptr [rbp + 0x155], cl
+00018017f9e2: b8 06 00 00 00                 mov eax, 6
+00018017f9e7: 48 6b c0 01                    imul rax, rax, 1
+00018017f9eb: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017f9f3: 80 c1 fa                       add cl, 0xfa
+00018017f9f6: 80 f1 bc                       xor cl, 0xbc
+00018017f9f9: 88 8d 56 01 00 00              mov byte ptr [rbp + 0x156], cl
+00018017f9ff: b8 07 00 00 00                 mov eax, 7
+00018017fa04: 48 6b c0 01                    imul rax, rax, 1
+00018017fa08: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fa10: 80 c1 fa                       add cl, 0xfa
+00018017fa13: 80 f1 bd                       xor cl, 0xbd
+00018017fa16: 88 8d 57 01 00 00              mov byte ptr [rbp + 0x157], cl
+00018017fa1c: b8 08 00 00 00                 mov eax, 8
+00018017fa21: 48 6b c0 01                    imul rax, rax, 1
+00018017fa25: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fa2d: 80 c1 fa                       add cl, 0xfa
+00018017fa30: 80 f1 be                       xor cl, 0xbe
+00018017fa33: 88 8d 58 01 00 00              mov byte ptr [rbp + 0x158], cl
+00018017fa39: b8 09 00 00 00                 mov eax, 9
+00018017fa3e: 48 6b c0 01                    imul rax, rax, 1
+00018017fa42: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fa4a: 80 c1 fa                       add cl, 0xfa
+00018017fa4d: 80 f1 bf                       xor cl, 0xbf
+00018017fa50: 88 8d 59 01 00 00              mov byte ptr [rbp + 0x159], cl
+00018017fa56: b8 0a 00 00 00                 mov eax, 0xa
+00018017fa5b: 48 6b c0 01                    imul rax, rax, 1
+00018017fa5f: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fa67: 80 c1 fa                       add cl, 0xfa
+00018017fa6a: 80 f1 c0                       xor cl, 0xc0
+00018017fa6d: 88 8d 5a 01 00 00              mov byte ptr [rbp + 0x15a], cl
+00018017fa73: b8 0b 00 00 00                 mov eax, 0xb
+00018017fa78: 48 6b c0 01                    imul rax, rax, 1
+00018017fa7c: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fa84: 80 c1 fa                       add cl, 0xfa
+00018017fa87: 80 f1 c1                       xor cl, 0xc1
+00018017fa8a: 88 8d 5b 01 00 00              mov byte ptr [rbp + 0x15b], cl
+00018017fa90: b8 0c 00 00 00                 mov eax, 0xc
+00018017fa95: 48 6b c0 01                    imul rax, rax, 1
+00018017fa99: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017faa1: 80 c1 fa                       add cl, 0xfa
+00018017faa4: 80 f1 c2                       xor cl, 0xc2
+00018017faa7: 88 8d 5c 01 00 00              mov byte ptr [rbp + 0x15c], cl
+00018017faad: b8 0d 00 00 00                 mov eax, 0xd
+00018017fab2: 48 6b c0 01                    imul rax, rax, 1
+00018017fab6: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fabe: 80 c1 fa                       add cl, 0xfa
+00018017fac1: 80 f1 c3                       xor cl, 0xc3
+00018017fac4: 88 8d 5d 01 00 00              mov byte ptr [rbp + 0x15d], cl
+00018017faca: b8 0e 00 00 00                 mov eax, 0xe
+00018017facf: 48 6b c0 01                    imul rax, rax, 1
+00018017fad3: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fadb: 80 c1 fa                       add cl, 0xfa
+00018017fade: 80 f1 c4                       xor cl, 0xc4
+00018017fae1: 88 8d 5e 01 00 00              mov byte ptr [rbp + 0x15e], cl
+00018017fae7: b8 0f 00 00 00                 mov eax, 0xf
+00018017faec: 48 6b c0 01                    imul rax, rax, 1
+00018017faf0: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017faf8: 80 c1 fa                       add cl, 0xfa
+00018017fafb: 80 f1 c5                       xor cl, 0xc5
+00018017fafe: 88 8d 5f 01 00 00              mov byte ptr [rbp + 0x15f], cl
+00018017fb04: b8 10 00 00 00                 mov eax, 0x10
+00018017fb09: 48 6b c0 01                    imul rax, rax, 1
+00018017fb0d: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fb15: 80 c1 fa                       add cl, 0xfa
+00018017fb18: 80 f1 c6                       xor cl, 0xc6
+00018017fb1b: 88 8d 60 01 00 00              mov byte ptr [rbp + 0x160], cl
+00018017fb21: b8 11 00 00 00                 mov eax, 0x11
+00018017fb26: 48 6b c0 01                    imul rax, rax, 1
+00018017fb2a: 0f b6 8c 10 30 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb530]
+00018017fb32: 80 c1 fa                       add cl, 0xfa
+00018017fb35: 80 f1 c7                       xor cl, 0xc7
+00018017fb38: 88 8d 61 01 00 00              mov byte ptr [rbp + 0x161], cl
+00018017fb3e: 66 0f ef c0                    pxor xmm0, xmm0
+00018017fb42: 33 c0                          xor eax, eax
+00018017fb44: 0f 11 85 62 01 00 00           movups xmmword ptr [rbp + 0x162], xmm0
+00018017fb4b: 0f 11 85 6c 01 00 00           movups xmmword ptr [rbp + 0x16c], xmm0
+00018017fb52: 48 8d b5 50 01 00 00           lea rsi, [rbp + 0x150]
+00018017fb59: 49 bd b6 7f f5 24 f6 47 46 87  movabs r13, 0x874647f624f57fb6
+00018017fb63: 49 be ee 79 23 08 31 e7 c3 18  movabs r14, 0x18c3e731082379ee
+00018017fb6d: 49 bf d2 57 4c 11 a6 12 29 73  movabs r15, 0x732912a6114c57d2
+00018017fb77: 49 bc 66 58 61 c7 b9 82 9c 64  movabs r12, 0x649c82b9c7615866
+00018017fb81: 0f b6 bd 80 04 00 00           movzx edi, byte ptr [rbp + 0x480]
+00018017fb88: e8 13 07 a6 00                 call 0x180be02a0
+00018017fb8d: 48 8b 18                       mov rbx, qword ptr [rax]
+00018017fb90: e8 1b 07 a6 00                 call 0x180be02b0
+00018017fb95: 4c 8b 08                       mov r9, qword ptr [rax]
+00018017fb98: 0f 1f 84 00 00 00 00 00        nop dword ptr [rax + rax]
+00018017fba0: 45 33 d2                       xor r10d, r10d
+00018017fba3: 49 83 fa 2c                    cmp r10, 0x2c
+00018017fba7: 0f 83 9b 0e 00 00              jae 0x180180a48
+00018017fbad: 45 0f b6 1c 32                 movzx r11d, byte ptr [r10 + rsi]
+00018017fbb2: 49 3b da                       cmp rbx, r10
+00018017fbb5: 0f 87 86 0e 00 00              ja 0x180180a41
+00018017fbbb: 49 8d 41 01                    lea rax, [r9 + 1]
+00018017fbbf: 48 3b d8                       cmp rbx, rax
+00018017fbc2: 73 1e                          jae 0x18017fbe2
+00018017fbc4: 41 0f b6 d3                    movzx edx, r11b
+00018017fbc8: 4b 8d 0c 2a                    lea rcx, [r10 + r13]
+00018017fbcc: 48 8b c1                       mov rax, rcx
+00018017fbcf: 48 23 c2                       and rax, rdx
+00018017fbd2: 48 6b f8 fe                    imul rdi, rax, -2
+00018017fbd6: 48 03 f9                       add rdi, rcx
+00018017fbd9: 48 03 fa                       add rdi, rdx
+00018017fbdc: 40 80 c7 06                    add dil, 6
+00018017fbe0: eb 2e                          jmp 0x18017fc10
+00018017fbe2: 0f 84 b4 0d 00 00              je 0x18018099c
+00018017fbe8: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017fbec: 48 3b d8                       cmp rbx, rax
+00018017fbef: 0f 84 00 0d 00 00              je 0x1801808f5
+00018017fbf5: 49 8d 41 04                    lea rax, [r9 + 4]
+00018017fbf9: 48 3b d8                       cmp rbx, rax
+00018017fbfc: 0f 84 b5 0c 00 00              je 0x1801808b7
+00018017fc02: 49 8d 41 06                    lea rax, [r9 + 6]
+00018017fc06: 48 3b d8                       cmp rbx, rax
+00018017fc09: 0f 84 73 0c 00 00              je 0x180180882
+00018017fc0f: 90                             nop 
+00018017fc10: 4d 3b ca                       cmp r9, r10
+00018017fc13: 0f 87 1f 0e 00 00              ja 0x180180a38
+00018017fc19: 49 8d 49 06                    lea rcx, [r9 + 6]
+00018017fc1d: 48 3b d9                       cmp rbx, rcx
+00018017fc20: 73 22                          jae 0x18017fc44
+00018017fc22: 41 0f b6 d3                    movzx edx, r11b
+00018017fc26: 4b 8d 0c 32                    lea rcx, [r10 + r14]
+00018017fc2a: 48 8b c1                       mov rax, rcx
+00018017fc2d: 48 23 c2                       and rax, rdx
+00018017fc30: 4c 6b c0 fe                    imul r8, rax, -2
+00018017fc34: 4c 03 c1                       add r8, rcx
+00018017fc37: 4c 03 c2                       add r8, rdx
+00018017fc3a: 41 80 c0 7e                    add r8b, 0x7e
+00018017fc3e: 41 0f b6 f8                    movzx edi, r8b
+00018017fc42: eb 3d                          jmp 0x18017fc81
+00018017fc44: 49 8d 41 01                    lea rax, [r9 + 1]
+00018017fc48: 48 3b d8                       cmp rbx, rax
+00018017fc4b: 0f 84 d1 0b 00 00              je 0x180180822
+00018017fc51: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017fc55: 48 3b d8                       cmp rbx, rax
+00018017fc58: 0f 84 53 0b 00 00              je 0x1801807b1
+00018017fc5e: 49 8d 41 03                    lea rax, [r9 + 3]
+00018017fc62: 48 3b d8                       cmp rbx, rax
+00018017fc65: 0f 84 1a 0b 00 00              je 0x180180785
+00018017fc6b: 49 8d 41 05                    lea rax, [r9 + 5]
+00018017fc6f: 48 3b d8                       cmp rbx, rax
+00018017fc72: 0f 84 d2 0a 00 00              je 0x18018074a
+00018017fc78: 48 3b d9                       cmp rbx, rcx
+00018017fc7b: 0f 84 9d 0a 00 00              je 0x18018071e
+00018017fc81: 49 8d 04 19                    lea rax, [r9 + rbx]
+00018017fc85: 49 3b c2                       cmp rax, r10
+00018017fc88: 0f 86 37 07 00 00              jbe 0x1801803c5
+00018017fc8e: 66 90                          nop 
+00018017fc90: 49 8d 41 02                    lea rax, [r9 + 2]
+00018017fc94: 48 3b d8                       cmp rbx, rax
+00018017fc97: 0f 84 fc 06 00 00              je 0x180180399
+00018017fc9d: 49 8d 49 2a                    lea rcx, [r9 + 0x2a]
+00018017fca1: 48 3b d9                       cmp rbx, rcx
+00018017fca4: 0f 84 b7 06 00 00              je 0x180180361
+00018017fcaa: 49 8d 41 41                    lea rax, [r9 + 0x41]
+00018017fcae: 48 3b d8                       cmp rbx, rax
+00018017fcb1: 0f 84 75 06 00 00              je 0x18018032c
+00018017fcb7: 49 8d 41 61                    lea rax, [r9 + 0x61]
+00018017fcbb: 48 3b d8                       cmp rbx, rax
+00018017fcbe: 0f 84 3c 06 00 00              je 0x180180300
+00018017fcc4: 49 8d 81 00 04 00 00           lea rax, [r9 + 0x400]
+00018017fccb: 48 3b d8                       cmp rbx, rax
+00018017fcce: 0f 84 00 06 00 00              je 0x1801802d4
+00018017fcd4: 49 8d 81 00 02 00 00           lea rax, [r9 + 0x200]
+00018017fcdb: 48 3b d8                       cmp rbx, rax
+00018017fcde: 0f 84 b5 05 00 00              je 0x180180299
+00018017fce4: 49 8d 41 64                    lea rax, [r9 + 0x64]
+00018017fce8: 48 3b d8                       cmp rbx, rax
+00018017fceb: 0f 84 7c 05 00 00              je 0x18018026d
+00018017fcf1: 49 8d 41 40                    lea rax, [r9 + 0x40]
+00018017fcf5: 48 3b d8                       cmp rbx, rax
+00018017fcf8: 0f 84 40 05 00 00              je 0x18018023e
+00018017fcfe: 49 8d 81 00 10 00 00           lea rax, [r9 + 0x1000]
+00018017fd05: 48 3b d8                       cmp rbx, rax
+00018017fd08: 0f 84 04 05 00 00              je 0x180180212
+00018017fd0e: 49 8d 81 e8 03 00 00           lea rax, [r9 + 0x3e8]
+00018017fd15: 48 3b d8                       cmp rbx, rax
+00018017fd18: 0f 84 72 ff ff ff              je 0x18017fc90
+00018017fd1e: 48 8b d9                       mov rbx, rcx
+00018017fd21: 4c 8d 89 80 00 00 00           lea r9, [rcx + 0x80]
+00018017fd28: 48 8d 81 c1 00 00 00           lea rax, [rcx + 0xc1]
+00018017fd2f: 48 3b c8                       cmp rcx, rax
+00018017fd32: 0f 82 d1 0c 00 00              jb 0x180180a09
+00018017fd38: 48 8d 89 e1 00 00 00           lea rcx, [rcx + 0xe1]
+00018017fd3f: 48 3b d9                       cmp rbx, rcx
+00018017fd42: 0f 82 92 0c 00 00              jb 0x1801809da
+00018017fd48: 48 8d 83 80 04 00 00           lea rax, [rbx + 0x480]
+00018017fd4f: 48 3b d8                       cmp rbx, rax
+00018017fd52: 0f 82 64 01 00 00              jb 0x18017febc
+00018017fd58: 48 8d 83 80 02 00 00           lea rax, [rbx + 0x280]
+00018017fd5f: 48 3b d8                       cmp rbx, rax
+00018017fd62: 0f 82 2f 01 00 00              jb 0x18017fe97
+00018017fd68: 48 8d 83 e4 00 00 00           lea rax, [rbx + 0xe4]
+00018017fd6f: 48 3b d8                       cmp rbx, rax
+00018017fd72: 0f 82 fa 00 00 00              jb 0x18017fe72
+00018017fd78: 48 8d 83 c0 00 00 00           lea rax, [rbx + 0xc0]
+00018017fd7f: 48 3b d8                       cmp rbx, rax
+00018017fd82: 0f 82 17 04 00 00              jb 0x18018019f
+00018017fd88: 48 8d 83 80 10 00 00           lea rax, [rbx + 0x1080]
+00018017fd8f: 48 3b d8                       cmp rbx, rax
+00018017fd92: 0f 82 9a 03 00 00              jb 0x180180132
+00018017fd98: 48 8d 83 68 04 00 00           lea rax, [rbx + 0x468]
+00018017fd9f: 48 3b d8                       cmp rbx, rax
+00018017fda2: 0f 82 2c 03 00 00              jb 0x1801800d4
+00018017fda8: 48 8d 83 00 01 00 00           lea rax, [rbx + 0x100]
+00018017fdaf: 48 3b d8                       cmp rbx, rax
+00018017fdb2: 0f 82 e6 02 00 00              jb 0x18018009e
+00018017fdb8: 48 8d 83 c2 00 00 00           lea rax, [rbx + 0xc2]
+00018017fdbf: 48 3b d8                       cmp rbx, rax
+00018017fdc2: 0f 82 c8 fe ff ff              jb 0x18017fc90
+00018017fdc8: 48 8b d9                       mov rbx, rcx
+00018017fdcb: 4c 8d 49 28                    lea r9, [rcx + 0x28]
+00018017fdcf: 48 8d 81 28 04 00 00           lea rax, [rcx + 0x428]
+00018017fdd6: 48 3b c8                       cmp rcx, rax
+00018017fdd9: 0f 87 93 02 00 00              ja 0x180180072
+00018017fddf: 48 8d 91 28 02 00 00           lea rdx, [rcx + 0x228]
+00018017fde6: 48 3b ca                       cmp rcx, rdx
+00018017fde9: 0f 87 54 02 00 00              ja 0x180180043
+00018017fdef: 48 8d 81 8c 00 00 00           lea rax, [rcx + 0x8c]
+00018017fdf6: 48 3b c8                       cmp rcx, rax
+00018017fdf9: 0f 87 18 02 00 00              ja 0x180180017
+00018017fdff: 48 8d 41 68                    lea rax, [rcx + 0x68]
+00018017fe03: 48 3b c8                       cmp rcx, rax
+00018017fe06: 0f 87 d0 01 00 00              ja 0x18017ffdc
+00018017fe0c: 48 8d 81 28 10 00 00           lea rax, [rcx + 0x1028]
+00018017fe13: 48 3b c8                       cmp rcx, rax
+00018017fe16: 0f 87 94 01 00 00              ja 0x18017ffb0
+00018017fe1c: 48 8d 81 10 04 00 00           lea rax, [rcx + 0x410]
+00018017fe23: 48 3b c8                       cmp rcx, rax
+00018017fe26: 0f 87 58 01 00 00              ja 0x18017ff84
+00018017fe2c: 48 8d 81 a8 00 00 00           lea rax, [rcx + 0xa8]
+00018017fe33: 48 3b c8                       cmp rcx, rax
+00018017fe36: 0f 87 13 01 00 00              ja 0x18017ff4f
+00018017fe3c: 48 8d 41 6a                    lea rax, [rcx + 0x6a]
+00018017fe40: 48 3b c8                       cmp rcx, rax
+00018017fe43: 0f 87 ce 00 00 00              ja 0x18017ff17
+00018017fe49: 48 8d 41 50                    lea rax, [rcx + 0x50]
+00018017fe4d: 48 3b c8                       cmp rcx, rax
+00018017fe50: 0f 87 95 00 00 00              ja 0x18017feeb
+00018017fe56: 48 8d 41 38                    lea rax, [rcx + 0x38]
+00018017fe5a: 48 3b c8                       cmp rcx, rax
+00018017fe5d: 0f 87 2d fe ff ff              ja 0x18017fc90
+00018017fe63: 48 8b da                       mov rbx, rdx
+00018017fe66: 4c 8d 89 31 02 00 00           lea r9, [rcx + 0x231]
+00018017fe6d: e9 1e fe ff ff                 jmp 0x18017fc90
+00018017fe72: 41 0f b6 d3                    movzx edx, r11b
+00018017fe76: 4b 8d 0c 3a                    lea rcx, [r10 + r15]
+00018017fe7a: 48 8b c1                       mov rax, rcx
+00018017fe7d: 48 23 c2                       and rax, rdx
+00018017fe80: 4c 6b c0 fe                    imul r8, rax, -2
+00018017fe84: 4c 03 c1                       add r8, rcx
+00018017fe87: 4c 03 c2                       add r8, rdx
+00018017fe8a: 41 80 c0 42                    add r8b, 0x42
+00018017fe8e: 41 0f b6 f8                    movzx edi, r8b
+00018017fe92: e9 ea fd ff ff                 jmp 0x18017fc81
+00018017fe97: 41 0f b6 d3                    movzx edx, r11b
+00018017fe9b: 4b 8d 0c 22                    lea rcx, [r10 + r12]
+00018017fe9f: 48 8b c1                       mov rax, rcx
+00018017fea2: 48 23 c2                       and rax, rdx
+00018017fea5: 4c 6b c0 fe                    imul r8, rax, -2
+00018017fea9: 4c 03 c1                       add r8, rcx
+00018017feac: 4c 03 c2                       add r8, rdx
+00018017feaf: 41 80 c0 36                    add r8b, 0x36
+00018017feb3: 41 0f b6 f8                    movzx edi, r8b
+00018017feb7: e9 54 fd ff ff                 jmp 0x18017fc10
+00018017febc: 41 0f b6 d3                    movzx edx, r11b
+00018017fec0: 48 b8 fa 58 76 7d cd f2 0f 56  movabs rax, 0x560ff2cd7d7658fa
+00018017feca: 49 8d 0c 02                    lea rcx, [r10 + rax]
+00018017fece: 48 8b c1                       mov rax, rcx
+00018017fed1: 48 23 c2                       and rax, rdx
+00018017fed4: 4c 6b c0 fe                    imul r8, rax, -2
+00018017fed8: 4c 03 c1                       add r8, rcx
+00018017fedb: 4c 03 c2                       add r8, rdx
+00018017fede: 41 80 c0 2a                    add r8b, 0x2a
+00018017fee2: 41 0f b6 f8                    movzx edi, r8b
+00018017fee6: e9 c7 fc ff ff                 jmp 0x18017fbb2
+00018017feeb: 41 0f b6 d3                    movzx edx, r11b
+00018017feef: 48 b8 70 cf 1b 41 88 39 1f c6  movabs rax, 0xc61f3988411bcf70
+00018017fef9: 49 03 c2                       add rax, r10
+00018017fefc: 22 c2                          and al, dl
+00018017fefe: 0f b6 c0                       movzx eax, al
+00018017ff01: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017ff07: 41 02 ca                       add cl, r10b
+00018017ff0a: 02 d1                          add dl, cl
+00018017ff0c: 80 c2 70                       add dl, 0x70
+00018017ff0f: 80 ea 10                       sub dl, 0x10
+00018017ff12: e9 32 09 00 00                 jmp 0x180180849
+00018017ff17: 41 0f b6 d3                    movzx edx, r11b
+00018017ff1b: 48 b8 04 d0 30 f7 9b a9 92 b7  movabs rax, 0xb792a99bf730d004
+00018017ff25: 49 03 c2                       add rax, r10
+00018017ff28: 22 c2                          and al, dl
+00018017ff2a: 0f b6 c0                       movzx eax, al
+00018017ff2d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017ff33: 41 02 ca                       add cl, r10b
+00018017ff36: 02 d1                          add dl, cl
+00018017ff38: 80 c2 04                       add dl, 4
+00018017ff3b: 80 ea 1c                       sub dl, 0x1c
+00018017ff3e: 0f b6 fa                       movzx edi, dl
+00018017ff41: 49 ff c1                       inc r9
+00018017ff44: 49 ff ca                       dec r10
+00018017ff47: 49 ff c2                       inc r10
+00018017ff4a: e9 54 fc ff ff                 jmp 0x18017fba3
+00018017ff4f: 41 0f b6 d3                    movzx edx, r11b
+00018017ff53: 48 b8 98 d0 45 ad af 19 06 a9  movabs rax, 0xa90619afad45d098
+00018017ff5d: 49 03 c2                       add rax, r10
+00018017ff60: 22 c2                          and al, dl
+00018017ff62: 0f b6 c0                       movzx eax, al
+00018017ff65: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017ff6b: 41 02 ca                       add cl, r10b
+00018017ff6e: 02 d1                          add dl, cl
+00018017ff70: 80 c2 98                       add dl, 0x98
+00018017ff73: 80 ea 28                       sub dl, 0x28
+00018017ff76: 0f b6 fa                       movzx edi, dl
+00018017ff79: 49 ff ca                       dec r10
+00018017ff7c: 49 ff c2                       inc r10
+00018017ff7f: e9 1f fc ff ff                 jmp 0x18017fba3
+00018017ff84: 41 0f b6 d3                    movzx edx, r11b
+00018017ff88: 48 b8 2c d1 5a 63 c3 89 79 9a  movabs rax, 0x9a7989c3635ad12c
+00018017ff92: 49 03 c2                       add rax, r10
+00018017ff95: 22 c2                          and al, dl
+00018017ff97: 0f b6 c0                       movzx eax, al
+00018017ff9a: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017ffa0: 41 02 ca                       add cl, r10b
+00018017ffa3: 02 d1                          add dl, cl
+00018017ffa5: 80 c2 2c                       add dl, 0x2c
+00018017ffa8: 80 ea 34                       sub dl, 0x34
+00018017ffab: e9 28 08 00 00                 jmp 0x1801807d8
+00018017ffb0: 41 0f b6 d3                    movzx edx, r11b
+00018017ffb4: 48 b8 c0 d1 6f 19 d7 f9 ec 8b  movabs rax, 0x8becf9d7196fd1c0
+00018017ffbe: 49 03 c2                       add rax, r10
+00018017ffc1: 22 c2                          and al, dl
+00018017ffc3: 0f b6 c0                       movzx eax, al
+00018017ffc6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017ffcc: 41 02 ca                       add cl, r10b
+00018017ffcf: 02 d1                          add dl, cl
+00018017ffd1: 80 c2 c0                       add dl, 0xc0
+00018017ffd4: 80 ea 40                       sub dl, 0x40
+00018017ffd7: e9 02 09 00 00                 jmp 0x1801808de
+00018017ffdc: 41 0f b6 d3                    movzx edx, r11b
+00018017ffe0: 48 b8 54 d2 84 cf ea 69 60 7d  movabs rax, 0x7d6069eacf84d254
+00018017ffea: 49 03 c2                       add rax, r10
+00018017ffed: 22 c2                          and al, dl
+00018017ffef: 0f b6 c0                       movzx eax, al
+00018017fff2: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018017fff8: 41 02 ca                       add cl, r10b
+00018017fffb: 02 d1                          add dl, cl
+00018017fffd: 80 c2 54                       add dl, 0x54
+000180180000: 80 ea 4c                       sub dl, 0x4c
+000180180003: 0f b6 fa                       movzx edi, dl
+000180180006: 0f b6 c2                       movzx eax, dl
+000180180009: 49 ff ca                       dec r10
+00018018000c: 4c 2b d0                       sub r10, rax
+00018018000f: 49 ff c2                       inc r10
+000180180012: e9 8c fb ff ff                 jmp 0x18017fba3
+000180180017: 41 0f b6 d3                    movzx edx, r11b
+00018018001b: 48 b8 e8 d2 99 85 fe d9 d3 6e  movabs rax, 0x6ed3d9fe8599d2e8
+000180180025: 49 03 c2                       add rax, r10
+000180180028: 22 c2                          and al, dl
+00018018002a: 0f b6 c0                       movzx eax, al
+00018018002d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180033: 41 02 ca                       add cl, r10b
+000180180036: 02 d1                          add dl, cl
+000180180038: 80 c2 e8                       add dl, 0xe8
+00018018003b: 80 ea 58                       sub dl, 0x58
+00018018003e: e9 d9 08 00 00                 jmp 0x18018091c
+000180180043: 41 0f b6 d3                    movzx edx, r11b
+000180180047: 48 b8 7c d3 ae 3b 12 4a 47 60  movabs rax, 0x60474a123baed37c
+000180180051: 49 03 c2                       add rax, r10
+000180180054: 22 c2                          and al, dl
+000180180056: 0f b6 c0                       movzx eax, al
+000180180059: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018005f: 41 02 ca                       add cl, r10b
+000180180062: 02 d1                          add dl, cl
+000180180064: 80 c2 7c                       add dl, 0x7c
+000180180067: 80 ea 64                       sub dl, 0x64
+00018018006a: 0f b6 fa                       movzx edi, dl
+00018018006d: e9 e5 08 00 00                 jmp 0x180180957
+000180180072: 41 0f b6 d3                    movzx edx, r11b
+000180180076: 48 b8 10 d4 c3 f1 25 ba ba 51  movabs rax, 0x51baba25f1c3d410
+000180180080: 49 03 c2                       add rax, r10
+000180180083: 22 c2                          and al, dl
+000180180085: 0f b6 c0                       movzx eax, al
+000180180088: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018008e: 41 02 ca                       add cl, r10b
+000180180091: 02 d1                          add dl, cl
+000180180093: 80 c2 10                       add dl, 0x10
+000180180096: 80 ea 70                       sub dl, 0x70
+000180180099: e9 25 09 00 00                 jmp 0x1801809c3
+00018018009e: 41 0f b6 d3                    movzx edx, r11b
+0001801800a2: 48 b8 82 55 f8 38 57 52 5b ad  movabs rax, 0xad5b525738f85582
+0001801800ac: 49 03 c2                       add rax, r10
+0001801800af: 22 c2                          and al, dl
+0001801800b1: 0f b6 c0                       movzx eax, al
+0001801800b4: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801800ba: 41 02 ca                       add cl, r10b
+0001801800bd: 02 d1                          add dl, cl
+0001801800bf: 80 c2 82                       add dl, 0x82
+0001801800c2: 80 c2 72                       add dl, 0x72
+0001801800c5: 0f b6 fa                       movzx edi, dl
+0001801800c8: 41 88 3c 32                    mov byte ptr [r10 + rsi], dil
+0001801800cc: 49 ff c2                       inc r10
+0001801800cf: e9 cf fa ff ff                 jmp 0x18017fba3
+0001801800d4: 41 0f b6 d3                    movzx edx, r11b
+0001801800d8: 48 b8 16 56 0d ef 6a c2 ce 9e  movabs rax, 0x9ecec26aef0d5616
+0001801800e2: 49 03 c2                       add rax, r10
+0001801800e5: 22 c2                          and al, dl
+0001801800e7: 0f b6 c0                       movzx eax, al
+0001801800ea: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801800f0: 41 02 ca                       add cl, r10b
+0001801800f3: 02 d1                          add dl, cl
+0001801800f5: 80 c2 16                       add dl, 0x16
+0001801800f8: 80 c2 66                       add dl, 0x66
+0001801800fb: 0f b6 fa                       movzx edi, dl
+0001801800fe: 49 83 f9 10                    cmp r9, 0x10
+000180180102: 72 c4                          jb 0x1801800c8
+000180180104: 41 0f b6 d3                    movzx edx, r11b
+000180180108: 48 b8 84 e2 d0 b9 12 ac 00 e6  movabs rax, 0xe600ac12b9d0e284
+000180180112: 49 03 c2                       add rax, r10
+000180180115: 22 c2                          and al, dl
+000180180117: 0f b6 c0                       movzx eax, al
+00018018011a: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180120: 41 02 ca                       add cl, r10b
+000180180123: 02 d1                          add dl, cl
+000180180125: 80 c2 84                       add dl, 0x84
+000180180128: 80 c2 64                       add dl, 0x64
+00018018012b: 02 d2                          add dl, dl
+00018018012d: e9 17 07 00 00                 jmp 0x180180849
+000180180132: 41 0f b6 d3                    movzx edx, r11b
+000180180136: 48 b8 aa 56 22 a5 7e 32 42 90  movabs rax, 0x9042327ea52256aa
+000180180140: 49 03 c2                       add rax, r10
+000180180143: 22 c2                          and al, dl
+000180180145: 0f b6 c0                       movzx eax, al
+000180180148: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018014e: 41 02 ca                       add cl, r10b
+000180180151: 02 d1                          add dl, cl
+000180180153: 80 c2 aa                       add dl, 0xaa
+000180180156: 80 c2 5a                       add dl, 0x5a
+000180180159: 0f b6 fa                       movzx edi, dl
+00018018015c: 48 83 fb 42                    cmp rbx, 0x42
+000180180160: 0f 83 58 05 00 00              jae 0x1801806be
+000180180166: 49 8d 41 61                    lea rax, [r9 + 0x61]
+00018018016a: 48 3b d8                       cmp rbx, rax
+00018018016d: 0f 86 64 04 00 00              jbe 0x1801805d7
+000180180173: 41 0f b6 d3                    movzx edx, r11b
+000180180177: 48 b8 4c e8 a2 d6 d7 0c 83 54  movabs rax, 0x54830cd7d6a2e84c
+000180180181: 49 03 c2                       add rax, r10
+000180180184: 22 c2                          and al, dl
+000180180186: 0f b6 c0                       movzx eax, al
+000180180189: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018018f: 41 02 ca                       add cl, r10b
+000180180192: 02 d1                          add dl, cl
+000180180194: 80 c2 4c                       add dl, 0x4c
+000180180197: 80 ea 14                       sub dl, 0x14
+00018018019a: e9 5c ff ff ff                 jmp 0x1801800fb
+00018018019f: 41 0f b6 d3                    movzx edx, r11b
+0001801801a3: 48 b8 3e 57 37 5b 92 a2 b5 81  movabs rax, 0x81b5a2925b37573e
+0001801801ad: 49 03 c2                       add rax, r10
+0001801801b0: 22 c2                          and al, dl
+0001801801b2: 0f b6 c0                       movzx eax, al
+0001801801b5: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801801bb: 41 02 ca                       add cl, r10b
+0001801801be: 02 d1                          add dl, cl
+0001801801c0: 80 c2 3e                       add dl, 0x3e
+0001801801c3: 80 c2 4e                       add dl, 0x4e
+0001801801c6: 0f b6 fa                       movzx edi, dl
+0001801801c9: 49 8d 04 19                    lea rax, [r9 + rbx]
+0001801801cd: 48 3d e8 03 00 00              cmp rax, 0x3e8
+0001801801d3: 0f 84 15 05 00 00              je 0x1801806ee
+0001801801d9: 49 8d 41 2a                    lea rax, [r9 + 0x2a]
+0001801801dd: 48 3b d8                       cmp rbx, rax
+0001801801e0: 0f 86 33 03 00 00              jbe 0x180180519
+0001801801e6: 41 0f b6 d3                    movzx edx, r11b
+0001801801ea: 48 b8 5e 6e 7f ce a6 25 bf 3b  movabs rax, 0x3bbf25a6ce7f6e5e
+0001801801f4: 49 03 c2                       add rax, r10
+0001801801f7: 22 c2                          and al, dl
+0001801801f9: 0f b6 c0                       movzx eax, al
+0001801801fc: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180202: 41 02 ca                       add cl, r10b
+000180180205: 02 d1                          add dl, cl
+000180180207: 80 c2 5e                       add dl, 0x5e
+00018018020a: 80 c2 6e                       add dl, 0x6e
+00018018020d: e9 47 ff ff ff                 jmp 0x180180159
+000180180212: 41 0f b6 d3                    movzx edx, r11b
+000180180216: 48 b8 94 db d4 30 26 6b 97 94  movabs rax, 0x94976b2630d4db94
+000180180220: 49 03 c2                       add rax, r10
+000180180223: 22 c2                          and al, dl
+000180180225: 0f b6 c0                       movzx eax, al
+000180180228: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018022e: 41 02 ca                       add cl, r10b
+000180180231: 02 d1                          add dl, cl
+000180180233: 80 c2 94                       add dl, 0x94
+000180180236: 80 ea 0c                       sub dl, 0xc
+000180180239: e9 85 07 00 00                 jmp 0x1801809c3
+00018018023e: 41 0f b6 d3                    movzx edx, r11b
+000180180242: 48 b8 28 dc e9 e6 39 db 0a 86  movabs rax, 0x860adb39e6e9dc28
+00018018024c: 49 03 c2                       add rax, r10
+00018018024f: 22 c2                          and al, dl
+000180180251: 0f b6 c0                       movzx eax, al
+000180180254: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018025a: 41 02 ca                       add cl, r10b
+00018018025d: 02 d1                          add dl, cl
+00018018025f: 80 c2 28                       add dl, 0x28
+000180180262: 80 ea 18                       sub dl, 0x18
+000180180265: 0f b6 fa                       movzx edi, dl
+000180180268: e9 ea 06 00 00                 jmp 0x180180957
+00018018026d: 41 0f b6 d3                    movzx edx, r11b
+000180180271: 48 b8 bc dc fe 9c 4d 4b 7e 77  movabs rax, 0x777e4b4d9cfedcbc
+00018018027b: 49 03 c2                       add rax, r10
+00018018027e: 22 c2                          and al, dl
+000180180280: 0f b6 c0                       movzx eax, al
+000180180283: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180289: 41 02 ca                       add cl, r10b
+00018018028c: 02 d1                          add dl, cl
+00018018028e: 80 c2 bc                       add dl, 0xbc
+000180180291: 80 ea 24                       sub dl, 0x24
+000180180294: e9 83 06 00 00                 jmp 0x18018091c
+000180180299: 41 0f b6 d3                    movzx edx, r11b
+00018018029d: 48 b8 50 dd 13 53 61 bb f1 68  movabs rax, 0x68f1bb615313dd50
+0001801802a7: 49 03 c2                       add rax, r10
+0001801802aa: 22 c2                          and al, dl
+0001801802ac: 0f b6 c0                       movzx eax, al
+0001801802af: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801802b5: 41 02 ca                       add cl, r10b
+0001801802b8: 02 d1                          add dl, cl
+0001801802ba: 80 c2 50                       add dl, 0x50
+0001801802bd: 80 ea 30                       sub dl, 0x30
+0001801802c0: 0f b6 fa                       movzx edi, dl
+0001801802c3: 0f b6 c2                       movzx eax, dl
+0001801802c6: 49 ff ca                       dec r10
+0001801802c9: 4c 2b d0                       sub r10, rax
+0001801802cc: 49 ff c2                       inc r10
+0001801802cf: e9 cf f8 ff ff                 jmp 0x18017fba3
+0001801802d4: 41 0f b6 d3                    movzx edx, r11b
+0001801802d8: 48 b8 e4 dd 28 09 75 2b 65 5a  movabs rax, 0x5a652b750928dde4
+0001801802e2: 49 03 c2                       add rax, r10
+0001801802e5: 22 c2                          and al, dl
+0001801802e7: 0f b6 c0                       movzx eax, al
+0001801802ea: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801802f0: 41 02 ca                       add cl, r10b
+0001801802f3: 02 d1                          add dl, cl
+0001801802f5: 80 c2 e4                       add dl, 0xe4
+0001801802f8: 80 ea 3c                       sub dl, 0x3c
+0001801802fb: e9 de 05 00 00                 jmp 0x1801808de
+000180180300: 41 0f b6 d3                    movzx edx, r11b
+000180180304: 48 b8 78 de 3d bf 88 9b d8 4b  movabs rax, 0x4bd89b88bf3dde78
+00018018030e: 49 03 c2                       add rax, r10
+000180180311: 22 c2                          and al, dl
+000180180313: 0f b6 c0                       movzx eax, al
+000180180316: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018031c: 41 02 ca                       add cl, r10b
+00018018031f: 02 d1                          add dl, cl
+000180180321: 80 c2 78                       add dl, 0x78
+000180180324: 80 ea 48                       sub dl, 0x48
+000180180327: e9 ac 04 00 00                 jmp 0x1801807d8
+00018018032c: 41 0f b6 d3                    movzx edx, r11b
+000180180330: 48 b8 0c df 52 75 9c 0b 4c 3d  movabs rax, 0x3d4c0b9c7552df0c
+00018018033a: 49 03 c2                       add rax, r10
+00018018033d: 22 c2                          and al, dl
+00018018033f: 0f b6 c0                       movzx eax, al
+000180180342: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180348: 41 02 ca                       add cl, r10b
+00018018034b: 02 d1                          add dl, cl
+00018018034d: 80 c2 0c                       add dl, 0xc
+000180180350: 80 ea 54                       sub dl, 0x54
+000180180353: 0f b6 fa                       movzx edi, dl
+000180180356: 49 ff ca                       dec r10
+000180180359: 49 ff c2                       inc r10
+00018018035c: e9 42 f8 ff ff                 jmp 0x18017fba3
+000180180361: 41 0f b6 d3                    movzx edx, r11b
+000180180365: 48 b8 a0 df 67 2b b0 7b bf 2e  movabs rax, 0x2ebf7bb02b67dfa0
+00018018036f: 49 03 c2                       add rax, r10
+000180180372: 22 c2                          and al, dl
+000180180374: 0f b6 c0                       movzx eax, al
+000180180377: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018037d: 41 02 ca                       add cl, r10b
+000180180380: 02 d1                          add dl, cl
+000180180382: 80 c2 a0                       add dl, 0xa0
+000180180385: 80 ea 60                       sub dl, 0x60
+000180180388: 0f b6 fa                       movzx edi, dl
+00018018038b: 49 ff c1                       inc r9
+00018018038e: 49 ff ca                       dec r10
+000180180391: 49 ff c2                       inc r10
+000180180394: e9 0a f8 ff ff                 jmp 0x18017fba3
+000180180399: 41 0f b6 d3                    movzx edx, r11b
+00018018039d: 48 b8 34 e0 7c e1 c3 eb 32 20  movabs rax, 0x2032ebc3e17ce034
+0001801803a7: 49 03 c2                       add rax, r10
+0001801803aa: 22 c2                          and al, dl
+0001801803ac: 0f b6 c0                       movzx eax, al
+0001801803af: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801803b5: 41 02 ca                       add cl, r10b
+0001801803b8: 02 d1                          add dl, cl
+0001801803ba: 80 c2 34                       add dl, 0x34
+0001801803bd: 80 ea 6c                       sub dl, 0x6c
+0001801803c0: e9 84 04 00 00                 jmp 0x180180849
+0001801803c5: 49 8d 81 00 10 00 00           lea rax, [r9 + 0x1000]
+0001801803cc: 48 3b d8                       cmp rbx, rax
+0001801803cf: 73 23                          jae 0x1801803f4
+0001801803d1: 41 0f b6 d3                    movzx edx, r11b
+0001801803d5: 4b 8d 04 2a                    lea rax, [r10 + r13]
+0001801803d9: 22 c2                          and al, dl
+0001801803db: 0f b6 c0                       movzx eax, al
+0001801803de: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801803e4: 41 02 ca                       add cl, r10b
+0001801803e7: 02 d1                          add dl, cl
+0001801803e9: 80 c2 b6                       add dl, 0xb6
+0001801803ec: 80 c2 06                       add dl, 6
+0001801803ef: e9 d2 fd ff ff                 jmp 0x1801801c6
+0001801803f4: 49 8d 41 01                    lea rax, [r9 + 1]
+0001801803f8: 48 3b d8                       cmp rbx, rax
+0001801803fb: 75 2c                          jne 0x180180429
+0001801803fd: 41 0f b6 d3                    movzx edx, r11b
+000180180401: 48 b8 dc f3 46 10 62 ce 87 31  movabs rax, 0x3187ce621046f3dc
+00018018040b: 49 03 c2                       add rax, r10
+00018018040e: 22 c2                          and al, dl
+000180180410: 0f b6 c0                       movzx eax, al
+000180180413: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180419: 41 02 ca                       add cl, r10b
+00018018041c: 02 d1                          add dl, cl
+00018018041e: 80 c2 dc                       add dl, 0xdc
+000180180421: 80 ea 04                       sub dl, 4
+000180180424: e9 9a 05 00 00                 jmp 0x1801809c3
+000180180429: 49 8d 41 03                    lea rax, [r9 + 3]
+00018018042d: 48 3b d8                       cmp rbx, rax
+000180180430: 75 2c                          jne 0x18018045e
+000180180432: 41 0f b6 d3                    movzx edx, r11b
+000180180436: 48 b8 b4 f2 1c a4 3a ee a0 4e  movabs rax, 0x4ea0ee3aa41cf2b4
+000180180440: 49 03 c2                       add rax, r10
+000180180443: 22 c2                          and al, dl
+000180180445: 0f b6 c0                       movzx eax, al
+000180180448: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018044e: 41 02 ca                       add cl, r10b
+000180180451: 02 d1                          add dl, cl
+000180180453: 80 c2 b4                       add dl, 0xb4
+000180180456: 80 c2 14                       add dl, 0x14
+000180180459: e9 be 04 00 00                 jmp 0x18018091c
+00018018045e: 49 8d 41 02                    lea rax, [r9 + 2]
+000180180462: 48 3b d8                       cmp rbx, rax
+000180180465: 75 3b                          jne 0x1801804a2
+000180180467: 41 0f b6 d3                    movzx edx, r11b
+00018018046b: 48 b8 20 f2 07 ee 26 7e 2d 5d  movabs rax, 0x5d2d7e26ee07f220
+000180180475: 49 03 c2                       add rax, r10
+000180180478: 22 c2                          and al, dl
+00018018047a: 0f b6 c0                       movzx eax, al
+00018018047d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180483: 41 02 ca                       add cl, r10b
+000180180486: 02 d1                          add dl, cl
+000180180488: 80 c2 20                       add dl, 0x20
+00018018048b: 80 c2 20                       add dl, 0x20
+00018018048e: 0f b6 fa                       movzx edi, dl
+000180180491: 0f b6 c2                       movzx eax, dl
+000180180494: 49 ff ca                       dec r10
+000180180497: 4c 2b d0                       sub r10, rax
+00018018049a: 49 ff c2                       inc r10
+00018018049d: e9 01 f7 ff ff                 jmp 0x18017fba3
+0001801804a2: 49 8d 41 05                    lea rax, [r9 + 5]
+0001801804a6: 48 3b d8                       cmp rbx, rax
+0001801804a9: 75 2c                          jne 0x1801804d7
+0001801804ab: 41 0f b6 d3                    movzx edx, r11b
+0001801804af: 48 b8 8c f1 f2 37 13 0e ba 6b  movabs rax, 0x6bba0e1337f2f18c
+0001801804b9: 49 03 c2                       add rax, r10
+0001801804bc: 22 c2                          and al, dl
+0001801804be: 0f b6 c0                       movzx eax, al
+0001801804c1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801804c7: 41 02 ca                       add cl, r10b
+0001801804ca: 02 d1                          add dl, cl
+0001801804cc: 80 c2 8c                       add dl, 0x8c
+0001801804cf: 80 c2 2c                       add dl, 0x2c
+0001801804d2: e9 07 04 00 00                 jmp 0x1801808de
+0001801804d7: 49 8d 41 07                    lea rax, [r9 + 7]
+0001801804db: 48 3b d8                       cmp rbx, rax
+0001801804de: 0f 85 e5 fc ff ff              jne 0x1801801c9
+0001801804e4: 41 0f b6 d3                    movzx edx, r11b
+0001801804e8: 48 b8 64 f0 c8 cb eb 2d d3 88  movabs rax, 0x88d32debcbc8f064
+0001801804f2: 49 03 c2                       add rax, r10
+0001801804f5: 22 c2                          and al, dl
+0001801804f7: 0f b6 c0                       movzx eax, al
+0001801804fa: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180500: 41 02 ca                       add cl, r10b
+000180180503: 02 d1                          add dl, cl
+000180180505: 80 c2 64                       add dl, 0x64
+000180180508: 80 c2 44                       add dl, 0x44
+00018018050b: 0f b6 fa                       movzx edi, dl
+00018018050e: 49 ff ca                       dec r10
+000180180511: 49 ff c2                       inc r10
+000180180514: e9 8a f6 ff ff                 jmp 0x18017fba3
+000180180519: 49 8d 41 01                    lea rax, [r9 + 1]
+00018018051d: 48 3b d8                       cmp rbx, rax
+000180180520: 75 2c                          jne 0x18018054e
+000180180522: 41 0f b6 d3                    movzx edx, r11b
+000180180526: 48 b8 ca 6d 6a 18 93 b5 4b 4a  movabs rax, 0x4a4bb593186a6dca
+000180180530: 49 03 c2                       add rax, r10
+000180180533: 22 c2                          and al, dl
+000180180535: 0f b6 c0                       movzx eax, al
+000180180538: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018053e: 41 02 ca                       add cl, r10b
+000180180541: 02 d1                          add dl, cl
+000180180543: 80 c2 ca                       add dl, 0xca
+000180180546: 80 c2 7a                       add dl, 0x7a
+000180180549: e9 fb 02 00 00                 jmp 0x180180849
+00018018054e: 49 8d 41 02                    lea rax, [r9 + 2]
+000180180552: 48 3b d8                       cmp rbx, rax
+000180180555: 75 38                          jne 0x18018058f
+000180180557: 41 0f b6 d3                    movzx edx, r11b
+00018018055b: 48 b8 36 6d 55 62 7f 45 d8 58  movabs rax, 0x58d8457f62556d36
+000180180565: 49 03 c2                       add rax, r10
+000180180568: 22 c2                          and al, dl
+00018018056a: 0f b6 c0                       movzx eax, al
+00018018056d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180573: 41 02 ca                       add cl, r10b
+000180180576: 02 d1                          add dl, cl
+000180180578: 80 c2 36                       add dl, 0x36
+00018018057b: 80 ea 7a                       sub dl, 0x7a
+00018018057e: 0f b6 fa                       movzx edi, dl
+000180180581: 49 ff c1                       inc r9
+000180180584: 49 ff ca                       dec r10
+000180180587: 49 ff c2                       inc r10
+00018018058a: e9 14 f6 ff ff                 jmp 0x18017fba3
+00018018058f: 49 8d 41 03                    lea rax, [r9 + 3]
+000180180593: 48 3b d8                       cmp rbx, rax
+000180180596: 0f 85 c0 fb ff ff              jne 0x18018015c
+00018018059c: 41 0f b6 d3                    movzx edx, r11b
+0001801805a0: 48 b8 e6 6a 01 8a 30 85 0a 93  movabs rax, 0x930a85308a016ae6
+0001801805aa: 49 03 c2                       add rax, r10
+0001801805ad: 22 c2                          and al, dl
+0001801805af: 0f b6 c0                       movzx eax, al
+0001801805b2: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801805b8: 41 02 ca                       add cl, r10b
+0001801805bb: 02 d1                          add dl, cl
+0001801805bd: 80 c2 e6                       add dl, 0xe6
+0001801805c0: 80 ea 4a                       sub dl, 0x4a
+0001801805c3: 0f b6 fa                       movzx edi, dl
+0001801805c6: 0f b6 c2                       movzx eax, dl
+0001801805c9: 49 ff ca                       dec r10
+0001801805cc: 4c 2b d0                       sub r10, rax
+0001801805cf: 49 ff c2                       inc r10
+0001801805d2: e9 cc f5 ff ff                 jmp 0x18017fba3
+0001801805d7: 49 8d 41 01                    lea rax, [r9 + 1]
+0001801805db: 48 3b d8                       cmp rbx, rax
+0001801805de: 75 2c                          jne 0x18018060c
+0001801805e0: 41 0f b6 d3                    movzx edx, r11b
+0001801805e4: 48 b8 b8 e7 8d 20 c4 9c 0f 63  movabs rax, 0x630f9cc4208de7b8
+0001801805ee: 49 03 c2                       add rax, r10
+0001801805f1: 22 c2                          and al, dl
+0001801805f3: 0f b6 c0                       movzx eax, al
+0001801805f6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801805fc: 41 02 ca                       add cl, r10b
+0001801805ff: 02 d1                          add dl, cl
+000180180601: 80 c2 b8                       add dl, 0xb8
+000180180604: 80 ea 08                       sub dl, 8
+000180180607: e9 b7 03 00 00                 jmp 0x1801809c3
+00018018060c: 49 8d 41 02                    lea rax, [r9 + 2]
+000180180610: 48 3b d8                       cmp rbx, rax
+000180180613: 75 2c                          jne 0x180180641
+000180180615: 41 0f b6 d3                    movzx edx, r11b
+000180180619: 48 b8 90 e6 63 b4 9c bc 28 80  movabs rax, 0x8028bc9cb463e690
+000180180623: 49 03 c2                       add rax, r10
+000180180626: 22 c2                          and al, dl
+000180180628: 0f b6 c0                       movzx eax, al
+00018018062b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180631: 41 02 ca                       add cl, r10b
+000180180634: 02 d1                          add dl, cl
+000180180636: 80 c2 90                       add dl, 0x90
+000180180639: 80 c2 10                       add dl, 0x10
+00018018063c: e9 db 02 00 00                 jmp 0x18018091c
+000180180641: 49 8d 41 03                    lea rax, [r9 + 3]
+000180180645: 48 3b d8                       cmp rbx, rax
+000180180648: 75 3b                          jne 0x180180685
+00018018064a: 41 0f b6 d3                    movzx edx, r11b
+00018018064e: 48 b8 fc e5 4e fe 88 4c b5 8e  movabs rax, 0x8eb54c88fe4ee5fc
+000180180658: 49 03 c2                       add rax, r10
+00018018065b: 22 c2                          and al, dl
+00018018065d: 0f b6 c0                       movzx eax, al
+000180180660: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180666: 41 02 ca                       add cl, r10b
+000180180669: 02 d1                          add dl, cl
+00018018066b: 80 c2 fc                       add dl, 0xfc
+00018018066e: 80 c2 1c                       add dl, 0x1c
+000180180671: 0f b6 fa                       movzx edi, dl
+000180180674: 0f b6 c2                       movzx eax, dl
+000180180677: 49 ff ca                       dec r10
+00018018067a: 4c 2b d0                       sub r10, rax
+00018018067d: 49 ff c2                       inc r10
+000180180680: e9 1e f5 ff ff                 jmp 0x18017fba3
+000180180685: 49 8d 41 05                    lea rax, [r9 + 5]
+000180180689: 48 3b d8                       cmp rbx, rax
+00018018068c: 0f 85 6c fa ff ff              jne 0x1801800fe
+000180180692: 41 0f b6 d3                    movzx edx, r11b
+000180180696: 48 b8 d4 e4 24 92 61 6c ce ab  movabs rax, 0xabce6c619224e4d4
+0001801806a0: 49 03 c2                       add rax, r10
+0001801806a3: 22 c2                          and al, dl
+0001801806a5: 0f b6 c0                       movzx eax, al
+0001801806a8: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801806ae: 41 02 ca                       add cl, r10b
+0001801806b1: 02 d1                          add dl, cl
+0001801806b3: 80 c2 d4                       add dl, 0xd4
+0001801806b6: 80 c2 34                       add dl, 0x34
+0001801806b9: e9 1a 01 00 00                 jmp 0x1801807d8
+0001801806be: 41 0f b6 d3                    movzx edx, r11b
+0001801806c2: 48 b8 f0 e1 bb 03 ff 3b 8d f4  movabs rax, 0xf48d3bff03bbe1f0
+0001801806cc: 49 03 c2                       add rax, r10
+0001801806cf: 22 c2                          and al, dl
+0001801806d1: 0f b6 c0                       movzx eax, al
+0001801806d4: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801806da: 41 02 ca                       add cl, r10b
+0001801806dd: 02 d1                          add dl, cl
+0001801806df: 80 c2 f0                       add dl, 0xf0
+0001801806e2: 41 02 14 32                    add dl, byte ptr [r10 + rsi]
+0001801806e6: 80 c2 70                       add dl, 0x70
+0001801806e9: e9 ea 00 00 00                 jmp 0x1801807d8
+0001801806ee: 41 0f b6 d3                    movzx edx, r11b
+0001801806f2: 48 b8 5c e1 a6 4d eb cb 19 03  movabs rax, 0x319cbeb4da6e15c
+0001801806fc: 49 03 c2                       add rax, r10
+0001801806ff: 22 c2                          and al, dl
+000180180701: 0f b6 c0                       movzx eax, al
+000180180704: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018070a: 41 02 ca                       add cl, r10b
+00018018070d: 02 d1                          add dl, cl
+00018018070f: 80 c2 5c                       add dl, 0x5c
+000180180712: 80 c2 7c                       add dl, 0x7c
+000180180715: 41 2a 14 32                    sub dl, byte ptr [r10 + rsi]
+000180180719: e9 fe 01 00 00                 jmp 0x18018091c
+00018018071e: 41 0f b6 d3                    movzx edx, r11b
+000180180722: 48 b8 ba 74 66 a1 7f f6 b4 9b  movabs rax, 0x9bb4f67fa16674ba
+00018018072c: 49 03 c2                       add rax, r10
+00018018072f: 22 c2                          and al, dl
+000180180731: 0f b6 c0                       movzx eax, al
+000180180734: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018073a: 41 02 ca                       add cl, r10b
+00018018073d: 02 d1                          add dl, cl
+00018018073f: 80 c2 ba                       add dl, 0xba
+000180180742: 80 ea 16                       sub dl, 0x16
+000180180745: e9 79 02 00 00                 jmp 0x1801809c3
+00018018074a: 41 0f b6 d3                    movzx edx, r11b
+00018018074e: 48 b8 76 76 a5 c3 ba 46 0f 70  movabs rax, 0x700f46bac3a57676
+000180180758: 49 03 c2                       add rax, r10
+00018018075b: 22 c2                          and al, dl
+00018018075d: 0f b6 c0                       movzx eax, al
+000180180760: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180766: 41 02 ca                       add cl, r10b
+000180180769: 02 d1                          add dl, cl
+00018018076b: 80 c2 76                       add dl, 0x76
+00018018076e: 80 ea 3a                       sub dl, 0x3a
+000180180771: 0f b6 fa                       movzx edi, dl
+000180180774: 0f b6 c2                       movzx eax, dl
+000180180777: 49 ff ca                       dec r10
+00018018077a: 4c 2b d0                       sub r10, rax
+00018018077d: 49 ff c2                       inc r10
+000180180780: e9 1e f4 ff ff                 jmp 0x18017fba3
+000180180785: 41 0f b6 d3                    movzx edx, r11b
+000180180789: 48 b8 0a 77 ba 79 ce b6 82 61  movabs rax, 0x6182b6ce79ba770a
+000180180793: 49 03 c2                       add rax, r10
+000180180796: 22 c2                          and al, dl
+000180180798: 0f b6 c0                       movzx eax, al
+00018018079b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801807a1: 41 02 ca                       add cl, r10b
+0001801807a4: 02 d1                          add dl, cl
+0001801807a6: 80 c2 0a                       add dl, 0xa
+0001801807a9: 80 ea 46                       sub dl, 0x46
+0001801807ac: e9 2d 01 00 00                 jmp 0x1801808de
+0001801807b1: 41 0f b6 d3                    movzx edx, r11b
+0001801807b5: 48 b8 9e 77 cf 2f e2 26 f6 52  movabs rax, 0x52f626e22fcf779e
+0001801807bf: 49 03 c2                       add rax, r10
+0001801807c2: 22 c2                          and al, dl
+0001801807c4: 0f b6 c0                       movzx eax, al
+0001801807c7: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801807cd: 41 02 ca                       add cl, r10b
+0001801807d0: 02 d1                          add dl, cl
+0001801807d2: 80 c2 9e                       add dl, 0x9e
+0001801807d5: 80 ea 52                       sub dl, 0x52
+0001801807d8: 0f b6 fa                       movzx edi, dl
+0001801807db: 41 0f b6 d3                    movzx edx, r11b
+0001801807df: 48 b8 a6 61 b1 28 f5 83 d3 7b  movabs rax, 0x7bd383f528b161a6
+0001801807e9: 49 03 c2                       add rax, r10
+0001801807ec: 22 c2                          and al, dl
+0001801807ee: 0f b6 c0                       movzx eax, al
+0001801807f1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801807f7: 41 02 ca                       add cl, r10b
+0001801807fa: 02 d1                          add dl, cl
+0001801807fc: 80 c2 1c                       add dl, 0x1c
+0001801807ff: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+000180180803: 40 0f b6 c7                    movzx eax, dil
+000180180807: 02 c2                          add al, dl
+000180180809: 41 88 04 32                    mov byte ptr [r10 + rsi], al
+00018018080d: 49 03 d9                       add rbx, r9
+000180180810: 40 0f b6 c7                    movzx eax, dil
+000180180814: 49 ff ca                       dec r10
+000180180817: 4c 2b d0                       sub r10, rax
+00018018081a: 49 ff c2                       inc r10
+00018018081d: e9 81 f3 ff ff                 jmp 0x18017fba3
+000180180822: 41 0f b6 d3                    movzx edx, r11b
+000180180826: 48 b8 5a 79 0e 52 1d 77 50 27  movabs rax, 0x2750771d520e795a
+000180180830: 49 03 c2                       add rax, r10
+000180180833: 22 c2                          and al, dl
+000180180835: 0f b6 c0                       movzx eax, al
+000180180838: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018083e: 41 02 ca                       add cl, r10b
+000180180841: 02 d1                          add dl, cl
+000180180843: 80 c2 5a                       add dl, 0x5a
+000180180846: 80 ea 76                       sub dl, 0x76
+000180180849: 0f b6 fa                       movzx edi, dl
+00018018084c: 41 0f b6 d3                    movzx edx, r11b
+000180180850: 48 b8 3a 62 c6 de 08 f4 46 6d  movabs rax, 0x6d46f408dec6623a
+00018018085a: 49 03 c2                       add rax, r10
+00018018085d: 22 c2                          and al, dl
+00018018085f: 0f b6 c0                       movzx eax, al
+000180180862: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180868: 41 02 ca                       add cl, r10b
+00018018086b: 02 d1                          add dl, cl
+00018018086d: 80 c2 a4                       add dl, 0xa4
+000180180870: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+000180180874: 49 ff c1                       inc r9
+000180180877: 49 ff ca                       dec r10
+00018018087a: 49 ff c2                       inc r10
+00018018087d: e9 21 f3 ff ff                 jmp 0x18017fba3
+000180180882: 41 0f b6 d3                    movzx edx, r11b
+000180180886: 48 b8 aa 7b 62 2a 6c 37 1e ed  movabs rax, 0xed1e376c2a627baa
+000180180890: 49 03 c2                       add rax, r10
+000180180893: 22 c2                          and al, dl
+000180180895: 0f b6 c0                       movzx eax, al
+000180180898: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018089e: 41 02 ca                       add cl, r10b
+0001801808a1: 02 d1                          add dl, cl
+0001801808a3: 80 c2 aa                       add dl, 0xaa
+0001801808a6: 80 c2 5a                       add dl, 0x5a
+0001801808a9: 0f b6 fa                       movzx edi, dl
+0001801808ac: 49 ff ca                       dec r10
+0001801808af: 49 ff c2                       inc r10
+0001801808b2: e9 ec f2 ff ff                 jmp 0x18017fba3
+0001801808b7: 41 0f b6 d3                    movzx edx, r11b
+0001801808bb: 48 b8 d2 7c 8c 96 93 17 05 d0  movabs rax, 0xd0051793968c7cd2
+0001801808c5: 49 03 c2                       add rax, r10
+0001801808c8: 22 c2                          and al, dl
+0001801808ca: 0f b6 c0                       movzx eax, al
+0001801808cd: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801808d3: 41 02 ca                       add cl, r10b
+0001801808d6: 02 d1                          add dl, cl
+0001801808d8: 80 c2 d2                       add dl, 0xd2
+0001801808db: 80 c2 42                       add dl, 0x42
+0001801808de: 0f b6 fa                       movzx edi, dl
+0001801808e1: 49 03 d9                       add rbx, r9
+0001801808e4: 0f b6 c2                       movzx eax, dl
+0001801808e7: 49 ff ca                       dec r10
+0001801808ea: 4c 2b d0                       sub r10, rax
+0001801808ed: 49 ff c2                       inc r10
+0001801808f0: e9 ae f2 ff ff                 jmp 0x18017fba3
+0001801808f5: 41 0f b6 d3                    movzx edx, r11b
+0001801808f9: 48 b8 fa 7d b6 02 bb f7 eb b2  movabs rax, 0xb2ebf7bb02b67dfa
+000180180903: 49 03 c2                       add rax, r10
+000180180906: 22 c2                          and al, dl
+000180180908: 0f b6 c0                       movzx eax, al
+00018018090b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180911: 41 02 ca                       add cl, r10b
+000180180914: 02 d1                          add dl, cl
+000180180916: 80 c2 fa                       add dl, 0xfa
+000180180919: 80 c2 2a                       add dl, 0x2a
+00018018091c: 0f b6 fa                       movzx edi, dl
+00018018091f: 41 0f b6 d3                    movzx edx, r11b
+000180180923: 48 b8 12 61 9c 72 e1 13 60 8a  movabs rax, 0x8a6013e1729c6112
+00018018092d: 49 03 c2                       add rax, r10
+000180180930: 22 c2                          and al, dl
+000180180932: 0f b6 c0                       movzx eax, al
+000180180935: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018093b: 41 02 ca                       add cl, r10b
+00018018093e: 02 d1                          add dl, cl
+000180180940: 80 c2 94                       add dl, 0x94
+000180180943: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+000180180947: 49 8d 49 01                    lea rcx, [r9 + 1]
+00018018094b: 4c 8b c9                       mov r9, rcx
+00018018094e: 0f b6 c2                       movzx eax, dl
+000180180951: 4c 2b d0                       sub r10, rax
+000180180954: 4c 2b d1                       sub r10, rcx
+000180180957: 41 0f b6 d3                    movzx edx, r11b
+00018018095b: 48 b8 c8 e0 91 97 d7 5b a6 11  movabs rax, 0x11a65bd79791e0c8
+000180180965: 49 03 c2                       add rax, r10
+000180180968: 22 c2                          and al, dl
+00018018096a: 0f b6 c0                       movzx eax, al
+00018018096d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180973: 41 02 ca                       add cl, r10b
+000180180976: 02 d1                          add dl, cl
+000180180978: 80 c2 50                       add dl, 0x50
+00018018097b: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018018097f: 48 ff c3                       inc rbx
+000180180982: 49 ff ca                       dec r10
+000180180985: 4c 2b d3                       sub r10, rbx
+000180180988: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+00018018098d: 49 03 c2                       add rax, r10
+000180180990: 4e 8d 14 08                    lea r10, [rax + r9]
+000180180994: 49 ff c2                       inc r10
+000180180997: e9 07 f2 ff ff                 jmp 0x18017fba3
+00018018099c: 41 0f b6 d3                    movzx edx, r11b
+0001801809a0: 48 b8 22 7f e0 6e e2 d7 d2 95  movabs rax, 0x95d2d7e26ee07f22
+0001801809aa: 49 03 c2                       add rax, r10
+0001801809ad: 22 c2                          and al, dl
+0001801809af: 0f b6 c0                       movzx eax, al
+0001801809b2: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801809b8: 41 02 ca                       add cl, r10b
+0001801809bb: 02 d1                          add dl, cl
+0001801809bd: 80 c2 22                       add dl, 0x22
+0001801809c0: 80 c2 12                       add dl, 0x12
+0001801809c3: 0f b6 fa                       movzx edi, dl
+0001801809c6: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+0001801809cb: 49 03 c2                       add rax, r10
+0001801809ce: 4e 8d 14 08                    lea r10, [rax + r9]
+0001801809d2: 49 ff c2                       inc r10
+0001801809d5: e9 c9 f1 ff ff                 jmp 0x18017fba3
+0001801809da: 41 0f b6 d3                    movzx edx, r11b
+0001801809de: 48 b8 8e 59 8b 33 e1 62 83 47  movabs rax, 0x478362e1338b598e
+0001801809e8: 49 03 c2                       add rax, r10
+0001801809eb: 22 c2                          and al, dl
+0001801809ed: 0f b6 c0                       movzx eax, al
+0001801809f0: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801809f6: 41 02 ca                       add cl, r10b
+0001801809f9: 02 d1                          add dl, cl
+0001801809fb: 80 c2 8e                       add dl, 0x8e
+0001801809fe: 80 c2 1e                       add dl, 0x1e
+000180180a01: 0f b6 fa                       movzx edi, dl
+000180180a04: e9 97 f1 ff ff                 jmp 0x18017fba0
+000180180a09: 41 0f b6 d3                    movzx edx, r11b
+000180180a0d: 48 b8 22 5a a0 e9 f4 d2 f6 38  movabs rax, 0x38f6d2f4e9a05a22
+000180180a17: 49 03 c2                       add rax, r10
+000180180a1a: 22 c2                          and al, dl
+000180180a1c: 0f b6 c0                       movzx eax, al
+000180180a1f: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180a25: 41 02 ca                       add cl, r10b
+000180180a28: 02 d1                          add dl, cl
+000180180a2a: 80 c2 22                       add dl, 0x22
+000180180a2d: 80 c2 12                       add dl, 0x12
+000180180a30: 0f b6 fa                       movzx edi, dl
+000180180a33: e9 50 f1 ff ff                 jmp 0x18017fb88
+000180180a38: 48 81 c6 48 ce 71 01           add rsi, 0x171ce48
+000180180a3f: eb 07                          jmp 0x180180a48
+000180180a41: 48 81 c6 fe 4d 67 00           add rsi, 0x674dfe
+000180180a48: 48 8b d6                       mov rdx, rsi
+000180180a4b: 48 8d 8d c0 02 00 00           lea rcx, [rbp + 0x2c0]
+000180180a52: e8 a9 aa 02 00                 call 0x1801ab500
+000180180a57: 90                             nop 
+000180180a58: 41 b8 01 00 00 00              mov r8d, 1
+000180180a5e: 49 6b c0 00                    imul rax, r8, 0
+000180180a62: 48 8d 15 97 f5 e7 ff           lea rdx, [rip - 0x180a69]
+000180180a69: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180a71: 80 c1 c1                       add cl, 0xc1
+000180180a74: 80 f1 f7                       xor cl, 0xf7
+000180180a77: 88 4d 50                       mov byte ptr [rbp + 0x50], cl
+000180180a7a: 49 6b c0 01                    imul rax, r8, 1
+000180180a7e: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180a86: 80 c1 c1                       add cl, 0xc1
+000180180a89: 80 f1 f8                       xor cl, 0xf8
+000180180a8c: 88 4d 51                       mov byte ptr [rbp + 0x51], cl
+000180180a8f: b8 02 00 00 00                 mov eax, 2
+000180180a94: 48 6b c0 01                    imul rax, rax, 1
+000180180a98: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180aa0: 80 c1 c1                       add cl, 0xc1
+000180180aa3: 80 f1 f9                       xor cl, 0xf9
+000180180aa6: 88 4d 52                       mov byte ptr [rbp + 0x52], cl
+000180180aa9: b8 03 00 00 00                 mov eax, 3
+000180180aae: 48 6b c0 01                    imul rax, rax, 1
+000180180ab2: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180aba: 80 c1 c1                       add cl, 0xc1
+000180180abd: 80 f1 fa                       xor cl, 0xfa
+000180180ac0: 88 4d 53                       mov byte ptr [rbp + 0x53], cl
+000180180ac3: b8 04 00 00 00                 mov eax, 4
+000180180ac8: 48 6b c0 01                    imul rax, rax, 1
+000180180acc: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180ad4: 80 c1 c1                       add cl, 0xc1
+000180180ad7: 80 f1 fb                       xor cl, 0xfb
+000180180ada: 88 4d 54                       mov byte ptr [rbp + 0x54], cl
+000180180add: b8 05 00 00 00                 mov eax, 5
+000180180ae2: 48 6b c0 01                    imul rax, rax, 1
+000180180ae6: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180aee: 80 c1 c1                       add cl, 0xc1
+000180180af1: 80 f1 fc                       xor cl, 0xfc
+000180180af4: 88 4d 55                       mov byte ptr [rbp + 0x55], cl
+000180180af7: b8 06 00 00 00                 mov eax, 6
+000180180afc: 48 6b c0 01                    imul rax, rax, 1
+000180180b00: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b08: 80 c1 c1                       add cl, 0xc1
+000180180b0b: 80 f1 fd                       xor cl, 0xfd
+000180180b0e: 88 4d 56                       mov byte ptr [rbp + 0x56], cl
+000180180b11: b8 07 00 00 00                 mov eax, 7
+000180180b16: 48 6b c0 01                    imul rax, rax, 1
+000180180b1a: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b22: 80 c1 c1                       add cl, 0xc1
+000180180b25: 80 f1 fe                       xor cl, 0xfe
+000180180b28: 88 4d 57                       mov byte ptr [rbp + 0x57], cl
+000180180b2b: b8 08 00 00 00                 mov eax, 8
+000180180b30: 48 6b c0 01                    imul rax, rax, 1
+000180180b34: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b3c: 80 c1 c1                       add cl, 0xc1
+000180180b3f: 80 f1 ff                       xor cl, 0xff
+000180180b42: 88 4d 58                       mov byte ptr [rbp + 0x58], cl
+000180180b45: b8 09 00 00 00                 mov eax, 9
+000180180b4a: 48 6b c0 01                    imul rax, rax, 1
+000180180b4e: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b56: 80 c1 c1                       add cl, 0xc1
+000180180b59: 88 4d 59                       mov byte ptr [rbp + 0x59], cl
+000180180b5c: b8 0a 00 00 00                 mov eax, 0xa
+000180180b61: 48 6b c0 01                    imul rax, rax, 1
+000180180b65: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b6d: 80 c1 c1                       add cl, 0xc1
+000180180b70: 41 32 c8                       xor cl, r8b
+000180180b73: 88 4d 5a                       mov byte ptr [rbp + 0x5a], cl
+000180180b76: b8 0b 00 00 00                 mov eax, 0xb
+000180180b7b: 48 6b c0 01                    imul rax, rax, 1
+000180180b7f: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180b87: 80 c1 c1                       add cl, 0xc1
+000180180b8a: 80 f1 02                       xor cl, 2
+000180180b8d: 88 4d 5b                       mov byte ptr [rbp + 0x5b], cl
+000180180b90: b8 0c 00 00 00                 mov eax, 0xc
+000180180b95: 48 6b c0 01                    imul rax, rax, 1
+000180180b99: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180ba1: 80 c1 c1                       add cl, 0xc1
+000180180ba4: 80 f1 03                       xor cl, 3
+000180180ba7: 88 4d 5c                       mov byte ptr [rbp + 0x5c], cl
+000180180baa: b8 0d 00 00 00                 mov eax, 0xd
+000180180baf: 48 6b c0 01                    imul rax, rax, 1
+000180180bb3: 0f b6 8c 10 48 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb548]
+000180180bbb: 80 c1 c1                       add cl, 0xc1
+000180180bbe: 80 f1 04                       xor cl, 4
+000180180bc1: 88 4d 5d                       mov byte ptr [rbp + 0x5d], cl
+000180180bc4: 33 c0                          xor eax, eax
+000180180bc6: 48 89 45 5e                    mov qword ptr [rbp + 0x5e], rax
+000180180bca: 48 8d 75 50                    lea rsi, [rbp + 0x50]
+000180180bce: 49 bd f7 2a 04 c1 62 ad 87 4b  movabs r13, 0x4b87ad62c1042af7
+000180180bd8: 49 be 43 86 57 d5 19 39 21 32  movabs r14, 0x32213919d5578643
+000180180be2: 49 bf 1d 54 43 cd 9e 24 ab 02  movabs r15, 0x2ab249ecd43541d
+000180180bec: 49 bc 2f fe 3a 4b d9 c9 9b 6b  movabs r12, 0x6b9bc9d94b3afe2f
+000180180bf6: 0f b6 bd 80 04 00 00           movzx edi, byte ptr [rbp + 0x480]
+000180180bfd: 0f 1f 00                       nop dword ptr [rax]
+000180180c00: e8 9b f6 a5 00                 call 0x180be02a0
+000180180c05: 48 8b 18                       mov rbx, qword ptr [rax]
+000180180c08: e8 a3 f6 a5 00                 call 0x180be02b0
+000180180c0d: 4c 8b 08                       mov r9, qword ptr [rax]
+000180180c10: 45 33 d2                       xor r10d, r10d
+000180180c13: 49 83 fa 16                    cmp r10, 0x16
+000180180c17: 0f 83 8d 0d 00 00              jae 0x1801819aa
+000180180c1d: 45 0f b6 1c 32                 movzx r11d, byte ptr [r10 + rsi]
+000180180c22: 49 3b da                       cmp rbx, r10
+000180180c25: 0f 87 78 0d 00 00              ja 0x1801819a3
+000180180c2b: 49 8d 41 01                    lea rax, [r9 + 1]
+000180180c2f: 48 3b d8                       cmp rbx, rax
+000180180c32: 73 1e                          jae 0x180180c52
+000180180c34: 41 0f b6 d3                    movzx edx, r11b
+000180180c38: 4b 8d 0c 2a                    lea rcx, [r10 + r13]
+000180180c3c: 48 8b c1                       mov rax, rcx
+000180180c3f: 48 23 c2                       and rax, rdx
+000180180c42: 48 6b f8 fe                    imul rdi, rax, -2
+000180180c46: 48 03 f9                       add rdi, rcx
+000180180c49: 48 03 fa                       add rdi, rdx
+000180180c4c: 40 80 c7 3f                    add dil, 0x3f
+000180180c50: eb 2e                          jmp 0x180180c80
+000180180c52: 0f 84 a6 0c 00 00              je 0x1801818fe
+000180180c58: 49 8d 41 02                    lea rax, [r9 + 2]
+000180180c5c: 48 3b d8                       cmp rbx, rax
+000180180c5f: 0f 84 2a 0c 00 00              je 0x18018188f
+000180180c65: 49 8d 41 03                    lea rax, [r9 + 3]
+000180180c69: 48 3b d8                       cmp rbx, rax
+000180180c6c: 0f 84 b9 0b 00 00              je 0x18018182b
+000180180c72: 49 8d 41 09                    lea rax, [r9 + 9]
+000180180c76: 48 3b d8                       cmp rbx, rax
+000180180c79: 0f 84 4c 0b 00 00              je 0x1801817cb
+000180180c7f: 90                             nop 
+000180180c80: 4d 3b ca                       cmp r9, r10
+000180180c83: 0f 87 11 0d 00 00              ja 0x18018199a
+000180180c89: 49 8d 41 20                    lea rax, [r9 + 0x20]
+000180180c8d: 48 3b d8                       cmp rbx, rax
+000180180c90: 73 22                          jae 0x180180cb4
+000180180c92: 41 0f b6 d3                    movzx edx, r11b
+000180180c96: 4b 8d 0c 32                    lea rcx, [r10 + r14]
+000180180c9a: 48 8b c1                       mov rax, rcx
+000180180c9d: 48 23 c2                       and rax, rdx
+000180180ca0: 4c 6b c0 fe                    imul r8, rax, -2
+000180180ca4: 4c 03 c1                       add r8, rcx
+000180180ca7: 4c 03 c2                       add r8, rdx
+000180180caa: 41 80 c0 2b                    add r8b, 0x2b
+000180180cae: 41 0f b6 f8                    movzx edi, r8b
+000180180cb2: eb 4e                          jmp 0x180180d02
+000180180cb4: 49 8d 41 01                    lea rax, [r9 + 1]
+000180180cb8: 48 3b d8                       cmp rbx, rax
+000180180cbb: 0f 84 e1 0a 00 00              je 0x1801817a2
+000180180cc1: 49 8d 41 03                    lea rax, [r9 + 3]
+000180180cc5: 48 3b d8                       cmp rbx, rax
+000180180cc8: 0f 84 9f 0a 00 00              je 0x18018176d
+000180180cce: 49 8d 41 05                    lea rax, [r9 + 5]
+000180180cd2: 48 3b d8                       cmp rbx, rax
+000180180cd5: 0f 84 54 0a 00 00              je 0x18018172f
+000180180cdb: 49 8d 41 04                    lea rax, [r9 + 4]
+000180180cdf: 48 3b d8                       cmp rbx, rax
+000180180ce2: 0f 84 1b 0a 00 00              je 0x180181703
+000180180ce8: 49 8d 41 02                    lea rax, [r9 + 2]
+000180180cec: 48 3b d8                       cmp rbx, rax
+000180180cef: 0f 84 e2 09 00 00              je 0x1801816d7
+000180180cf5: 49 8d 41 06                    lea rax, [r9 + 6]
+000180180cf9: 48 3b d8                       cmp rbx, rax
+000180180cfc: 0f 84 a9 09 00 00              je 0x1801816ab
+000180180d02: 49 8d 04 19                    lea rax, [r9 + rbx]
+000180180d06: 49 3b c2                       cmp rax, r10
+000180180d09: 0f 86 e2 05 00 00              jbe 0x1801812f1
+000180180d0f: 90                             nop 
+000180180d10: 49 8d 41 28                    lea rax, [r9 + 0x28]
+000180180d14: 48 3b d8                       cmp rbx, rax
+000180180d17: 0f 84 a8 05 00 00              je 0x1801812c5
+000180180d1d: 49 8d 41 06                    lea rax, [r9 + 6]
+000180180d21: 48 3b d8                       cmp rbx, rax
+000180180d24: 0f 84 63 05 00 00              je 0x18018128d
+000180180d2a: 49 8d 41 0a                    lea rax, [r9 + 0xa]
+000180180d2e: 48 3b d8                       cmp rbx, rax
+000180180d31: 0f 84 21 05 00 00              je 0x180181258
+000180180d37: 49 8d 41 03                    lea rax, [r9 + 3]
+000180180d3b: 48 3b d8                       cmp rbx, rax
+000180180d3e: 0f 84 e8 04 00 00              je 0x18018122c
+000180180d44: 49 8d 41 2a                    lea rax, [r9 + 0x2a]
+000180180d48: 48 3b d8                       cmp rbx, rax
+000180180d4b: 0f 84 af 04 00 00              je 0x180181200
+000180180d51: 48 8b d8                       mov rbx, rax
+000180180d54: 4c 8d 48 06                    lea r9, [rax + 6]
+000180180d58: 48 8d 50 09                    lea rdx, [rax + 9]
+000180180d5c: 48 3b c2                       cmp rax, rdx
+000180180d5f: 0f 82 06 0c 00 00              jb 0x18018196b
+000180180d65: 48 8d 80 80 00 00 00           lea rax, [rax + 0x80]
+000180180d6c: 48 3b d8                       cmp rbx, rax
+000180180d6f: 0f 82 c7 0b 00 00              jb 0x18018193c
+000180180d75: 48 8d 4b 30                    lea rcx, [rbx + 0x30]
+000180180d79: 48 3b d9                       cmp rbx, rcx
+000180180d7c: 0f 82 2a 01 00 00              jb 0x180180eac
+000180180d82: 48 3b da                       cmp rbx, rdx
+000180180d85: 0f 82 fc 00 00 00              jb 0x180180e87
+000180180d8b: 48 3b d8                       cmp rbx, rax
+000180180d8e: 0f 82 ce 00 00 00              jb 0x180180e62
+000180180d94: 48 3b d9                       cmp rbx, rcx
+000180180d97: 0f 82 f2 03 00 00              jb 0x18018118f
+000180180d9d: 48 8d 93 06 04 00 00           lea rdx, [rbx + 0x406]
+000180180da4: 48 3b da                       cmp rbx, rdx
+000180180da7: 0f 82 72 03 00 00              jb 0x18018111f
+000180180dad: 48 3b d8                       cmp rbx, rax
+000180180db0: 0f 82 0b 03 00 00              jb 0x1801810c1
+000180180db6: 48 3b d9                       cmp rbx, rcx
+000180180db9: 0f 82 cc 02 00 00              jb 0x18018108b
+000180180dbf: 48 3b da                       cmp rbx, rdx
+000180180dc2: 0f 82 48 ff ff ff              jb 0x180180d10
+000180180dc8: 48 81 c3 86 00 00 00           add rbx, 0x86
+000180180dcf: 48 8b cb                       mov rcx, rbx
+000180180dd2: 4c 8d 4b 7a                    lea r9, [rbx + 0x7a]
+000180180dd6: 4c 8d 83 7a 04 00 00           lea r8, [rbx + 0x47a]
+000180180ddd: 49 3b d8                       cmp rbx, r8
+000180180de0: 0f 87 79 02 00 00              ja 0x18018105f
+000180180de6: 48 8d 83 f4 00 00 00           lea rax, [rbx + 0xf4]
+000180180ded: 48 3b d8                       cmp rbx, rax
+000180180df0: 0f 87 3d 02 00 00              ja 0x180181033
+000180180df6: 48 8d 93 fa 00 00 00           lea rdx, [rbx + 0xfa]
+000180180dfd: 48 3b da                       cmp rbx, rdx
+000180180e00: 0f 87 01 02 00 00              ja 0x180181007
+000180180e06: 49 3b d8                       cmp rbx, r8
+000180180e09: 0f 87 bd 01 00 00              ja 0x180180fcc
+000180180e0f: 48 8d 83 ba 00 00 00           lea rax, [rbx + 0xba]
+000180180e16: 48 3b d8                       cmp rbx, rax
+000180180e19: 0f 87 81 01 00 00              ja 0x180180fa0
+000180180e1f: 48 3b da                       cmp rbx, rdx
+000180180e22: 0f 87 4c 01 00 00              ja 0x180180f74
+000180180e28: 49 3b d8                       cmp rbx, r8
+000180180e2b: 0f 87 0e 01 00 00              ja 0x180180f3f
+000180180e31: 48 3b d8                       cmp rbx, rax
+000180180e34: 0f 87 cd 00 00 00              ja 0x180180f07
+000180180e3a: 48 3b da                       cmp rbx, rdx
+000180180e3d: 0f 87 98 00 00 00              ja 0x180180edb
+000180180e43: 48 8d 83 8a 00 00 00           lea rax, [rbx + 0x8a]
+000180180e4a: 48 3b d8                       cmp rbx, rax
+000180180e4d: 0f 87 bd fe ff ff              ja 0x180180d10
+000180180e53: 48 8b da                       mov rbx, rdx
+000180180e56: 4c 8d 89 3a 01 00 00           lea r9, [rcx + 0x13a]
+000180180e5d: e9 ae fe ff ff                 jmp 0x180180d10
+000180180e62: 41 0f b6 d3                    movzx edx, r11b
+000180180e66: 4b 8d 0c 3a                    lea rcx, [r10 + r15]
+000180180e6a: 48 8b c1                       mov rax, rcx
+000180180e6d: 48 23 c2                       and rax, rdx
+000180180e70: 4c 6b c0 fe                    imul r8, rax, -2
+000180180e74: 4c 03 c1                       add r8, rcx
+000180180e77: 4c 03 c2                       add r8, rdx
+000180180e7a: 41 80 c0 35                    add r8b, 0x35
+000180180e7e: 41 0f b6 f8                    movzx edi, r8b
+000180180e82: e9 7b fe ff ff                 jmp 0x180180d02
+000180180e87: 41 0f b6 d3                    movzx edx, r11b
+000180180e8b: 4b 8d 0c 22                    lea rcx, [r10 + r12]
+000180180e8f: 48 8b c1                       mov rax, rcx
+000180180e92: 48 23 c2                       and rax, rdx
+000180180e95: 4c 6b c0 fe                    imul r8, rax, -2
+000180180e99: 4c 03 c1                       add r8, rcx
+000180180e9c: 4c 03 c2                       add r8, rdx
+000180180e9f: 41 80 e8 49                    sub r8b, 0x49
+000180180ea3: 41 0f b6 f8                    movzx edi, r8b
+000180180ea7: e9 d4 fd ff ff                 jmp 0x180180c80
+000180180eac: 41 0f b6 d3                    movzx edx, r11b
+000180180eb0: 48 b8 41 a8 32 c9 13 6f 8c d4  movabs rax, 0xd48c6f13c932a841
+000180180eba: 49 8d 0c 02                    lea rcx, [r10 + rax]
+000180180ebe: 48 8b c1                       mov rax, rcx
+000180180ec1: 48 23 c2                       and rax, rdx
+000180180ec4: 4c 6b c0 fe                    imul r8, rax, -2
+000180180ec8: 4c 03 c1                       add r8, rcx
+000180180ecb: 4c 03 c2                       add r8, rdx
+000180180ece: 41 80 c0 39                    add r8b, 0x39
+000180180ed2: 41 0f b6 f8                    movzx edi, r8b
+000180180ed6: e9 47 fd ff ff                 jmp 0x180180c22
+000180180edb: 41 0f b6 d3                    movzx edx, r11b
+000180180edf: 48 b8 18 32 bc aa ce c8 09 91  movabs rax, 0x9109c8ceaabc3218
+000180180ee9: 49 03 c2                       add rax, r10
+000180180eec: 22 c2                          and al, dl
+000180180eee: 0f b6 c0                       movzx eax, al
+000180180ef1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180ef7: 41 02 ca                       add cl, r10b
+000180180efa: 02 d1                          add dl, cl
+000180180efc: 80 c2 18                       add dl, 0x18
+000180180eff: 80 c2 58                       add dl, 0x58
+000180180f02: e9 eb 08 00 00                 jmp 0x1801817f2
+000180180f07: 41 0f b6 d3                    movzx edx, r11b
+000180180f0b: 48 b8 2a dc b3 28 09 6e fa f9  movabs rax, 0xf9fa6e0928b3dc2a
+000180180f15: 49 03 c2                       add rax, r10
+000180180f18: 22 c2                          and al, dl
+000180180f1a: 0f b6 c0                       movzx eax, al
+000180180f1d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180f23: 41 02 ca                       add cl, r10b
+000180180f26: 02 d1                          add dl, cl
+000180180f28: 80 c2 2a                       add dl, 0x2a
+000180180f2b: 80 ea 26                       sub dl, 0x26
+000180180f2e: 0f b6 fa                       movzx edi, dl
+000180180f31: 49 ff c1                       inc r9
+000180180f34: 49 ff ca                       dec r10
+000180180f37: 49 ff c2                       inc r10
+000180180f3a: e9 d4 fc ff ff                 jmp 0x180180c13
+000180180f3f: 41 0f b6 d3                    movzx edx, r11b
+000180180f43: 48 b8 3c 86 ab a6 43 13 eb 62  movabs rax, 0x62eb1343a6ab863c
+000180180f4d: 49 03 c2                       add rax, r10
+000180180f50: 22 c2                          and al, dl
+000180180f52: 0f b6 c0                       movzx eax, al
+000180180f55: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180f5b: 41 02 ca                       add cl, r10b
+000180180f5e: 02 d1                          add dl, cl
+000180180f60: 80 c2 3c                       add dl, 0x3c
+000180180f63: 80 c2 5c                       add dl, 0x5c
+000180180f66: 0f b6 fa                       movzx edi, dl
+000180180f69: 49 ff ca                       dec r10
+000180180f6c: 49 ff c2                       inc r10
+000180180f6f: e9 9f fc ff ff                 jmp 0x180180c13
+000180180f74: 41 0f b6 d3                    movzx edx, r11b
+000180180f78: 48 b8 4e 30 a3 24 7e b8 db cb  movabs rax, 0xcbdbb87e24a3304e
+000180180f82: 49 03 c2                       add rax, r10
+000180180f85: 22 c2                          and al, dl
+000180180f87: 0f b6 c0                       movzx eax, al
+000180180f8a: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180f90: 41 02 ca                       add cl, r10b
+000180180f93: 02 d1                          add dl, cl
+000180180f95: 80 c2 4e                       add dl, 0x4e
+000180180f98: 80 ea 22                       sub dl, 0x22
+000180180f9b: e9 91 06 00 00                 jmp 0x180181631
+000180180fa0: 41 0f b6 d3                    movzx edx, r11b
+000180180fa4: 48 b8 60 da 9a a2 b8 5d cc 34  movabs rax, 0x34cc5db8a29ada60
+000180180fae: 49 03 c2                       add rax, r10
+000180180fb1: 22 c2                          and al, dl
+000180180fb3: 0f b6 c0                       movzx eax, al
+000180180fb6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180fbc: 41 02 ca                       add cl, r10b
+000180180fbf: 02 d1                          add dl, cl
+000180180fc1: 80 c2 60                       add dl, 0x60
+000180180fc4: 80 c2 60                       add dl, 0x60
+000180180fc7: e9 8a 07 00 00                 jmp 0x180181756
+000180180fcc: 41 0f b6 d3                    movzx edx, r11b
+000180180fd0: 48 b8 72 84 92 20 f3 02 bd 9d  movabs rax, 0x9dbd02f320928472
+000180180fda: 49 03 c2                       add rax, r10
+000180180fdd: 22 c2                          and al, dl
+000180180fdf: 0f b6 c0                       movzx eax, al
+000180180fe2: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180180fe8: 41 02 ca                       add cl, r10b
+000180180feb: 02 d1                          add dl, cl
+000180180fed: 80 c2 72                       add dl, 0x72
+000180180ff0: 80 ea 1e                       sub dl, 0x1e
+000180180ff3: 0f b6 fa                       movzx edi, dl
+000180180ff6: 0f b6 c2                       movzx eax, dl
+000180180ff9: 49 ff ca                       dec r10
+000180180ffc: 4c 2b d0                       sub r10, rax
+000180180fff: 49 ff c2                       inc r10
+000180181002: e9 0c fc ff ff                 jmp 0x180180c13
+000180181007: 41 0f b6 d3                    movzx edx, r11b
+00018018100b: 48 b8 84 2e 8a 9e 2d a8 ad 06  movabs rax, 0x6ada82d9e8a2e84
+000180181015: 49 03 c2                       add rax, r10
+000180181018: 22 c2                          and al, dl
+00018018101a: 0f b6 c0                       movzx eax, al
+00018018101d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181023: 41 02 ca                       add cl, r10b
+000180181026: 02 d1                          add dl, cl
+000180181028: 80 c2 84                       add dl, 0x84
+00018018102b: 80 c2 64                       add dl, 0x64
+00018018102e: e9 1f 08 00 00                 jmp 0x180181852
+000180181033: 41 0f b6 d3                    movzx edx, r11b
+000180181037: 48 b8 96 d8 81 1c 68 4d 9e 6f  movabs rax, 0x6f9e4d681c81d896
+000180181041: 49 03 c2                       add rax, r10
+000180181044: 22 c2                          and al, dl
+000180181046: 0f b6 c0                       movzx eax, al
+000180181049: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018104f: 41 02 ca                       add cl, r10b
+000180181052: 02 d1                          add dl, cl
+000180181054: 80 c2 96                       add dl, 0x96
+000180181057: 80 ea 1a                       sub dl, 0x1a
+00018018105a: e9 57 08 00 00                 jmp 0x1801818b6
+00018018105f: 41 0f b6 d3                    movzx edx, r11b
+000180181063: 48 b8 a8 82 79 9a a2 f2 8e d8  movabs rax, 0xd88ef2a29a7982a8
+00018018106d: 49 03 c2                       add rax, r10
+000180181070: 22 c2                          and al, dl
+000180181072: 0f b6 c0                       movzx eax, al
+000180181075: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018107b: 41 02 ca                       add cl, r10b
+00018018107e: 02 d1                          add dl, cl
+000180181080: 80 c2 a8                       add dl, 0xa8
+000180181083: 80 c2 68                       add dl, 0x68
+000180181086: e9 9a 08 00 00                 jmp 0x180181925
+00018018108b: 41 0f b6 d3                    movzx edx, r11b
+00018018108f: 48 b8 d5 ab 64 d5 b4 8f e8 5e  movabs rax, 0x5ee88fb4d564abd5
+000180181099: 49 03 c2                       add rax, r10
+00018018109c: 22 c2                          and al, dl
+00018018109e: 0f b6 c0                       movzx eax, al
+0001801810a1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801810a7: 41 02 ca                       add cl, r10b
+0001801810aa: 02 d1                          add dl, cl
+0001801810ac: 80 c2 d5                       add dl, 0xd5
+0001801810af: 80 c2 2d                       add dl, 0x2d
+0001801810b2: 0f b6 fa                       movzx edi, dl
+0001801810b5: 41 88 3c 32                    mov byte ptr [r10 + rsi], dil
+0001801810b9: 49 ff c2                       inc r10
+0001801810bc: e9 52 fb ff ff                 jmp 0x180180c13
+0001801810c1: 41 0f b6 d3                    movzx edx, r11b
+0001801810c5: 48 b8 e7 55 5c 53 ef 34 d9 c7  movabs rax, 0xc7d934ef535c55e7
+0001801810cf: 49 03 c2                       add rax, r10
+0001801810d2: 22 c2                          and al, dl
+0001801810d4: 0f b6 c0                       movzx eax, al
+0001801810d7: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801810dd: 41 02 ca                       add cl, r10b
+0001801810e0: 02 d1                          add dl, cl
+0001801810e2: 80 c2 e7                       add dl, 0xe7
+0001801810e5: 80 ea 51                       sub dl, 0x51
+0001801810e8: 0f b6 fa                       movzx edi, dl
+0001801810eb: 49 83 f9 0a                    cmp r9, 0xa
+0001801810ef: 72 c4                          jb 0x1801810b5
+0001801810f1: 41 0f b6 d3                    movzx edx, r11b
+0001801810f5: 48 b8 6a 1e a9 e7 58 15 0f 18  movabs rax, 0x180f1558e7a91e6a
+0001801810ff: 49 03 c2                       add rax, r10
+000180181102: 22 c2                          and al, dl
+000180181104: 0f b6 c0                       movzx eax, al
+000180181107: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018110d: 41 02 ca                       add cl, r10b
+000180181110: 02 d1                          add dl, cl
+000180181112: 80 c2 6a                       add dl, 0x6a
+000180181115: 80 c2 1a                       add dl, 0x1a
+000180181118: 02 d2                          add dl, dl
+00018018111a: e9 d3 06 00 00                 jmp 0x1801817f2
+00018018111f: 41 0f b6 d3                    movzx edx, r11b
+000180181123: 48 b8 f9 ff 53 d1 29 da c9 30  movabs rax, 0x30c9da29d153fff9
+00018018112d: 49 03 c2                       add rax, r10
+000180181130: 22 c2                          and al, dl
+000180181132: 0f b6 c0                       movzx eax, al
+000180181135: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018113b: 41 02 ca                       add cl, r10b
+00018018113e: 02 d1                          add dl, cl
+000180181140: 80 c2 f9                       add dl, 0xf9
+000180181143: 80 c2 31                       add dl, 0x31
+000180181146: 0f b6 fa                       movzx edi, dl
+000180181149: 48 81 fb e8 03 00 00           cmp rbx, 0x3e8
+000180181150: 0f 83 b0 04 00 00              jae 0x180181606
+000180181156: 49 8d 41 64                    lea rax, [r9 + 0x64]
+00018018115a: 48 3b d8                       cmp rbx, rax
+00018018115d: 0f 86 c5 03 00 00              jbe 0x180181528
+000180181163: 41 0f b6 d3                    movzx edx, r11b
+000180181167: 48 b8 1e c3 55 d3 a1 89 75 31  movabs rax, 0x317589a1d355c31e
+000180181171: 49 03 c2                       add rax, r10
+000180181174: 22 c2                          and al, dl
+000180181176: 0f b6 c0                       movzx eax, al
+000180181179: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018117f: 41 02 ca                       add cl, r10b
+000180181182: 02 d1                          add dl, cl
+000180181184: 80 c2 1e                       add dl, 0x1e
+000180181187: 80 c2 2e                       add dl, 0x2e
+00018018118a: e9 59 ff ff ff                 jmp 0x1801810e8
+00018018118f: 41 0f b6 d3                    movzx edx, r11b
+000180181193: 48 b8 0b aa 4b 4f 64 7f ba 99  movabs rax, 0x99ba7f644f4baa0b
+00018018119d: 49 03 c2                       add rax, r10
+0001801811a0: 22 c2                          and al, dl
+0001801811a2: 0f b6 c0                       movzx eax, al
+0001801811a5: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801811ab: 41 02 ca                       add cl, r10b
+0001801811ae: 02 d1                          add dl, cl
+0001801811b0: 80 c2 0b                       add dl, 0xb
+0001801811b3: 80 ea 4d                       sub dl, 0x4d
+0001801811b6: 0f b6 fa                       movzx edi, dl
+0001801811b9: 49 8d 04 19                    lea rax, [r9 + rbx]
+0001801811bd: 48 83 f8 02                    cmp rax, 2
+0001801811c1: 0f 84 b4 04 00 00              je 0x18018167b
+0001801811c7: 49 8d 41 5a                    lea rax, [r9 + 0x5a]
+0001801811cb: 48 3b d8                       cmp rbx, rax
+0001801811ce: 0f 86 71 02 00 00              jbe 0x180181445
+0001801811d4: 41 0f b6 d3                    movzx edx, r11b
+0001801811d8: 48 b8 db 3c fe fd 87 50 54 ff  movabs rax, 0xff545087fdfe3cdb
+0001801811e2: 49 03 c2                       add rax, r10
+0001801811e5: 22 c2                          and al, dl
+0001801811e7: 0f b6 c0                       movzx eax, al
+0001801811ea: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801811f0: 41 02 ca                       add cl, r10b
+0001801811f3: 02 d1                          add dl, cl
+0001801811f5: 80 c2 db                       add dl, 0xdb
+0001801811f8: 80 c2 03                       add dl, 3
+0001801811fb: e9 46 ff ff ff                 jmp 0x180181146
+000180181200: 41 0f b6 d3                    movzx edx, r11b
+000180181204: 48 b8 92 25 0d 00 9b 56 c7 2c  movabs rax, 0x2cc7569b000d2592
+00018018120e: 49 03 c2                       add rax, r10
+000180181211: 22 c2                          and al, dl
+000180181213: 0f b6 c0                       movzx eax, al
+000180181216: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018121c: 41 02 ca                       add cl, r10b
+00018018121f: 02 d1                          add dl, cl
+000180181221: 80 c2 92                       add dl, 0x92
+000180181224: 80 c2 02                       add dl, 2
+000180181227: e9 f9 06 00 00                 jmp 0x180181925
+00018018122c: 41 0f b6 d3                    movzx edx, r11b
+000180181230: 48 b8 ec 77 e3 75 bf 90 7a 39  movabs rax, 0x397a90bf75e377ec
+00018018123a: 49 03 c2                       add rax, r10
+00018018123d: 22 c2                          and al, dl
+00018018123f: 0f b6 c0                       movzx eax, al
+000180181242: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181248: 41 02 ca                       add cl, r10b
+00018018124b: 02 d1                          add dl, cl
+00018018124d: 80 c2 ec                       add dl, 0xec
+000180181250: 80 ea 74                       sub dl, 0x74
+000180181253: e9 d9 03 00 00                 jmp 0x180181631
+000180181258: 41 0f b6 d3                    movzx edx, r11b
+00018018125c: 48 b8 fe 21 db f3 f9 35 6b a2  movabs rax, 0xa26b35f9f3db21fe
+000180181266: 49 03 c2                       add rax, r10
+000180181269: 22 c2                          and al, dl
+00018018126b: 0f b6 c0                       movzx eax, al
+00018018126e: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181274: 41 02 ca                       add cl, r10b
+000180181277: 02 d1                          add dl, cl
+000180181279: 80 c2 fe                       add dl, 0xfe
+00018018127c: 80 c2 0e                       add dl, 0xe
+00018018127f: 0f b6 fa                       movzx edi, dl
+000180181282: 49 ff ca                       dec r10
+000180181285: 49 ff c2                       inc r10
+000180181288: e9 86 f9 ff ff                 jmp 0x180180c13
+00018018128d: 41 0f b6 d3                    movzx edx, r11b
+000180181291: 48 b8 10 cc d2 71 34 db 5b 0b  movabs rax, 0xb5bdb3471d2cc10
+00018018129b: 49 03 c2                       add rax, r10
+00018018129e: 22 c2                          and al, dl
+0001801812a0: 0f b6 c0                       movzx eax, al
+0001801812a3: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801812a9: 41 02 ca                       add cl, r10b
+0001801812ac: 02 d1                          add dl, cl
+0001801812ae: 80 c2 10                       add dl, 0x10
+0001801812b1: 80 ea 70                       sub dl, 0x70
+0001801812b4: 0f b6 fa                       movzx edi, dl
+0001801812b7: 49 ff c1                       inc r9
+0001801812ba: 49 ff ca                       dec r10
+0001801812bd: 49 ff c2                       inc r10
+0001801812c0: e9 4e f9 ff ff                 jmp 0x180180c13
+0001801812c5: 41 0f b6 d3                    movzx edx, r11b
+0001801812c9: 48 b8 22 76 ca ef 6e 80 4c 74  movabs rax, 0x744c806eefca7622
+0001801812d3: 49 03 c2                       add rax, r10
+0001801812d6: 22 c2                          and al, dl
+0001801812d8: 0f b6 c0                       movzx eax, al
+0001801812db: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801812e1: 41 02 ca                       add cl, r10b
+0001801812e4: 02 d1                          add dl, cl
+0001801812e6: 80 c2 22                       add dl, 0x22
+0001801812e9: 80 c2 12                       add dl, 0x12
+0001801812ec: e9 01 05 00 00                 jmp 0x1801817f2
+0001801812f1: 49 8d 41 05                    lea rax, [r9 + 5]
+0001801812f5: 48 3b d8                       cmp rbx, rax
+0001801812f8: 73 23                          jae 0x18018131d
+0001801812fa: 41 0f b6 d3                    movzx edx, r11b
+0001801812fe: 4b 8d 04 2a                    lea rax, [r10 + r13]
+000180181302: 22 c2                          and al, dl
+000180181304: 0f b6 c0                       movzx eax, al
+000180181307: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018130d: 41 02 ca                       add cl, r10b
+000180181310: 02 d1                          add dl, cl
+000180181312: 80 c2 f7                       add dl, 0xf7
+000180181315: 80 c2 3f                       add dl, 0x3f
+000180181318: e9 99 fe ff ff                 jmp 0x1801811b6
+00018018131d: 49 8d 41 01                    lea rax, [r9 + 1]
+000180181321: 48 3b d8                       cmp rbx, rax
+000180181324: 75 2c                          jne 0x180181352
+000180181326: 41 0f b6 d3                    movzx edx, r11b
+00018018132a: 48 b8 86 0c af aa 33 72 42 64  movabs rax, 0x64427233aaaf0c86
+000180181334: 49 03 c2                       add rax, r10
+000180181337: 22 c2                          and al, dl
+000180181339: 0f b6 c0                       movzx eax, al
+00018018133c: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181342: 41 02 ca                       add cl, r10b
+000180181345: 02 d1                          add dl, cl
+000180181347: 80 c2 86                       add dl, 0x86
+00018018134a: 80 c2 56                       add dl, 0x56
+00018018134d: e9 d3 05 00 00                 jmp 0x180181925
+000180181352: 49 8d 41 02                    lea rax, [r9 + 2]
+000180181356: 48 3b d8                       cmp rbx, rax
+000180181359: 75 2c                          jne 0x180181387
+00018018135b: 41 0f b6 d3                    movzx edx, r11b
+00018018135f: 48 b8 74 62 b7 2c f9 cc 51 fb  movabs rax, 0xfb51ccf92cb76274
+000180181369: 49 03 c2                       add rax, r10
+00018018136c: 22 c2                          and al, dl
+00018018136e: 0f b6 c0                       movzx eax, al
+000180181371: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181377: 41 02 ca                       add cl, r10b
+00018018137a: 02 d1                          add dl, cl
+00018018137c: 80 c2 74                       add dl, 0x74
+00018018137f: 80 ea 2c                       sub dl, 0x2c
+000180181382: e9 2f 05 00 00                 jmp 0x1801818b6
+000180181387: 49 8d 41 03                    lea rax, [r9 + 3]
+00018018138b: 48 3b d8                       cmp rbx, rax
+00018018138e: 75 3b                          jne 0x1801813cb
+000180181390: 41 0f b6 d3                    movzx edx, r11b
+000180181394: 48 b8 50 0e c8 30 84 82 70 29  movabs rax, 0x2970828430c80e50
+00018018139e: 49 03 c2                       add rax, r10
+0001801813a1: 22 c2                          and al, dl
+0001801813a3: 0f b6 c0                       movzx eax, al
+0001801813a6: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801813ac: 41 02 ca                       add cl, r10b
+0001801813af: 02 d1                          add dl, cl
+0001801813b1: 80 c2 50                       add dl, 0x50
+0001801813b4: 80 ea 30                       sub dl, 0x30
+0001801813b7: 0f b6 fa                       movzx edi, dl
+0001801813ba: 0f b6 c2                       movzx eax, dl
+0001801813bd: 49 ff ca                       dec r10
+0001801813c0: 4c 2b d0                       sub r10, rax
+0001801813c3: 49 ff c2                       inc r10
+0001801813c6: e9 48 f8 ff ff                 jmp 0x180180c13
+0001801813cb: 49 8d 41 04                    lea rax, [r9 + 4]
+0001801813cf: 48 3b d8                       cmp rbx, rax
+0001801813d2: 75 2c                          jne 0x180181400
+0001801813d4: 41 0f b6 d3                    movzx edx, r11b
+0001801813d8: 48 b8 2c ba d8 34 0f 38 8f 57  movabs rax, 0x578f380f34d8ba2c
+0001801813e2: 49 03 c2                       add rax, r10
+0001801813e5: 22 c2                          and al, dl
+0001801813e7: 0f b6 c0                       movzx eax, al
+0001801813ea: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801813f0: 41 02 ca                       add cl, r10b
+0001801813f3: 02 d1                          add dl, cl
+0001801813f5: 80 c2 2c                       add dl, 0x2c
+0001801813f8: 80 ea 34                       sub dl, 0x34
+0001801813fb: e9 31 02 00 00                 jmp 0x180181631
+000180181400: 49 8d 41 06                    lea rax, [r9 + 6]
+000180181404: 48 3b d8                       cmp rbx, rax
+000180181407: 0f 85 ac fd ff ff              jne 0x1801811b9
+00018018140d: 41 0f b6 d3                    movzx edx, r11b
+000180181411: 48 b8 08 66 e9 38 9a ed ad 85  movabs rax, 0x85aded9a38e96608
+00018018141b: 49 03 c2                       add rax, r10
+00018018141e: 22 c2                          and al, dl
+000180181420: 0f b6 c0                       movzx eax, al
+000180181423: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181429: 41 02 ca                       add cl, r10b
+00018018142c: 02 d1                          add dl, cl
+00018018142e: 80 c2 08                       add dl, 8
+000180181431: 80 ea 38                       sub dl, 0x38
+000180181434: 0f b6 fa                       movzx edi, dl
+000180181437: 49 ff c1                       inc r9
+00018018143a: 49 ff ca                       dec r10
+00018018143d: 49 ff c2                       inc r10
+000180181440: e9 ce f7 ff ff                 jmp 0x180180c13
+000180181445: 49 8d 41 01                    lea rax, [r9 + 1]
+000180181449: 48 3b d8                       cmp rbx, rax
+00018018144c: 75 2c                          jne 0x18018147a
+00018018144e: 41 0f b6 d3                    movzx edx, r11b
+000180181452: 48 b8 c9 92 06 80 4d ab 63 96  movabs rax, 0x9663ab4d800692c9
+00018018145c: 49 03 c2                       add rax, r10
+00018018145f: 22 c2                          and al, dl
+000180181461: 0f b6 c0                       movzx eax, al
+000180181464: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018146a: 41 02 ca                       add cl, r10b
+00018018146d: 02 d1                          add dl, cl
+00018018146f: 80 c2 c9                       add dl, 0xc9
+000180181472: 80 ea 7f                       sub dl, 0x7f
+000180181475: e9 78 03 00 00                 jmp 0x1801817f2
+00018018147a: 49 8d 41 02                    lea rax, [r9 + 2]
+00018018147e: 48 3b d8                       cmp rbx, rax
+000180181481: 75 37                          jne 0x1801814ba
+000180181483: 41 0f b6 d3                    movzx edx, r11b
+000180181487: 48 b8 b7 e8 0e 02 13 06 73 2d  movabs rax, 0x2d730613020ee8b7
+000180181491: 49 03 c2                       add rax, r10
+000180181494: 22 c2                          and al, dl
+000180181496: 0f b6 c0                       movzx eax, al
+000180181499: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018149f: 41 02 ca                       add cl, r10b
+0001801814a2: 02 d1                          add dl, cl
+0001801814a4: 80 c2 b7                       add dl, 0xb7
+0001801814a7: fe ca                          dec dl
+0001801814a9: 0f b6 fa                       movzx edi, dl
+0001801814ac: 49 ff c1                       inc r9
+0001801814af: 49 ff ca                       dec r10
+0001801814b2: 49 ff c2                       inc r10
+0001801814b5: e9 59 f7 ff ff                 jmp 0x180180c13
+0001801814ba: 49 8d 41 03                    lea rax, [r9 + 3]
+0001801814be: 48 3b d8                       cmp rbx, rax
+0001801814c1: 75 2c                          jne 0x1801814ef
+0001801814c3: 41 0f b6 d3                    movzx edx, r11b
+0001801814c7: 48 b8 93 94 1f 06 9e bb 91 5b  movabs rax, 0x5b91bb9e061f9493
+0001801814d1: 49 03 c2                       add rax, r10
+0001801814d4: 22 c2                          and al, dl
+0001801814d6: 0f b6 c0                       movzx eax, al
+0001801814d9: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801814df: 41 02 ca                       add cl, r10b
+0001801814e2: 02 d1                          add dl, cl
+0001801814e4: 80 c2 93                       add dl, 0x93
+0001801814e7: 80 ea 05                       sub dl, 5
+0001801814ea: e9 42 01 00 00                 jmp 0x180181631
+0001801814ef: 49 8d 41 07                    lea rax, [r9 + 7]
+0001801814f3: 48 3b d8                       cmp rbx, rax
+0001801814f6: 0f 85 4d fc ff ff              jne 0x180181149
+0001801814fc: 41 0f b6 d3                    movzx edx, r11b
+000180181500: 48 b8 5d 96 38 8c ee cb bf 20  movabs rax, 0x20bfcbee8c38965d
+00018018150a: 49 03 c2                       add rax, r10
+00018018150d: 22 c2                          and al, dl
+00018018150f: 0f b6 c0                       movzx eax, al
+000180181512: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181518: 41 02 ca                       add cl, r10b
+00018018151b: 02 d1                          add dl, cl
+00018018151d: 80 c2 5d                       add dl, 0x5d
+000180181520: 80 c2 75                       add dl, 0x75
+000180181523: e9 2a 03 00 00                 jmp 0x180181852
+000180181528: 49 8d 41 01                    lea rax, [r9 + 1]
+00018018152c: 48 3b d8                       cmp rbx, rax
+00018018152f: 75 2c                          jne 0x18018155d
+000180181531: 41 0f b6 d3                    movzx edx, r11b
+000180181535: 48 b8 0c 19 5e 55 67 e4 84 c8  movabs rax, 0xc884e467555e190c
+00018018153f: 49 03 c2                       add rax, r10
+000180181542: 22 c2                          and al, dl
+000180181544: 0f b6 c0                       movzx eax, al
+000180181547: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018154d: 41 02 ca                       add cl, r10b
+000180181550: 02 d1                          add dl, cl
+000180181552: 80 c2 0c                       add dl, 0xc
+000180181555: 80 ea 54                       sub dl, 0x54
+000180181558: e9 c8 03 00 00                 jmp 0x180181925
+00018018155d: 49 8d 41 02                    lea rax, [r9 + 2]
+000180181561: 48 3b d8                       cmp rbx, rax
+000180181564: 75 2c                          jne 0x180181592
+000180181566: 41 0f b6 d3                    movzx edx, r11b
+00018018156a: 48 b8 fa 6e 66 d7 2c 3f 94 5f  movabs rax, 0x5f943f2cd7666efa
+000180181574: 49 03 c2                       add rax, r10
+000180181577: 22 c2                          and al, dl
+000180181579: 0f b6 c0                       movzx eax, al
+00018018157c: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181582: 41 02 ca                       add cl, r10b
+000180181585: 02 d1                          add dl, cl
+000180181587: 80 c2 fa                       add dl, 0xfa
+00018018158a: 80 c2 2a                       add dl, 0x2a
+00018018158d: e9 24 03 00 00                 jmp 0x1801818b6
+000180181592: 49 8d 41 05                    lea rax, [r9 + 5]
+000180181596: 48 3b d8                       cmp rbx, rax
+000180181599: 75 29                          jne 0x1801815c4
+00018018159b: 41 0f b6 d3                    movzx edx, r11b
+00018018159f: 48 b8 b2 c6 87 df 42 aa d1 bb  movabs rax, 0xbbd1aa42df87c6b2
+0001801815a9: 49 03 c2                       add rax, r10
+0001801815ac: 22 c2                          and al, dl
+0001801815ae: 0f b6 c0                       movzx eax, al
+0001801815b1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801815b7: 41 02 ca                       add cl, r10b
+0001801815ba: 02 d1                          add dl, cl
+0001801815bc: 80 c2 b2                       add dl, 0xb2
+0001801815bf: 80 c2 22                       add dl, 0x22
+0001801815c2: eb 6d                          jmp 0x180181631
+0001801815c4: 49 8d 41 07                    lea rax, [r9 + 7]
+0001801815c8: 48 3b d8                       cmp rbx, rax
+0001801815cb: 0f 85 1a fb ff ff              jne 0x1801810eb
+0001801815d1: 41 0f b6 d3                    movzx edx, r11b
+0001801815d5: 48 b8 a0 1c 90 61 08 05 e1 52  movabs rax, 0x52e1050861901ca0
+0001801815df: 49 03 c2                       add rax, r10
+0001801815e2: 22 c2                          and al, dl
+0001801815e4: 0f b6 c0                       movzx eax, al
+0001801815e7: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801815ed: 41 02 ca                       add cl, r10b
+0001801815f0: 02 d1                          add dl, cl
+0001801815f2: 80 c2 a0                       add dl, 0xa0
+0001801815f5: 80 ea 60                       sub dl, 0x60
+0001801815f8: 0f b6 fa                       movzx edi, dl
+0001801815fb: 49 ff ca                       dec r10
+0001801815fe: 49 ff c2                       inc r10
+000180181601: e9 0d f6 ff ff                 jmp 0x180180c13
+000180181606: 41 0f b6 d3                    movzx edx, r11b
+00018018160a: 48 b8 58 74 b1 69 1e 70 1e af  movabs rax, 0xaf1e701e69b17458
+000180181614: 49 03 c2                       add rax, r10
+000180181617: 22 c2                          and al, dl
+000180181619: 0f b6 c0                       movzx eax, al
+00018018161c: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181622: 41 02 ca                       add cl, r10b
+000180181625: 02 d1                          add dl, cl
+000180181627: 80 c2 58                       add dl, 0x58
+00018018162a: 41 02 14 32                    add dl, byte ptr [r10 + rsi]
+00018018162e: 80 ea 68                       sub dl, 0x68
+000180181631: 0f b6 fa                       movzx edi, dl
+000180181634: 41 0f b6 d3                    movzx edx, r11b
+000180181638: 48 b8 4f 9f b5 2a 81 1d a6 fa  movabs rax, 0xfaa61d812ab59f4f
+000180181642: 49 03 c2                       add rax, r10
+000180181645: 22 c2                          and al, dl
+000180181647: 0f b6 c0                       movzx eax, al
+00018018164a: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181650: 41 02 ca                       add cl, r10b
+000180181653: 02 d1                          add dl, cl
+000180181655: 80 c2 26                       add dl, 0x26
+000180181658: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018018165c: 40 0f b6 c7                    movzx eax, dil
+000180181660: 02 c2                          add al, dl
+000180181662: 41 88 04 32                    mov byte ptr [r10 + rsi], al
+000180181666: 49 03 d9                       add rbx, r9
+000180181669: 40 0f b6 c7                    movzx eax, dil
+00018018166d: 49 ff ca                       dec r10
+000180181670: 4c 2b d0                       sub r10, rax
+000180181673: 49 ff c2                       inc r10
+000180181676: e9 98 f5 ff ff                 jmp 0x180180c13
+00018018167b: 41 0f b6 d3                    movzx edx, r11b
+00018018167f: 48 b8 46 ca b9 eb e3 ca 2d 46  movabs rax, 0x462dcae3ebb9ca46
+000180181689: 49 03 c2                       add rax, r10
+00018018168c: 22 c2                          and al, dl
+00018018168e: 0f b6 c0                       movzx eax, al
+000180181691: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181697: 41 02 ca                       add cl, r10b
+00018018169a: 02 d1                          add dl, cl
+00018018169c: 80 c2 46                       add dl, 0x46
+00018018169f: 80 c2 16                       add dl, 0x16
+0001801816a2: 41 2a 14 32                    sub dl, byte ptr [r10 + rsi]
+0001801816a6: e9 a7 01 00 00                 jmp 0x180181852
+0001801816ab: 41 0f b6 d3                    movzx edx, r11b
+0001801816af: 48 b8 a1 8b a2 67 0b 6a ab 81  movabs rax, 0x81ab6a0b67a28ba1
+0001801816b9: 49 03 c2                       add rax, r10
+0001801816bc: 22 c2                          and al, dl
+0001801816be: 0f b6 c0                       movzx eax, al
+0001801816c1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801816c7: 41 02 ca                       add cl, r10b
+0001801816ca: 02 d1                          add dl, cl
+0001801816cc: 80 c2 a1                       add dl, 0xa1
+0001801816cf: 80 ea 67                       sub dl, 0x67
+0001801816d2: e9 4e 02 00 00                 jmp 0x180181925
+0001801816d7: 41 0f b6 d3                    movzx edx, r11b
+0001801816db: 48 b8 b3 35 9a e5 45 0f 9c ea  movabs rax, 0xea9c0f45e59a35b3
+0001801816e5: 49 03 c2                       add rax, r10
+0001801816e8: 22 c2                          and al, dl
+0001801816ea: 0f b6 c0                       movzx eax, al
+0001801816ed: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801816f3: 41 02 ca                       add cl, r10b
+0001801816f6: 02 d1                          add dl, cl
+0001801816f8: 80 c2 b3                       add dl, 0xb3
+0001801816fb: 80 c2 1b                       add dl, 0x1b
+0001801816fe: e9 b3 01 00 00                 jmp 0x1801818b6
+000180181703: 41 0f b6 d3                    movzx edx, r11b
+000180181707: 48 b8 c5 df 91 63 80 b4 8c 53  movabs rax, 0x538cb4806391dfc5
+000180181711: 49 03 c2                       add rax, r10
+000180181714: 22 c2                          and al, dl
+000180181716: 0f b6 c0                       movzx eax, al
+000180181719: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018171f: 41 02 ca                       add cl, r10b
+000180181722: 02 d1                          add dl, cl
+000180181724: 80 c2 c5                       add dl, 0xc5
+000180181727: 80 ea 63                       sub dl, 0x63
+00018018172a: e9 23 01 00 00                 jmp 0x180181852
+00018018172f: 41 0f b6 d3                    movzx edx, r11b
+000180181733: 48 b8 e9 33 81 5f f5 fe 6d 25  movabs rax, 0x256dfef55f8133e9
+00018018173d: 49 03 c2                       add rax, r10
+000180181740: 22 c2                          and al, dl
+000180181742: 0f b6 c0                       movzx eax, al
+000180181745: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018174b: 41 02 ca                       add cl, r10b
+00018018174e: 02 d1                          add dl, cl
+000180181750: 80 c2 e9                       add dl, 0xe9
+000180181753: 80 ea 5f                       sub dl, 0x5f
+000180181756: 0f b6 fa                       movzx edi, dl
+000180181759: 49 03 d9                       add rbx, r9
+00018018175c: 0f b6 c2                       movzx eax, dl
+00018018175f: 49 ff ca                       dec r10
+000180181762: 4c 2b d0                       sub r10, rax
+000180181765: 49 ff c2                       inc r10
+000180181768: e9 a6 f4 ff ff                 jmp 0x180180c13
+00018018176d: 41 0f b6 d3                    movzx edx, r11b
+000180181771: 48 b8 0d 88 70 5b 6a 49 4f f7  movabs rax, 0xf74f496a5b70880d
+00018018177b: 49 03 c2                       add rax, r10
+00018018177e: 22 c2                          and al, dl
+000180181780: 0f b6 c0                       movzx eax, al
+000180181783: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181789: 41 02 ca                       add cl, r10b
+00018018178c: 02 d1                          add dl, cl
+00018018178e: 80 c2 0d                       add dl, 0xd
+000180181791: 80 ea 5b                       sub dl, 0x5b
+000180181794: 0f b6 fa                       movzx edi, dl
+000180181797: 49 ff ca                       dec r10
+00018018179a: 49 ff c2                       inc r10
+00018018179d: e9 71 f4 ff ff                 jmp 0x180180c13
+0001801817a2: 41 0f b6 d3                    movzx edx, r11b
+0001801817a6: 48 b8 31 dc 5f 57 df 93 30 c9  movabs rax, 0xc93093df575fdc31
+0001801817b0: 49 03 c2                       add rax, r10
+0001801817b3: 22 c2                          and al, dl
+0001801817b5: 0f b6 c0                       movzx eax, al
+0001801817b8: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801817be: 41 02 ca                       add cl, r10b
+0001801817c1: 02 d1                          add dl, cl
+0001801817c3: 80 c2 31                       add dl, 0x31
+0001801817c6: 80 ea 57                       sub dl, 0x57
+0001801817c9: eb 27                          jmp 0x1801817f2
+0001801817cb: 41 0f b6 d3                    movzx edx, r11b
+0001801817cf: 48 b8 55 30 4f 53 54 de 11 9b  movabs rax, 0x9b11de54534f3055
+0001801817d9: 49 03 c2                       add rax, r10
+0001801817dc: 22 c2                          and al, dl
+0001801817de: 0f b6 c0                       movzx eax, al
+0001801817e1: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801817e7: 41 02 ca                       add cl, r10b
+0001801817ea: 02 d1                          add dl, cl
+0001801817ec: 80 c2 55                       add dl, 0x55
+0001801817ef: 80 ea 53                       sub dl, 0x53
+0001801817f2: 0f b6 fa                       movzx edi, dl
+0001801817f5: 41 0f b6 d3                    movzx edx, r11b
+0001801817f9: 48 b8 61 49 ad a8 bb c2 96 63  movabs rax, 0x6396c2bba8ad4961
+000180181803: 49 03 c2                       add rax, r10
+000180181806: 22 c2                          and al, dl
+000180181808: 0f b6 c0                       movzx eax, al
+00018018180b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181811: 41 02 ca                       add cl, r10b
+000180181814: 02 d1                          add dl, cl
+000180181816: 80 c2 ba                       add dl, 0xba
+000180181819: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018018181d: 49 ff c1                       inc r9
+000180181820: 49 ff ca                       dec r10
+000180181823: 49 ff c2                       inc r10
+000180181826: e9 e8 f3 ff ff                 jmp 0x180180c13
+00018018182b: 41 0f b6 d3                    movzx edx, r11b
+00018018182f: 48 b8 c1 2c 1d 47 b3 bd b5 10  movabs rax, 0x10b5bdb3471d2cc1
+000180181839: 49 03 c2                       add rax, r10
+00018018183c: 22 c2                          and al, dl
+00018018183e: 0f b6 c0                       movzx eax, al
+000180181841: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181847: 41 02 ca                       add cl, r10b
+00018018184a: 02 d1                          add dl, cl
+00018018184c: 80 c2 c1                       add dl, 0xc1
+00018018184f: 80 ea 47                       sub dl, 0x47
+000180181852: 0f b6 fa                       movzx edi, dl
+000180181855: 41 0f b6 d3                    movzx edx, r11b
+000180181859: 48 b8 3d f5 bd ac 46 78 b5 91  movabs rax, 0x91b57846acbdf53d
+000180181863: 49 03 c2                       add rax, r10
+000180181866: 22 c2                          and al, dl
+000180181868: 0f b6 c0                       movzx eax, al
+00018018186b: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181871: 41 02 ca                       add cl, r10b
+000180181874: 02 d1                          add dl, cl
+000180181876: 80 c2 92                       add dl, 0x92
+000180181879: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+00018018187d: 49 8d 49 01                    lea rcx, [r9 + 1]
+000180181881: 4c 8b c9                       mov r9, rcx
+000180181884: 0f b6 c2                       movzx eax, dl
+000180181887: 4c 2b d0                       sub r10, rax
+00018018188a: 4c 2b d1                       sub r10, rcx
+00018018188d: eb 2a                          jmp 0x1801818b9
+00018018188f: 41 0f b6 d3                    movzx edx, r11b
+000180181893: 48 b8 d3 d6 14 c5 ed 62 a6 79  movabs rax, 0x79a662edc514d6d3
+00018018189d: 49 03 c2                       add rax, r10
+0001801818a0: 22 c2                          and al, dl
+0001801818a2: 0f b6 c0                       movzx eax, al
+0001801818a5: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801818ab: 41 02 ca                       add cl, r10b
+0001801818ae: 02 d1                          add dl, cl
+0001801818b0: 80 c2 d3                       add dl, 0xd3
+0001801818b3: 80 c2 3b                       add dl, 0x3b
+0001801818b6: 0f b6 fa                       movzx edi, dl
+0001801818b9: 41 0f b6 d3                    movzx edx, r11b
+0001801818bd: 48 b8 34 20 c2 6d a9 25 3d dd  movabs rax, 0xdd3d25a96dc22034
+0001801818c7: 49 03 c2                       add rax, r10
+0001801818ca: 22 c2                          and al, dl
+0001801818cc: 0f b6 c0                       movzx eax, al
+0001801818cf: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+0001801818d5: 41 02 ca                       add cl, r10b
+0001801818d8: 02 d1                          add dl, cl
+0001801818da: 80 c2 c8                       add dl, 0xc8
+0001801818dd: 41 88 14 32                    mov byte ptr [r10 + rsi], dl
+0001801818e1: 48 ff c3                       inc rbx
+0001801818e4: 49 ff ca                       dec r10
+0001801818e7: 4c 2b d3                       sub r10, rbx
+0001801818ea: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+0001801818ef: 49 03 c2                       add rax, r10
+0001801818f2: 4e 8d 14 08                    lea r10, [rax + r9]
+0001801818f6: 49 ff c2                       inc r10
+0001801818f9: e9 15 f3 ff ff                 jmp 0x180180c13
+0001801818fe: 41 0f b6 d3                    movzx edx, r11b
+000180181902: 48 b8 e5 80 0c 43 28 08 97 e2  movabs rax, 0xe2970828430c80e5
+00018018190c: 49 03 c2                       add rax, r10
+00018018190f: 22 c2                          and al, dl
+000180181911: 0f b6 c0                       movzx eax, al
+000180181914: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+00018018191a: 41 02 ca                       add cl, r10b
+00018018191d: 02 d1                          add dl, cl
+00018018191f: 80 c2 e5                       add dl, 0xe5
+000180181922: 80 ea 43                       sub dl, 0x43
+000180181925: 0f b6 fa                       movzx edi, dl
+000180181928: 41 0f b6 04 32                 movzx eax, byte ptr [r10 + rsi]
+00018018192d: 49 03 c2                       add rax, r10
+000180181930: 4e 8d 14 08                    lea r10, [rax + r9]
+000180181934: 49 ff c2                       inc r10
+000180181937: e9 d7 f2 ff ff                 jmp 0x180180c13
+00018018193c: 41 0f b6 d3                    movzx edx, r11b
+000180181940: 48 b8 53 52 2a 47 4e 14 7d 3d  movabs rax, 0x3d7d144e472a5253
+00018018194a: 49 03 c2                       add rax, r10
+00018018194d: 22 c2                          and al, dl
+00018018194f: 0f b6 c0                       movzx eax, al
+000180181952: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181958: 41 02 ca                       add cl, r10b
+00018018195b: 02 d1                          add dl, cl
+00018018195d: 80 c2 53                       add dl, 0x53
+000180181960: 80 ea 45                       sub dl, 0x45
+000180181963: 0f b6 fa                       movzx edi, dl
+000180181966: e9 a5 f2 ff ff                 jmp 0x180180c10
+00018018196b: 41 0f b6 d3                    movzx edx, r11b
+00018018196f: 48 b8 65 fc 21 c5 88 b9 6d a6  movabs rax, 0xa66db988c521fc65
+000180181979: 49 03 c2                       add rax, r10
+00018018197c: 22 c2                          and al, dl
+00018018197e: 0f b6 c0                       movzx eax, al
+000180181981: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181987: 41 02 ca                       add cl, r10b
+00018018198a: 02 d1                          add dl, cl
+00018018198c: 80 c2 65                       add dl, 0x65
+00018018198f: 80 c2 3d                       add dl, 0x3d
+000180181992: 0f b6 fa                       movzx edi, dl
+000180181995: e9 66 f2 ff ff                 jmp 0x180180c00
+00018018199a: 48 81 c6 f4 dd 4c 01           add rsi, 0x14cddf4
+0001801819a1: eb 07                          jmp 0x1801819aa
+0001801819a3: 48 81 c6 eb 08 51 00           add rsi, 0x5108eb
+0001801819aa: 48 8b d6                       mov rdx, rsi
+0001801819ad: 48 8d 8d e0 02 00 00           lea rcx, [rbp + 0x2e0]
+0001801819b4: e8 47 9b 02 00                 call 0x1801ab500
+0001801819b9: 90                             nop 
+0001801819ba: 41 b8 01 00 00 00              mov r8d, 1
+0001801819c0: 49 6b c0 00                    imul rax, r8, 0
+0001801819c4: 48 8d 15 35 e6 e7 ff           lea rdx, [rip - 0x1819cb]
+0001801819cb: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+0001801819d3: 80 c1 14                       add cl, 0x14
+0001801819d6: 80 f1 4c                       xor cl, 0x4c
+0001801819d9: 88 4d 70                       mov byte ptr [rbp + 0x70], cl
+0001801819dc: 49 6b c0 01                    imul rax, r8, 1
+0001801819e0: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+0001801819e8: 80 c1 14                       add cl, 0x14
+0001801819eb: 80 f1 4d                       xor cl, 0x4d
+0001801819ee: 88 4d 71                       mov byte ptr [rbp + 0x71], cl
+0001801819f1: b8 02 00 00 00                 mov eax, 2
+0001801819f6: 48 6b c0 01                    imul rax, rax, 1
+0001801819fa: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a02: 80 c1 14                       add cl, 0x14
+000180181a05: 80 f1 4e                       xor cl, 0x4e
+000180181a08: 88 4d 72                       mov byte ptr [rbp + 0x72], cl
+000180181a0b: b8 03 00 00 00                 mov eax, 3
+000180181a10: 48 6b c0 01                    imul rax, rax, 1
+000180181a14: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a1c: 80 c1 14                       add cl, 0x14
+000180181a1f: 80 f1 4f                       xor cl, 0x4f
+000180181a22: 88 4d 73                       mov byte ptr [rbp + 0x73], cl
+000180181a25: b8 04 00 00 00                 mov eax, 4
+000180181a2a: 48 6b c0 01                    imul rax, rax, 1
+000180181a2e: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a36: 80 c1 14                       add cl, 0x14
+000180181a39: 80 f1 50                       xor cl, 0x50
+000180181a3c: 88 4d 74                       mov byte ptr [rbp + 0x74], cl
+000180181a3f: b8 05 00 00 00                 mov eax, 5
+000180181a44: 48 6b c0 01                    imul rax, rax, 1
+000180181a48: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a50: 80 c1 14                       add cl, 0x14
+000180181a53: 80 f1 51                       xor cl, 0x51
+000180181a56: 88 4d 75                       mov byte ptr [rbp + 0x75], cl
+000180181a59: b8 06 00 00 00                 mov eax, 6
+000180181a5e: 48 6b c0 01                    imul rax, rax, 1
+000180181a62: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a6a: 80 c1 14                       add cl, 0x14
+000180181a6d: 80 f1 52                       xor cl, 0x52
+000180181a70: 88 4d 76                       mov byte ptr [rbp + 0x76], cl
+000180181a73: b8 07 00 00 00                 mov eax, 7
+000180181a78: 48 6b c0 01                    imul rax, rax, 1
+000180181a7c: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a84: 80 c1 14                       add cl, 0x14
+000180181a87: 80 f1 53                       xor cl, 0x53
+000180181a8a: 88 4d 77                       mov byte ptr [rbp + 0x77], cl
+000180181a8d: b8 08 00 00 00                 mov eax, 8
+000180181a92: 48 6b c0 01                    imul rax, rax, 1
+000180181a96: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181a9e: 80 c1 14                       add cl, 0x14
+000180181aa1: 80 f1 54                       xor cl, 0x54
+000180181aa4: 88 4d 78                       mov byte ptr [rbp + 0x78], cl
+000180181aa7: b8 09 00 00 00                 mov eax, 9
+000180181aac: 48 6b c0 01                    imul rax, rax, 1
+000180181ab0: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181ab8: 80 c1 14                       add cl, 0x14
+000180181abb: 80 f1 55                       xor cl, 0x55
+000180181abe: 88 4d 79                       mov byte ptr [rbp + 0x79], cl
+000180181ac1: b8 0a 00 00 00                 mov eax, 0xa
+000180181ac6: 48 6b c0 01                    imul rax, rax, 1
+000180181aca: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181ad2: 80 c1 14                       add cl, 0x14
+000180181ad5: 80 f1 56                       xor cl, 0x56
+000180181ad8: 88 4d 7a                       mov byte ptr [rbp + 0x7a], cl
+000180181adb: b8 0b 00 00 00                 mov eax, 0xb
+000180181ae0: 48 6b c0 01                    imul rax, rax, 1
+000180181ae4: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181aec: 80 c1 14                       add cl, 0x14
+000180181aef: 80 f1 57                       xor cl, 0x57
+000180181af2: 88 4d 7b                       mov byte ptr [rbp + 0x7b], cl
+000180181af5: b8 0c 00 00 00                 mov eax, 0xc
+000180181afa: 48 6b c0 01                    imul rax, rax, 1
+000180181afe: 0f b6 8c 10 58 b5 ff 00        movzx ecx, byte ptr [rax + rdx + 0xffb558]
+000180181b06: 80 c1 14                       add cl, 0x14
+000180181b09: 80 f1 58                       xor cl, 0x58
+000180181b0c: 88 4d 7c                       mov byte ptr [rbp + 0x7c], cl
+000180181b0f: 66 0f ef c0                    pxor xmm0, xmm0
+000180181b13: 33 c0                          xor eax, eax
+000180181b15: 0f 11 45 7d                    movups xmmword ptr [rbp + 0x7d], xmm0
+000180181b19: 88 85 8d 00 00 00              mov byte ptr [rbp + 0x8d], al
+000180181b1f: 48 8d 75 70                    lea rsi, [rbp + 0x70]
+000180181b23: 49 bd 4c 4c ac c6 42 5d ed 39  movabs r13, 0x39ed5d42c6ac4c4c
+000180181b2d: 49 be 3c 42 22 4c 7a a6 78 c0  movabs r14, 0xc078a67a4c22423c
+000180181b37: 49 bf 44 6d 8d df 41 a3 e1 73  movabs r15, 0x73e1a341df8d6d44
+000180181b41: 49 bc ac d4 34 52 bc e8 06 00  movabs r12, 0x6e8bc5234d4ac
+000180181b4b: 0f b6 bd 80 04 00 00           movzx edi, byte ptr [rbp + 0x480]
+000180181b52: e8 49 e7 a5 00                 call 0x180be02a0
+000180181b57: 48 8b 18                       mov rbx, qword ptr [rax]
+000180181b5a: e8 51 e7 a5 00                 call 0x180be02b0
+000180181b5f: 4c 8b 08                       mov r9, qword ptr [rax]
+000180181b62: 45 33 d2                       xor r10d, r10d
+000180181b65: 49 83 fa 1e                    cmp r10, 0x1e
+000180181b69: 0f 83 c5 0e 00 00              jae 0x180182a34
+000180181b6f: 45 0f b6 1c 32                 movzx r11d, byte ptr [r10 + rsi]
+000180181b74: 49 3b da                       cmp rbx, r10
+000180181b77: 0f 87 b0 0e 00 00              ja 0x180182a2d
+000180181b7d: 49 8d 41 01                    lea rax, [r9 + 1]
+000180181b81: 48 3b d8                       cmp rbx, rax
+000180181b84: 73 1e                          jae 0x180181ba4
+000180181b86: 41 0f b6 d3                    movzx edx, r11b
+000180181b8a: 4b 8d 0c 2a                    lea rcx, [r10 + r13]
+000180181b8e: 48 8b c1                       mov rax, rcx
+000180181b91: 48 23 c2                       and rax, rdx
+000180181b94: 48 6b f8 fe                    imul rdi, rax, -2
+000180181b98: 48 03 f9                       add rdi, rcx
+000180181b9b: 48 03 fa                       add rdi, rdx
+000180181b9e: 40 80 ef 14                    sub dil, 0x14
+000180181ba2: eb 3c                          jmp 0x180181be0
+000180181ba4: 0f 84 de 0d 00 00              je 0x180182988
+000180181baa: 49 8d 41 03                    lea rax, [r9 + 3]
+000180181bae: 48 3b d8                       cmp rbx, rax
+000180181bb1: 0f 84 2a 0d 00 00              je 0x1801828e1
+000180181bb7: 49 8d 41 05                    lea rax, [r9 + 5]
+000180181bbb: 48 3b d8                       cmp rbx, rax
+000180181bbe: 0f 84 df 0c 00 00              je 0x1801828a3
+000180181bc4: 49 8d 41 02                    lea rax, [r9 + 2]
+000180181bc8: 48 3b d8                       cmp rbx, rax
+000180181bcb: 0f 84 9a 0c 00 00              je 0x18018286b
+000180181bd1: 49 8d 41 06                    lea rax, [r9 + 6]
+000180181bd5: 48 3b d8                       cmp rbx, rax
+000180181bd8: 0f 84 2d 0c 00 00              je 0x18018280b
+000180181bde: 66 90                          nop 
+000180181be0: 4d 3b ca                       cmp r9, r10
+000180181be3: 0f 87 3b 0e 00 00              ja 0x180182a24
+000180181be9: 49 8d 41 28                    lea rax, [r9 + 0x28]
+000180181bed: 48 3b d8                       cmp rbx, rax
+000180181bf0: 73 22                          jae 0x180181c14
+000180181bf2: 41 0f b6 d3                    movzx edx, r11b
+000180181bf6: 4b 8d 0c 32                    lea rcx, [r10 + r14]
+000180181bfa: 48 8b c1                       mov rax, rcx
+000180181bfd: 48 23 c2                       and rax, rdx
+000180181c00: 4c 6b c0 fe                    imul r8, rax, -2
+000180181c04: 4c 03 c1                       add r8, rcx
+000180181c07: 4c 03 c2                       add r8, rdx
+000180181c0a: 41 80 c0 5c                    add r8b, 0x5c
+000180181c0e: 41 0f b6 f8                    movzx edi, r8b
+000180181c12: eb 3c                          jmp 0x180181c50
+000180181c14: 49 8d 41 01                    lea rax, [r9 + 1]
+000180181c18: 48 3b d8                       cmp rbx, rax
+000180181c1b: 0f 84 c1 0b 00 00              je 0x1801827e2
+000180181c21: 49 8d 41 02                    lea rax, [r9 + 2]
+000180181c25: 48 3b d8                       cmp rbx, rax
+000180181c28: 0f 84 7c 0b 00 00              je 0x1801827aa
+000180181c2e: 49 8d 41 03                    lea rax, [r9 + 3]
+000180181c32: 48 3b d8                       cmp rbx, rax
+000180181c35: 0f 84 3a 0b 00 00              je 0x180182775
+000180181c3b: 49 8d 41 05                    lea rax, [r9 + 5]
+000180181c3f: 48 3b d8                       cmp rbx, rax
+000180181c42: 0f 84 f2 0a 00 00              je 0x18018273a
+000180181c48: 0f 1f 84 00 00 00 00 00        nop dword ptr [rax + rax]
+000180181c50: 49 8d 04 19                    lea rax, [r9 + rbx]
+000180181c54: 49 3b c2                       cmp rax, r10
+000180181c57: 0f 86 3f 07 00 00              jbe 0x18018239c
+000180181c5d: 0f 1f 00                       nop dword ptr [rax]
+000180181c60: 49 8d 41 7a                    lea rax, [r9 + 0x7a]
+000180181c64: 48 3b d8                       cmp rbx, rax
+000180181c67: 0f 84 03 07 00 00              je 0x180182370
+000180181c6d: 49 8d 41 61                    lea rax, [r9 + 0x61]
+000180181c71: 48 3b d8                       cmp rbx, rax
+000180181c74: 0f 84 be 06 00 00              je 0x180182338
+000180181c7a: 49 8d 41 20                    lea rax, [r9 + 0x20]
+000180181c7e: 48 3b d8                       cmp rbx, rax
+000180181c81: 0f 84 7c 06 00 00              je 0x180182303
+000180181c87: 49 8d 41 10                    lea rax, [r9 + 0x10]
+000180181c8b: 48 3b d8                       cmp rbx, rax
+000180181c8e: 0f 84 43 06 00 00              je 0x1801822d7
+000180181c94: 49 8d 41 2a                    lea rax, [r9 + 0x2a]
+000180181c98: 48 3b d8                       cmp rbx, rax
+000180181c9b: 0f 84 0a 06 00 00              je 0x1801822ab
+000180181ca1: 49 8d 41 64                    lea rax, [r9 + 0x64]
+000180181ca5: 48 3b d8                       cmp rbx, rax
+000180181ca8: 0f 84 c2 05 00 00              je 0x180182270
+000180181cae: 49 8d 41 42                    lea rax, [r9 + 0x42]
+000180181cb2: 48 3b d8                       cmp rbx, rax
+000180181cb5: 0f 84 89 05 00 00              je 0x180182244
+000180181cbb: 49 8d 41 04                    lea rax, [r9 + 4]
+000180181cbf: 48 3b d8                       cmp rbx, rax
+000180181cc2: 0f 84 4d 05 00 00              je 0x180182215
+000180181cc8: 49 8d 41 03                    lea rax, [r9 + 3]
+000180181ccc: 48 3b d8                       cmp rbx, rax
+000180181ccf: 0f 84 14 05 00 00              je 0x1801821e9
+000180181cd5: 49 8d 81 e8 03 00 00           lea rax, [r9 + 0x3e8]
+000180181cdc: 48 3b d8                       cmp rbx, rax
+000180181cdf: 0f 84 7b ff ff ff              je 0x180181c60
+000180181ce5: 49 8d 59 40                    lea rbx, [r9 + 0x40]
+000180181ce9: 4c 8d 8b 00 02 00 00           lea r9, [rbx + 0x200]
+000180181cf0: 48 8d 83 28 02 00 00           lea rax, [rbx + 0x228]
+000180181cf7: 48 3b d8                       cmp rbx, rax
+000180181cfa: 0f 82 f5 0c 00 00              jb 0x1801829f5
+000180181d00: 48 8d 83 02 02 00 00           lea rax, [rbx + 0x202]
+000180181d07: 48 3b d8                       cmp rbx, rax
+000180181d0a: 0f 82 b6 0c 00 00              jb 0x1801829c6
+000180181d10: 48 8d 83 01 02 00 00           lea rax, [rbx + 0x201]
+000180181d17: 48 3b d8                       cmp rbx, rax
+000180181d1a: 0f 82 6f 01 00 00              jb 0x180181e8f
+000180181d20: 48 8d 83 80 02 00 00           lea rax, [rbx + 0x280]
+000180181d27: 48 3b d8                       cmp rbx, rax
+000180181d2a: 0f 82 3a 01 00 00              jb 0x180181e6a
+000180181d30: 48 8d 83 64 02 00 00           lea rax, [rbx + 0x264]
+000180181d37: 48 3b d8                       cmp rbx, rax
+000180181d3a: 0f 82 05 01 00 00              jb 0x180181e45
+000180181d40: 48 8d 83 05 02 00 00           lea rax, [rbx + 0x205]
+000180181d47: 48 3b d8                       cmp rbx, rax
+000180181d4a: 0f 82 25 04 00 00              jb 0x180182175
+000180181d50: 48 8d 83 04 02 00 00           lea rax, [rbx + 0x204]
+000180181d57: 48 3b d8                       cmp rbx, rax
+000180181d5a: 0f 82 a8 03 00 00              jb 0x180182108
+000180181d60: 48 8d 83 00 06 00 00           lea rax, [rbx + 0x600]
+000180181d67: 48 3b d8                       cmp rbx, rax
+000180181d6a: 0f 82 37 03 00 00              jb 0x1801820a7
+000180181d70: 48 8d 83 e8 05 00 00           lea rax, [rbx + 0x5e8]
+000180181d77: 48 3b d8                       cmp rbx, rax
+000180181d7a: 0f 82 f1 02 00 00              jb 0x180182071
+000180181d80: 48 8d 83 09 02 00 00           lea rax, [rbx + 0x209]
+000180181d87: 48 3b d8                       cmp rbx, rax
+000180181d8a: 0f 82 d0 fe ff ff              jb 0x180181c60
+000180181d90: 48 81 c3 03 02 00 00           add rbx, 0x203
+000180181d97: 48 8b cb                       mov rcx, rbx
+000180181d9a: 4c 8d 4b 41                    lea r9, [rbx + 0x41]
+000180181d9e: 48 8d 43 43                    lea rax, [rbx + 0x43]
+000180181da2: 48 3b d8                       cmp rbx, rax
+000180181da5: 0f 87 9a 02 00 00              ja 0x180182045
+000180181dab: 48 8d 83 41 02 00 00           lea rax, [rbx + 0x241]
+000180181db2: 48 3b d8                       cmp rbx, rax
+000180181db5: 0f 87 5b 02 00 00              ja 0x180182016
+000180181dbb: 48 8d 83 c1 00 00 00           lea rax, [rbx + 0xc1]
+000180181dc2: 48 3b d8                       cmp rbx, rax
+000180181dc5: 0f 87 1f 02 00 00              ja 0x180181fea
+000180181dcb: 48 8d 43 47                    lea rax, [rbx + 0x47]
+000180181dcf: 48 3b d8                       cmp rbx, rax
+000180181dd2: 0f 87 d7 01 00 00              ja 0x180181faf
+000180181dd8: 48 8d 83 a2 00 00 00           lea rax, [rbx + 0xa2]
+000180181ddf: 48 3b d8                       cmp rbx, rax
+000180181de2: 0f 87 9b 01 00 00              ja 0x180181f83
+000180181de8: 48 8d 83 41 10 00 00           lea rax, [rbx + 0x1041]
+000180181def: 48 3b d8                       cmp rbx, rax
+000180181df2: 0f 87 5f 01 00 00              ja 0x180181f57
+000180181df8: 48 8d 43 51                    lea rax, [rbx + 0x51]
+000180181dfc: 48 3b d8                       cmp rbx, rax
+000180181dff: 0f 87 1d 01 00 00              ja 0x180181f22
+000180181e05: 48 8d 43 4b                    lea rax, [rbx + 0x4b]
+000180181e09: 48 3b d8                       cmp rbx, rax
+000180181e0c: 0f 87 d8 00 00 00              ja 0x180181eea
+000180181e12: 48 8d 83 9b 00 00 00           lea rax, [rbx + 0x9b]
+000180181e19: 48 3b d8                       cmp rbx, rax
+000180181e1c: 0f 87 9c 00 00 00              ja 0x180181ebe
+000180181e22: 48 8d 83 82 00 00 00           lea rax, [rbx + 0x82]
+000180181e29: 48 3b d8                       cmp rbx, rax
+000180181e2c: 0f 87 2e fe ff ff              ja 0x180181c60
+000180181e32: 48 8d 9b 29 04 00 00           lea rbx, [rbx + 0x429]
+000180181e39: 4c 8d 89 69 04 00 00           lea r9, [rcx + 0x469]
+000180181e40: e9 1b fe ff ff                 jmp 0x180181c60
+000180181e45: 41 0f b6 d3                    movzx edx, r11b
+000180181e49: 4b 8d 0c 3a                    lea rcx, [r10 + r15]
+000180181e4d: 48 8b c1                       mov rax, rcx
+000180181e50: 48 23 c2                       and rax, rdx
+000180181e53: 4c 6b c0 fe                    imul r8, rax, -2
+000180181e57: 4c 03 c1                       add r8, rcx
+000180181e5a: 4c 03 c2                       add r8, rdx
+000180181e5d: 41 80 c0 24                    add r8b, 0x24
+000180181e61: 41 0f b6 f8                    movzx edi, r8b
+000180181e65: e9 e6 fd ff ff                 jmp 0x180181c50
+000180181e6a: 41 0f b6 d3                    movzx edx, r11b
+000180181e6e: 4b 8d 0c 22                    lea rcx, [r10 + r12]
+000180181e72: 48 8b c1                       mov rax, rcx
+000180181e75: 48 23 c2                       and rax, rdx
+000180181e78: 4c 6b c0 fe                    imul r8, rax, -2
+000180181e7c: 4c 03 c1                       add r8, rcx
+000180181e7f: 4c 03 c2                       add r8, rdx
+000180181e82: 41 80 c0 4c                    add r8b, 0x4c
+000180181e86: 41 0f b6 f8                    movzx edi, r8b
+000180181e8a: e9 51 fd ff ff                 jmp 0x180181be0
+000180181e8f: 41 0f b6 d3                    movzx edx, r11b
+000180181e93: 48 b8 14 3c dc c4 36 2e 2c 8c  movabs rax, 0x8c2c2e36c4dc3c14
+000180181e9d: 49 8d 0c 02                    lea rcx, [r10 + rax]
+000180181ea1: 48 8b c1                       mov rax, rcx
+000180181ea4: 48 23 c2                       and rax, rdx
+000180181ea7: 4c 6b c0 fe                    imul r8, rax, -2
+000180181eab: 4c 03 c1                       add r8, rcx
+000180181eae: 4c 03 c2                       add r8, rdx
+000180181eb1: 41 80 c0 74                    add r8b, 0x74
+000180181eb5: 41 0f b6 f8                    movzx edi, r8b
+000180181eb9: e9 b6 fc ff ff                 jmp 0x180181b74
+000180181ebe: 41 0f b6 d3                    movzx edx, r11b
+000180181ec2: 48 b8 e0 11 12 61 d2 33 c5 03  movabs rax, 0x3c533d2611211e0
+000180181ecc: 49 03 c2                       add rax, r10
+000180181ecf: 22 c2                          and al, dl
+000180181ed1: 0f b6 c0                       movzx eax, al
+000180181ed4: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181eda: 41 02 ca                       add cl, r10b
+000180181edd: 02 d1                          add dl, cl
+000180181edf: 80 c2 e0                       add dl, 0xe0
+000180181ee2: 80 ea 20                       sub dl, 0x20
+000180181ee5: e9 48 09 00 00                 jmp 0x180182832
+000180181eea: 41 0f b6 d3                    movzx edx, r11b
+000180181eee: 48 b8 48 79 b9 d3 4c 79 ea 8f  movabs rax, 0x8fea794cd3b97948
+000180181ef8: 49 03 c2                       add rax, r10
+000180181efb: 22 c2                          and al, dl
+000180181efd: 0f b6 c0                       movzx eax, al
+000180181f00: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181f06: 41 02 ca                       add cl, r10b
+000180181f09: 02 d1                          add dl, cl
+000180181f0b: 80 c2 48                       add dl, 0x48
+000180181f0e: 80 c2 08                       add dl, 8
+000180181f11: 0f b6 fa                       movzx edi, dl
+000180181f14: 49 ff c1                       inc r9
+000180181f17: 49 ff ca                       dec r10
+000180181f1a: 49 ff c2                       inc r10
+000180181f1d: e9 43 fc ff ff                 jmp 0x180181b65
+000180181f22: 41 0f b6 d3                    movzx edx, r11b
+000180181f26: 48 b8 b0 e0 60 46 c7 be 0f 1c  movabs rax, 0x1c0fbec74660e0b0
+000180181f30: 49 03 c2                       add rax, r10
+000180181f33: 22 c2                          and al, dl
+000180181f35: 0f b6 c0                       movzx eax, al
+000180181f38: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181f3e: 41 02 ca                       add cl, r10b
+000180181f41: 02 d1                          add dl, cl
+000180181f43: 80 c2 b0                       add dl, 0xb0
+000180181f46: 80 c2 30                       add dl, 0x30
+000180181f49: 0f b6 fa                       movzx edi, dl
+000180181f4c: 49 ff ca                       dec r10
+000180181f4f: 49 ff c2                       inc r10
+000180181f52: e9 0e fc ff ff                 jmp 0x180181b65
+000180181f57: 41 0f b6 d3                    movzx edx, r11b
+000180181f5b: 48 b8 18 48 08 b9 41 04 35 a8  movabs rax, 0xa8350441b9084818
+000180181f65: 49 03 c2                       add rax, r10
+000180181f68: 22 c2                          and al, dl
+000180181f6a: 0f b6 c0                       movzx eax, al
+000180181f6d: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181f73: 41 02 ca                       add cl, r10b
+000180181f76: 02 d1                          add dl, cl
+000180181f78: 80 c2 18                       add dl, 0x18
+000180181f7b: 80 c2 58                       add dl, 0x58
+000180181f7e: e9 3d 07 00 00                 jmp 0x1801826c0
+000180181f83: 41 0f b6 d3                    movzx edx, r11b
+000180181f87: 48 b8 80 af af 2b bc 49 5a 34  movabs rax, 0x345a49bc2bafaf80
+000180181f91: 49 03 c2                       add rax, r10
+000180181f94: 22 c2                          and al, dl
+000180181f96: 0f b6 c0                       movzx eax, al
+000180181f99: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181f9f: 41 02 ca                       add cl, r10b
+000180181fa2: 02 d1                          add dl, cl
+000180181fa4: 80 c2 80                       add dl, 0x80
+000180181fa7: 80 c2 80                       add dl, 0x80
+000180181faa: e9 1b 09 00 00                 jmp 0x1801828ca
+000180181faf: 41 0f b6 d3                    movzx edx, r11b
+000180181fb3: 48 b8 e8 16 57 9e 36 8f 7f c0  movabs rax, 0xc07f8f369e5716e8
+000180181fbd: 49 03 c2                       add rax, r10
+000180181fc0: 22 c2                          and al, dl
+000180181fc2: 0f b6 c0                       movzx eax, al
+000180181fc5: 69 c8 fe 00 00 00              imul ecx, eax, 0xfe
+000180181fcb: 41 02 ca                       add cl, r10b
+000180181fce: 02 d1                          add dl, cl
+000180181fd0: 80 c2 e8                       add dl, 0xe8
+000180181fd3: 80 ea 58                       sub dl, 0x58
+000180181fd6: 0f b6 fa                       movzx edi, dl
+000180181fd9: 0f b6 c2                       movzx eax, dl
+000180181fdc: 49 ff ca                       dec r10
+000180181fdf: 4c 2b d0                       sub r10, rax
+000180181fe2: 49 ff c2                       inc r10
+000180181fe5: e9 7b fb ff ff                 jmp 0x180181b65
+000180181fea: 41 0f b6 d3                    movzx edx, r11b
+000180181fee: 48 b8 50 7e fe 10 b1 d4 a4 4c  movabs rax, 0x4ca4d4b110fe7e50
+000180181ff8: 49 03 c2                       add rax, r10
+000180181ffb: 22 c2                          and al, dl
+000180181ffd: 0f b6 c0                       movzx eax, al

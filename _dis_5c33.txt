@@ -1,0 +1,29 @@
+﻿==== VA 0x1405c3340 file 0x5c2740
+  0x1405c3340: mov      qword ptr [rbp + 0x3788], 0
+  0x1405c334b: mov      qword ptr [rbp + 0x3790], rcx
+  0x1405c3352: mov      byte ptr [rbp + 0x3798], 0
+  0x1405c3359: mov      qword ptr [rbp + 0x37a8], rcx
+  0x1405c3360: mov      qword ptr [rbp + 0x37b0], 0
+  0x1405c336b: mov      qword ptr [rbp + 0x37b8], 8
+  0x1405c3376: mov      qword ptr [rbp + 0x37c0], 0
+  0x1405c3381: mov      byte ptr [rbp + 0x37e0], 0
+  0x1405c3388: mov      qword ptr [rbp + 0x37e8], rcx
+  0x1405c338f: mov      byte ptr [rbp + 0x3808], 0
+  0x1405c3396: mov      qword ptr [rbp + 0x3828], rcx
+  0x1405c339d: mov      word ptr [rbp + 0x3898], 0
+  0x1405c33a6: mov      byte ptr [rbp + 0x389a], 0
+  0x1405c33ad: movabs   rax, 0x8000000000000001
+  0x1405c33b7: mov      qword ptr [rbp + 0x1a50], rax
+  0x1405c33be: mov      qword ptr [rbp + 0x950], 0
+  0x1405c33c9: mov      qword ptr [rbp + 0x930], 0
+  0x1405c33d4: mov      qword ptr [rbp + 0x940], 0
+  0x1405c33df: lea      r8, [rip + 0x850f78]
+  0x1405c33e6: lea      rcx, [rbp + 0x1f70]
+  0x1405c33ed: lea      rdx, [rbp + 0x930]
+  0x1405c33f4: mov      r9d, 0x16
+  0x1405c33fa: call     0x140caa090
+  0x1405c33ff: nop      
+  0x1405c3400: mov      rcx, qword ptr [rbp + 0x1f70]
+  0x1405c3407: mov      rax, rcx
+  0x1405c340a: neg      rax
+==== VA 0x50 file -0x1

@@ -1,0 +1,1416 @@
+======================================================================
+FILE 0x35c62 LEN 9 TEXT 'solara:bH'
+  prev byte 0x35c61 = 0xb9 (185)  next byte 0x35c6b = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x35c62']
+======================================================================
+FILE 0x35cce LEN 9 TEXT 'solara:rH'
+  prev byte 0x35ccd = 0xb9 (185)  next byte 0x35cd7 = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x35cce']
+======================================================================
+FILE 0x10b52b LEN 9 TEXT 'solara-mI'
+  prev byte 0x10b52a = 0xb8 (184)  next byte 0x10b534 = 0x83
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x10b52b', '0x226d4d', '0x450b84', '0x5bbfa2']
+======================================================================
+FILE 0x11d10a LEN 9 TEXT '.solara-J'
+  prev byte 0x11d109 = 0xb8 (184)  next byte 0x11d113 = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x11d10a']
+======================================================================
+FILE 0x143b59 LEN 10 TEXT 'solara_sH3'
+  prev byte 0x143b58 = 0xb9 (185)  next byte 0x143b63 = 0x8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x143b59', '0x2018d0']
+======================================================================
+FILE 0x143e54 LEN 10 TEXT 'solara_pH3'
+  prev byte 0x143e53 = 0xb9 (185)  next byte 0x143e5e = 0x8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x143e54']
+======================================================================
+FILE 0x2013ea LEN 10 TEXT 'solara_aH3'
+  prev byte 0x2013e9 = 0xba (186)  next byte 0x2013f4 = 0x10
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x2013ea']
+======================================================================
+FILE 0x2018d0 LEN 10 TEXT 'solara_sH3'
+  prev byte 0x2018cf = 0xba (186)  next byte 0x2018da = 0x10
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x143b59', '0x2018d0']
+======================================================================
+FILE 0x22268c LEN 9 TEXT 'SolaraV3H'
+  prev byte 0x22268b = 0xb8 (184)  next byte 0x222695 = 0x8b
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x22268c', '0x226dd5', '0x226df9', '0x2280d8', '0x4485e4', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x22270d LEN 10 TEXT 'solara-mH3'
+  prev byte 0x22270c = 0xb8 (184)  next byte 0x222717 = 0x7
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x22270d']
+======================================================================
+FILE 0x226d4d LEN 9 TEXT 'solara-mI'
+  prev byte 0x226d4c = 0xb8 (184)  next byte 0x226d56 = 0xb9
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x10b52b', '0x226d4d', '0x450b84', '0x5bbfa2']
+======================================================================
+FILE 0x226dd5 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x226dd4 = 0xbb (187)  next byte 0x226ddf = 0xdf
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x226df9 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x226df8 = 0xbb (187)  next byte 0x226e03 = 0xdf
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x2277ae LEN 10 TEXT 'SolaraV3M1'
+  prev byte 0x2277ad = 0xba (186)  next byte 0x2277b8 = 0xd1
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x2277ae', '0x5bc875']
+======================================================================
+FILE 0x2280d8 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x2280d7 = 0xba (186)  next byte 0x2280e2 = 0xd1
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x4485e4 LEN 9 TEXT 'SolaraV3H'
+  prev byte 0x4485e3 = 0xb9 (185)  next byte 0x4485ed = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x22268c', '0x226dd5', '0x226df9', '0x2280d8', '0x4485e4', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x44fcca LEN 9 TEXT 'SolaraV3L'
+  prev byte 0x44fcc9 = 0xbc (188)  next byte 0x44fcd3 = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x44fcca']
+======================================================================
+FILE 0x450b84 LEN 9 TEXT 'solara-mI'
+  prev byte 0x450b83 = 0xb8 (184)  next byte 0x450b8d = 0xb9
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x10b52b', '0x226d4d', '0x450b84', '0x5bbfa2']
+======================================================================
+FILE 0x4a81f4 LEN 8 TEXT 'SolaraV3'
+  prev byte 0x4a81f3 = 0xbc (188)  next byte 0x4a81fc = 0xf
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x22268c', '0x226dd5', '0x226df9', '0x2277ae', '0x2280d8', '0x4485e4', '0x44fcca', '0x4a81f4', '0x4b7003', '0x4b7026', '0x4b71da', '0x5bc025', '0x5bc049', '0x5bc875', '0x5bd1a2']
+======================================================================
+FILE 0x4a8275 LEN 10 TEXT 'solara-mH1'
+  prev byte 0x4a8274 = 0xb9 (185)  next byte 0x4a827f = 0xc8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x4a8275', '0x4b7055', '0x4b7224']
+======================================================================
+FILE 0x4b7003 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x4b7002 = 0xb9 (185)  next byte 0x4b700d = 0xc8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x4b7026 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x4b7025 = 0xb9 (185)  next byte 0x4b7030 = 0xc8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x4b7055 LEN 10 TEXT 'solara-mH1'
+  prev byte 0x4b7054 = 0xb9 (185)  next byte 0x4b705f = 0xc8
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x4a8275', '0x4b7055', '0x4b7224']
+======================================================================
+FILE 0x4b71da LEN 11 TEXT 'SolaraV3ueH'
+  prev byte 0x4b71d9 = 0xb8 (184)  next byte 0x4b71e5 = 0x8b
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x4b71da']
+======================================================================
+FILE 0x4b7224 LEN 10 TEXT 'solara-mH1'
+  prev byte 0x4b7223 = 0xba (186)  next byte 0x4b722e = 0xd1
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x4a8275', '0x4b7055', '0x4b7224']
+======================================================================
+FILE 0x5bbfa2 LEN 9 TEXT 'solara-mI'
+  prev byte 0x5bbfa1 = 0xb8 (184)  next byte 0x5bbfab = 0xb9
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x10b52b', '0x226d4d', '0x450b84', '0x5bbfa2']
+======================================================================
+FILE 0x5bc025 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x5bc024 = 0xbb (187)  next byte 0x5bc02f = 0xdf
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x5bc049 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x5bc048 = 0xbb (187)  next byte 0x5bc053 = 0xdf
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x5bc875 LEN 10 TEXT 'SolaraV3M1'
+  prev byte 0x5bc874 = 0xba (186)  next byte 0x5bc87f = 0xd1
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x2277ae', '0x5bc875']
+======================================================================
+FILE 0x5bd1a2 LEN 10 TEXT 'SolaraV3H1'
+  prev byte 0x5bd1a1 = 0xba (186)  next byte 0x5bd1ac = 0xd1
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x226dd5', '0x226df9', '0x2280d8', '0x4b7003', '0x4b7026', '0x5bc025', '0x5bc049', '0x5bd1a2']
+======================================================================
+FILE 0x5c2362 LEN 9 TEXT 'Solara VH'
+  prev byte 0x5c2361 = 0xbe (190)  next byte 0x5c236b = 0x89
+  REFS: none (rip-mem)
+  TEXT-EMBED: ['0x5c2362']
+======================================================================
+FILE 0xd4d50d LEN 30 TEXT 'start_solara: loading library '
+  prev byte 0xd4d50c = 0x1e (30)  next byte 0xd4d52b = 0xc0
+  REF delta=-1 target=0x140d4e90c file=0xd4d50c site=0x14002c076 imms_before=[]
+      0x14002c076: lea    rdx, [rip + 0xd2288f]
+      0x14002c07d: lea    r14, [rbp - 0x10]
+      0x14002c081: lea    r8, [rbp + 0x30]
+      0x14002c085: mov    rcx, r14
+      0x14002c088: call   0x140cfd1d0
+      0x14002c08d: nop    
+      0x14002c08e: mov    rax, qword ptr [rbp - 0x10]
+======================================================================
+FILE 0xd4d52d LEN 98 TEXT 'start_solara: library loaded, resolving Start symbolStart(start_solara: calling Start() with guid '
+  prev byte 0xd4d52c = 0x0 (0)  next byte 0xd4d58f = 0xc0
+  REF delta=0 target=0x140d4e92d file=0xd4d52d site=0x14002c245 imms_before=[(5368889873, 31), (5368889885, 1), (5368889899, 61)]
+      0x14002c245: lea    rcx, [rip + 0xd226e1]
+      0x14002c24c: mov    edx, 0x34
+      0x14002c251: call   0x14002cb50
+      0x14002c256: nop    
+      0x14002c257: lea    r8, [rip + 0xd22703]
+      0x14002c25e: lea    rcx, [rbp + 0x30]
+      0x14002c262: lea    rdx, [rbp - 0x28]
+======================================================================
+FILE 0xd4d592 LEN 31 TEXT 'start_solara: Start() returned '
+  prev byte 0xd4d591 = 0x1f (31)  next byte 0xd4d5b1 = 0xc0
+  REF delta=-1 target=0x140d4e991 file=0xd4d591 site=0x14002c541 imms_before=[(5368890645, 1)]
+      0x14002c541: lea    rdx, [rip + 0xd22449]
+      0x14002c548: lea    rcx, [rbp - 0x10]
+      0x14002c54c: lea    r8, [rbp + 0x30]
+      0x14002c550: call   0x140cfd1d0
+      0x14002c555: nop    
+      0x14002c556: mov    rax, qword ptr [rbp - 0x10]
+      0x14002c55a: mov    qword ptr [rbp - 0x18], rax
+======================================================================
+FILE 0xd4d5b3 LEN 39 TEXT '&start_solara: Start symbol not found: '
+  prev byte 0xd4d5b2 = 0x0 (0)  next byte 0xd4d5da = 0xc0
+  REF delta=0 target=0x140d4e9b3 file=0xd4d5b3 site=0x14002c302 imms_before=[]
+      0x14002c302: lea    rdx, [rip + 0xd226aa]
+      0x14002c309: lea    rcx, [rbp + 0x30]
+      0x14002c30d: mov    r8, rdi
+      0x14002c310: call   0x140cfd1d0
+      0x14002c315: nop    
+      0x14002c316: mov    rax, qword ptr [rbp + 0x30]
+      0x14002c31a: mov    qword ptr [rbp + 0x58], rax
+======================================================================
+FILE 0xd4d5dc LEN 35 TEXT '"start_solara: LoadLibrary failed: '
+  prev byte 0xd4d5db = 0x0 (0)  next byte 0xd4d5ff = 0xc0
+  REF delta=0 target=0x140d4e9dc file=0xd4d5dc site=0x14002c13c imms_before=[(5368889595, 12)]
+      0x14002c13c: lea    rdx, [rip + 0xd22899]
+      0x14002c143: lea    rcx, [rbp + 0x30]
+      0x14002c147: mov    r8, rdi
+      0x14002c14a: call   0x140cfd1d0
+      0x14002c14f: nop    
+      0x14002c150: mov    rax, qword ptr [rbp + 0x30]
+      0x14002c154: mov    qword ptr [rbp + 0x58], rax
+======================================================================
+FILE 0xd4d73c LEN 9 TEXT 'SolaraTab'
+  prev byte 0xd4d73b = 0x0 (0)  next byte 0xd4d745 = 0x5
+  REF delta=0 target=0x140d4eb3c file=0xd4d73c site=0x14002ef0d imms_before=[]
+      0x14002ef0d: lea    r9, [rip + 0xd1fc28]
+      0x14002ef14: lea    rcx, [rbp + 0x720]
+      0x14002ef1b: mov    qword ptr [rbp + 0x7f0], rbx
+      0x14002ef22: mov    rdx, rbx
+      0x14002ef25: mov    r8, rdi
+      0x14002ef28: call   0x140cd7f40
+      0x14002ef2d: nop    
+  REF delta=0 target=0x140d4eb3c file=0xd4d73c site=0x14003043f imms_before=[(5368906786, 1), (5368906806, 9)]
+      0x14003043f: lea    r9, [rip + 0xd1e6f6]
+      0x140030446: lea    rcx, [rbp + 0x700]
+      0x14003044d: mov    qword ptr [rbp + 0x828], rsi
+      0x140030454: mov    rdx, rsi
+      0x140030457: mov    r8, rbx
+      0x14003045a: call   0x140cd7f40
+      0x14003045f: nop    
+  REF delta=0 target=0x140d4eb3c file=0xd4d73c site=0x140032d79 imms_before=[(5368917316, 1), (5368917360, 9)]
+      0x140032d79: lea    r9, [rip + 0xd1bdbc]
+      0x140032d80: lea    rcx, [rbp - 0x38]
+      0x140032d84: mov    qword ptr [rbp + 0xb0], r14
+      0x140032d8b: mov    rdx, r14
+      0x140032d8e: mov    r8, rbx
+      0x140032d91: call   0x140cd7f40
+      0x140032d96: nop    
+  REF delta=0 target=0x140d4eb3c file=0xd4d73c site=0x14003457d imms_before=[(5368923456, 1), (5368923494, 1), (5368923508, 9)]
+      0x14003457d: lea    r9, [rip + 0xd1a5b8]
+      0x140034584: lea    rcx, [rbp - 0x50]
+      0x140034588: mov    qword ptr [rbp + 0x58], r14
+      0x14003458c: mov    rdx, r14
+      0x14003458f: mov    r8, rbx
+      0x140034592: call   0x140cd7f40
+      0x140034597: nop    
+======================================================================
+FILE 0xd4d97a LEN 118 TEXT 'not a supported image (png, jpg, gif, webp or bmp).activedll load: preparing SolaraV3.dlldll load: Start() returned 2 '
+  prev byte 0xd4d979 = 0xff (255)  next byte 0xd4d9f0 = 0xe2
+  REF delta=0 target=0x140d4ed7a file=0xd4d97a site=0x1400326c0 imms_before=[(5368915602, 50), (5368915607, 1)]
+      0x1400326c0: movups xmm0, xmmword ptr [rip + 0xd1c6b3]
+      0x1400326c7: movups xmmword ptr [rax], xmm0
+      0x1400326ca: mov    word ptr [rax + 0x30], 0x2970
+      0x1400326d0: mov    qword ptr [rsi + 8], 0x32
+      0x1400326d8: mov    qword ptr [rsi + 0x10], rax
+      0x1400326dc: mov    qword ptr [rsi + 0x18], 0x32
+      0x1400326e4: mov    qword ptr [rsi], 1
+======================================================================
+FILE 0xd4db31 LEN 10 TEXT 'Solara V3 '
+  prev byte 0xd4db30 = 0x0 (0)  next byte 0xd4db3b = 0xe2
+  REF delta=0 target=0x140d4ef31 file=0xd4db31 site=0x140036739 imms_before=[(5368932137, 1)]
+      0x140036739: lea    rcx, [rip + 0xd187f1]
+      0x140036740: lea    r8, [rip + 0xd18806]
+      0x140036747: mov    edx, 0x1c
+      0x14003674c: mov    r9d, 0x3b
+      0x140036752: call   0x140037d00
+      0x140036757: nop    
+      0x140036758: mov    rdx, qword ptr [rbp + 0xa8]
+======================================================================
+FILE 0xd4dc36 LEN 26 TEXT '[solara] failed to start: '
+  prev byte 0xd4dc35 = 0x1a (26)  next byte 0xd4dc50 = 0xc0
+  REF delta=-1 target=0x140d4f035 file=0xd4dc35 site=0x140035db0 imms_before=[]
+      0x140035db0: lea    rcx, [rip + 0xd1927e]
+      0x140035db7: lea    rdx, [rbp + 0x70]
+      0x140035dbb: call   0x140ce7500
+      0x140035dc0: nop    
+      0x140035dc1: mov    qword ptr [rbp + 0x28], rsi
+      0x140035dc5: mov    qword ptr [rbp + 0x30], rdi
+      0x140035dc9: lea    rdx, [rip + 0xd19284]
+======================================================================
+FILE 0xd4dc76 LEN 34 TEXT '#SolaraV3.dll could not be loaded:'
+  prev byte 0xd4dc75 = 0x0 (0)  next byte 0xd4dc98 = 0xa
+  REF delta=0 target=0x140d4f076 file=0xd4dc76 site=0x140035e27 imms_before=[(5368929805, 1)]
+      0x140035e27: lea    rdx, [rip + 0xd19248]
+      0x140035e2e: lea    rcx, [rbp + 0x70]
+      0x140035e32: lea    r8, [rbp + 0x28]
+      0x140035e36: call   0x140cfd1d0
+      0x140035e3b: nop    
+      0x140035e3c: mov    rax, qword ptr [rbp + 0x70]
+      0x140035e40: mov    qword ptr [rbp + 0xa8], rax
+======================================================================
+FILE 0xd4dd3a LEN 10 TEXT 'Solara V3 '
+  prev byte 0xd4dd39 = 0x0 (0)  next byte 0xd4dd44 = 0xe2
+  REF delta=0 target=0x140d4f13a file=0xd4dd3a site=0x140035e52 imms_before=[(5368929805, 1)]
+      0x140035e52: lea    rcx, [rip + 0xd192e1]
+      0x140035e59: mov    edx, 0x25
+      0x140035e5e: mov    qword ptr [rbp + 0xb0], r8
+      0x140035e65: call   0x140037d00
+      0x140035e6a: nop    
+      0x140035e6b: mov    rdx, qword ptr [rbp + 0xa8]
+      0x140035e72: test   rdx, rdx
+======================================================================
+FILE 0xd4dd60 LEN 24 TEXT '[solara] DLL not ready: '
+  prev byte 0xd4dd5f = 0x18 (24)  next byte 0xd4dd78 = 0xc0
+  REF delta=-1 target=0x140d4f15f file=0xd4dd5f site=0x140035c6d imms_before=[]
+      0x140035c6d: lea    rcx, [rip + 0xd194eb]
+      0x140035c74: lea    rdx, [rbp + 0x70]
+      0x140035c78: call   0x140ce7500
+      0x140035c7d: nop    
+      0x140035c7e: mov    qword ptr [rbp - 0x30], rsi
+      0x140035c82: mov    qword ptr [rbp - 0x28], rdi
+      0x140035c86: lea    rdx, [rip + 0xd194ef]
+======================================================================
+FILE 0xd4dd98 LEN 31 TEXT ' SolaraV3.dll is not available:'
+  prev byte 0xd4dd97 = 0x0 (0)  next byte 0xd4ddb7 = 0xa
+  REF delta=0 target=0x140d4f198 file=0xd4dd98 site=0x140035ce4 imms_before=[(5368929482, 1)]
+      0x140035ce4: lea    rdx, [rip + 0xd194ad]
+      0x140035ceb: lea    rcx, [rbp + 0x70]
+      0x140035cef: lea    r8, [rbp - 0x30]
+      0x140035cf3: call   0x140cfd1d0
+      0x140035cf8: nop    
+      0x140035cf9: mov    rax, qword ptr [rbp + 0x70]
+      0x140035cfd: mov    qword ptr [rbp + 0xa8], rax
+======================================================================
+FILE 0xd4de9e LEN 10 TEXT 'Solara V3 '
+  prev byte 0xd4de9d = 0x0 (0)  next byte 0xd4dea8 = 0xe2
+  REF delta=0 target=0x140d4f29e file=0xd4de9e site=0x140035d0f imms_before=[(5368929482, 1)]
+      0x140035d0f: lea    rcx, [rip + 0xd19588]
+      0x140035d16: mov    edx, 0x1e
+      0x140035d1b: mov    qword ptr [rbp + 0xb0], r8
+      0x140035d22: call   0x140037d00
+      0x140035d27: nop    
+      0x140035d28: mov    rdx, qword ptr [rbp + 0xa8]
+      0x140035d2f: test   rdx, rdx
+======================================================================
+FILE 0xdaf00a LEN 46 TEXT '/Solara V3 hit a fatal error and has to close.'
+  prev byte 0xdaf009 = 0x0 (0)  next byte 0xdaf038 = 0xa
+  REF delta=0 target=0x140db040a file=0xdaf00a site=0x14003db15 imms_before=[(5368961790, 1)]
+      0x14003db15: lea    rdx, [rip + 0xd728ee]
+      0x14003db1c: lea    rcx, [rbp - 0x20]
+      0x14003db20: lea    r8, [rbp - 0x38]
+      0x14003db24: call   0x140cfd1d0
+      0x14003db29: mov    r8, qword ptr [rbp - 0x18]
+      0x14003db2d: mov    r9, qword ptr [rbp - 0x10]
+      0x14003db31: lea    rcx, [rip + 0xd72998]
+======================================================================
+FILE 0xdaf0d0 LEN 10 TEXT 'Solara V3 '
+  prev byte 0xdaf0cf = 0x0 (0)  next byte 0xdaf0da = 0xe2
+  REF delta=0 target=0x140db04d0 file=0xdaf0d0 site=0x14003db31 imms_before=[(5368961790, 1)]
+      0x14003db31: lea    rcx, [rip + 0xd72998]
+      0x14003db38: mov    edx, 0x19
+      0x14003db3d: mov    qword ptr [rbp - 8], r8
+      0x14003db41: call   0x140037d00
+      0x14003db46: nop    
+      0x14003db47: mov    rdx, qword ptr [rbp - 0x20]
+      0x14003db4b: test   rdx, rdx
+======================================================================
+FILE 0xdb48d0 LEN 39 TEXT '& is not a Roblox client Solara can see'
+  prev byte 0xdb48cf = 0xc0 (192)  next byte 0xdb48f7 = 0x0
+  REF delta=-1 target=0x140db5ccf file=0xdb48cf site=0x14010754d imms_before=[]
+      0x14010754d: lea    rdx, [rip + 0xcae77b]
+      0x140107554: lea    r8, [rsp + 0x30]
+      0x140107559: mov    rcx, rsi
+      0x14010755c: call   0x140cfd1d0
+      0x140107561: mov    rax, rsi
+      0x140107564: add    rsp, 0x40
+      0x140107568: pop    rbx
+======================================================================
+FILE 0xdb4fc1 LEN 22 TEXT '\\\\.\\pipe\\SolaraV3.MCP.'
+  prev byte 0xdb4fc0 = 0x16 (22)  next byte 0xdb4fd7 = 0xc0
+  REF delta=-1 target=0x140db63c0 file=0xdb4fc0 site=0x140118ca8 imms_before=[(5369859197, 1)]
+      0x140118ca8: lea    rdx, [rip + 0xc9d711]
+      0x140118caf: lea    rcx, [rbp - 0x58]
+      0x140118cb3: lea    r8, [rbp - 0x40]
+      0x140118cb7: call   0x140cfd1d0
+      0x140118cbc: nop    
+      0x140118cbd: mov    rdx, qword ptr [rbp]
+      0x140118cc1: test   rdx, rdx
+======================================================================
+FILE 0xdb507c LEN 66 TEXT 'A), so Solara left it alone. Use Copy config to add Solara by hand'
+  prev byte 0xdb507b = 0xc0 (192)  next byte 0xdb50be = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdb50d4 LEN 213 TEXT '.solara-tmpnameinstalledaddedotherCommandconfigPathreloadHintLOCALAPPDATAClaude-Dataclaude_PackagesAPPDATAClaudeclaude_desktop_config.jsonCLAUDE_CONFIG_DIR.claude.jsonUSERPROFILE.claude.cursormcp.jsonCodeUserstdio'
+  prev byte 0xdb50d3 = 0x0 (0)  next byte 0xdb51a9 = 0x0
+  REF delta=0 target=0x140db64d4 file=0xdb50d4 site=0x14011dc42 imms_before=[]
+      0x14011dc42: lea    rdx, [rip + 0xc9888b]
+      0x14011dc49: lea    rax, [rip + 0xc9888f]
+      0x14011dc50: jmp    0x14011dc68
+      0x14011dc52: add    rdx, 2
+      0x14011dc56: cmp    rcx, rax
+      0x14011dc59: cmovne rcx, rdx
+      0x14011dc5d: nop    dword ptr [rax]
+======================================================================
+FILE 0xdb55aa LEN 34 TEXT '!Nothing in Solara\'s API matches "'
+  prev byte 0xdb55a9 = 0x0 (0)  next byte 0xdb55cc = 0xc0
+  REF delta=0 target=0x140db69aa file=0xdb55aa site=0x140123150 imms_before=[(5369901340, 1)]
+      0x140123150: lea    rdx, [rip + 0xc93853]
+      0x140123157: lea    rcx, [rbp - 0x50]
+      0x14012315b: lea    r8, [rbp + 0x150]
+      0x140123162: call   0x140cfd1d0
+      0x140123167: nop    
+      0x140123168: mov    rax, qword ptr [rbp - 0x40]
+      0x14012316c: mov    rcx, qword ptr [rbp + 0x148]
+======================================================================
+FILE 0xdb55cd LEN 78 TEXT 'M". Try a single word, or call solara_api with no arguments for the full list.'
+  prev byte 0xdb55cc = 0xc0 (192)  next byte 0xdb561b = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdb5663 LEN 31 TEXT 'Solara has no function called "'
+  prev byte 0xdb5662 = 0x1f (31)  next byte 0xdb5682 = 0xc0
+  REF delta=-1 target=0x140db6a62 file=0xdb5662 site=0x140124482 imms_before=[]
+      0x140124482: lea    rdx, [rip + 0xc925d9]
+      0x140124489: lea    rcx, [rbp - 8]
+      0x14012448d: lea    r8, [rbp + 0x40]
+      0x140124491: call   0x140cfd1d0
+      0x140124496: nop    
+      0x140124497: lea    rdi, [rbx + 8]
+      0x14012449b: mov    rdx, qword ptr [rbp + 0x88]
+======================================================================
+FILE 0xdb5683 LEN 81 TEXT 'P". Call solara_api with query to search, or with no arguments for the full list.'
+  prev byte 0xdb5682 = 0xc0 (192)  next byte 0xdb56d4 = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdb7620 LEN 955 TEXT 'ui_debugsave_settingload_settingattach_clientdetach_clientexecute_scriptload_dllcall_dllget_app_dirsolara_statuslist_tab_filessync_tab_filesload_active_tabsave_active_tabset_always_on_topkill_processload_background_imageremove_background_imageload_editor_background_imageremove_editor_background_imageload_splash_imageremove_splash_imageload_splash_cacheminimize_windowmaximize_windowclose_windowopen_urlload_theme_imageprune_theme_imageslist_dirread_filerename_entrydelete_entrywrite_fileupdater_statusannouncement_displayedget_pending_migrationfit_window_to_displayopen_app_folderflash_window_attentionfocus_main_windowdiscord_set_enableddiscord_set_client_countdiscord_set_editor_infomcp_set_gatemcp_statusmcp_disconnectmcp_resolvemcp_ui_respondconsole_subscribeconsole_logconsole_clearappenabledstatetabmessageidurlcountpathcontentdetailskeyvaluenameokresulterrorsourceclientspidtopfunctionargskeepgateaskfilesallowrememberfromtoleveltextclientchannel'
+  prev byte 0xdb761f = 0x0 (0)  next byte 0xdb79db = 0x0
+  REF delta=0 target=0x140db8a20 file=0xdb7620 site=0x14014b00c imms_before=[(5370064855, 400)]
+      0x14014b00c: lea    rax, [rip + 0xc6da0d]
+      0x14014b013: mov    qword ptr [rbp + 0x4e0], rax
+      0x14014b01a: mov    qword ptr [rbp + 0x4e8], 8
+      0x14014b025: lea    rax, [rip + 0xc6dd1b]
+      0x14014b02c: mov    qword ptr [rbp + 0x4f0], rax
+      0x14014b033: mov    qword ptr [rbp + 0x4f8], 7
+      0x14014b03e: mov    qword ptr [rbp + 0x500], rbx
+======================================================================
+FILE 0xdb95c8 LEN 36 TEXT 'solara_v3_lib::updater::UpdaterState'
+  prev byte 0xdb95c7 = 0x0 (0)  next byte 0xdb95ec = 0x10
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x14003c880 imms_before=[]
+      0x14003c880: lea    rax, [rip + 0xd7e141]
+      0x14003c887: mov    qword ptr [rbp + 0x2520], rax
+      0x14003c88e: mov    qword ptr [rbp + 0x2528], 0x24
+      0x14003c899: lea    rcx, [rbp + 0xc0]
+      0x14003c8a0: lea    rdx, [rbp + 0x2600]
+      0x14003c8a7: call   0x140131950
+      0x14003c8ac: nop    
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x140226f4f imms_before=[]
+      0x140226f4f: lea    rax, [rip + 0xb93a72]
+      0x140226f56: mov    qword ptr [rbp + 0x570], rax
+      0x140226f5d: mov    qword ptr [rbp + 0x578], 0x24
+      0x140226f68: lea    rax, [rbp + 0x570]
+      0x140226f6f: mov    qword ptr [rbp + 0x730], rax
+      0x140226f76: lea    rax, [rip - 0xc890d]
+      0x140226f7d: mov    qword ptr [rbp + 0x738], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x140229056 imms_before=[]
+      0x140229056: lea    rax, [rip + 0xb9196b]
+      0x14022905d: mov    qword ptr [rbp + 0x570], rax
+      0x140229064: mov    qword ptr [rbp + 0x578], 0x24
+      0x14022906f: lea    rax, [rbp + 0x570]
+      0x140229076: mov    qword ptr [rbp + 0x730], rax
+      0x14022907d: lea    rax, [rip - 0xcaa14]
+      0x140229084: mov    qword ptr [rbp + 0x738], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x140229136 imms_before=[(5370974462, 43), (5370974506, 1)]
+      0x140229136: lea    rax, [rip + 0xb9188b]
+      0x14022913d: mov    qword ptr [rbp + 0x570], rax
+      0x140229144: mov    qword ptr [rbp + 0x578], 0x24
+      0x14022914f: lea    rax, [rbp + 0x570]
+      0x140229156: mov    qword ptr [rbp + 0x730], rax
+      0x14022915d: lea    rax, [rip - 0xcaaf4]
+      0x140229164: mov    qword ptr [rbp + 0x738], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1402291fc imms_before=[]
+      0x1402291fc: lea    rax, [rip + 0xb917c5]
+      0x140229203: mov    qword ptr [rbp + 0x570], rax
+      0x14022920a: mov    qword ptr [rbp + 0x578], 0x24
+      0x140229215: lea    rax, [rbp + 0x570]
+      0x14022921c: mov    qword ptr [rbp + 0x730], rax
+      0x140229223: lea    rax, [rip - 0xcabba]
+      0x14022922a: mov    qword ptr [rbp + 0x738], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x14022933c imms_before=[(5370974984, 1), (5370975024, 1)]
+      0x14022933c: lea    rax, [rip + 0xb91685]
+      0x140229343: mov    qword ptr [rbp + 0x570], rax
+      0x14022934a: mov    qword ptr [rbp + 0x578], 0x24
+      0x140229355: mov    qword ptr [rbp + 0x730], rdi
+      0x14022935c: lea    rax, [rip - 0xcacf3]
+      0x140229363: mov    qword ptr [rbp + 0x738], rax
+      0x14022936a: mov    qword ptr [rbp + 0x870], r14
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1402294be imms_before=[(5370975406, 55)]
+      0x1402294be: lea    rax, [rip + 0xb91503]
+      0x1402294c5: mov    qword ptr [rbp + 0x570], rax
+      0x1402294cc: mov    qword ptr [rbp + 0x578], 0x24
+      0x1402294d7: mov    qword ptr [rbp + 0x730], rdi
+      0x1402294de: lea    rax, [rip - 0xcae75]
+      0x1402294e5: mov    qword ptr [rbp + 0x738], rax
+      0x1402294ec: mov    qword ptr [rbp + 0x890], r14
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x140233800 imms_before=[]
+      0x140233800: lea    rax, [rip + 0xb871c1]
+      0x140233807: mov    qword ptr [rbp - 0x58], rax
+      0x14023380b: mov    qword ptr [rbp - 0x50], 0x24
+      0x140233813: lea    rax, [rbp - 0x58]
+      0x140233817: mov    qword ptr [rbp + 0xb8], rax
+      0x14023381e: lea    rax, [rip - 0xd51b5]
+      0x140233825: mov    qword ptr [rbp + 0xc0], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404514ce imms_before=[(5373236391, 4), (5373236395, 3), (5373236409, 3)]
+      0x1404514ce: lea    rax, [rip + 0x9694f3]
+      0x1404514d5: mov    qword ptr [rbp + 0x440], rax
+      0x1404514dc: mov    qword ptr [rbp + 0x448], 0x24
+      0x1404514e7: lea    rax, [rbp + 0x440]
+      0x1404514ee: mov    qword ptr [rbp + 0x2e0], rax
+      0x1404514f5: lea    rax, [rip - 0x2f2e8c]
+      0x1404514fc: mov    qword ptr [rbp + 0x2e8], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x140452f7d imms_before=[]
+      0x140452f7d: lea    rax, [rip + 0x967a44]
+      0x140452f84: mov    qword ptr [rbp + 0x440], rax
+      0x140452f8b: mov    qword ptr [rbp + 0x448], 0x24
+      0x140452f96: lea    rax, [rbp + 0x440]
+      0x140452f9d: mov    qword ptr [rbp + 0x2e0], rax
+      0x140452fa4: lea    rax, [rip - 0x2f493b]
+      0x140452fab: mov    qword ptr [rbp + 0x2e8], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404530cd imms_before=[(5373243585, 1)]
+      0x1404530cd: lea    rax, [rip + 0x9678f4]
+      0x1404530d4: mov    qword ptr [rbp + 0x440], rax
+      0x1404530db: mov    qword ptr [rbp + 0x448], 0x24
+      0x1404530e6: lea    rax, [rbp + 0x440]
+      0x1404530ed: mov    qword ptr [rbp + 0x2e0], rax
+      0x1404530f4: lea    rax, [rip - 0x2f4a8b]
+      0x1404530fb: mov    qword ptr [rbp + 0x2e8], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404531ef imms_before=[(5373243836, 43)]
+      0x1404531ef: lea    rax, [rip + 0x9677d2]
+      0x1404531f6: mov    qword ptr [rbp + 0x440], rax
+      0x1404531fd: mov    qword ptr [rbp + 0x448], 0x24
+      0x140453208: lea    rax, [rbp + 0x440]
+      0x14045320f: mov    qword ptr [rbp + 0x2e0], rax
+      0x140453216: lea    rax, [rip - 0x2f4bad]
+      0x14045321d: mov    qword ptr [rbp + 0x2e8], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404533d1 imms_before=[(5373244289, 1), (5373244357, 1)]
+      0x1404533d1: lea    rax, [rip + 0x9675f0]
+      0x1404533d8: mov    qword ptr [rbp + 0x440], rax
+      0x1404533df: mov    qword ptr [rbp + 0x448], 0x24
+      0x1404533ea: mov    qword ptr [rbp + 0x2e0], rdi
+      0x1404533f1: lea    rax, [rip - 0x2f4d88]
+      0x1404533f8: mov    qword ptr [rbp + 0x2e8], rax
+      0x1404533ff: mov    qword ptr [rbp + 0x438], r14
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404535bd imms_before=[(5373244845, 55)]
+      0x1404535bd: lea    rax, [rip + 0x967404]
+      0x1404535c4: mov    qword ptr [rbp + 0x440], rax
+      0x1404535cb: mov    qword ptr [rbp + 0x448], 0x24
+      0x1404535d6: mov    qword ptr [rbp + 0x2e0], rdi
+      0x1404535dd: lea    rax, [rip - 0x2f4f74]
+      0x1404535e4: mov    qword ptr [rbp + 0x2e8], rax
+      0x1404535eb: mov    qword ptr [rbp + 0x480], r14
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404a8aeb imms_before=[(5373594285, 8)]
+      0x1404a8aeb: lea    rax, [rip + 0x911ed6]
+      0x1404a8af2: mov    qword ptr [rbp + 0x520], rax
+      0x1404a8af9: mov    qword ptr [rbp + 0x528], 0x24
+      0x1404a8b04: lea    rax, [rbp + 0x520]
+      0x1404a8b0b: mov    qword ptr [rbp + 0x380], rax
+      0x1404a8b12: lea    rax, [rip - 0x34a4a9]
+      0x1404a8b19: mov    qword ptr [rbp + 0x388], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404b9443 imms_before=[]
+      0x1404b9443: lea    rax, [rip + 0x90157e]
+      0x1404b944a: mov    qword ptr [rbp + 0x5f0], rax
+      0x1404b9451: mov    qword ptr [rbp + 0x5f8], 0x24
+      0x1404b945c: lea    rax, [rbp + 0x5f0]
+      0x1404b9463: mov    qword ptr [rbp + 0x370], rax
+      0x1404b946a: lea    rax, [rip - 0x35ae01]
+      0x1404b9471: mov    qword ptr [rbp + 0x378], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1404b95eb imms_before=[(5373662625, 1520), (5373662669, 43)]
+      0x1404b95eb: lea    rax, [rip + 0x9013d6]
+      0x1404b95f2: mov    qword ptr [rbp + 0x5f0], rax
+      0x1404b95f9: mov    qword ptr [rbp + 0x5f8], 0x24
+      0x1404b9604: lea    rax, [rbp + 0x5f0]
+      0x1404b960b: mov    qword ptr [rbp + 0x370], rax
+      0x1404b9612: lea    rax, [rip - 0x35afa9]
+      0x1404b9619: mov    qword ptr [rbp + 0x378], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x14054d31f imms_before=[(5374268140, 1), (5374268162, 1)]
+      0x14054d31f: lea    rax, [rip + 0x86d6a2]
+      0x14054d326: mov    qword ptr [rbp + 0x298], rax
+      0x14054d32d: mov    qword ptr [rbp + 0x2a0], 0x24
+      0x14054d338: lea    rax, [rbp + 0x298]
+      0x14054d33f: mov    qword ptr [rbp + 0x258], rax
+      0x14054d346: lea    rax, [rip - 0x3eecdd]
+      0x14054d34d: mov    qword ptr [rbp + 0x260], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405bbfec imms_before=[]
+      0x1405bbfec: lea    rax, [rip + 0x7fe9d5]
+      0x1405bbff3: mov    qword ptr [rbp + 0x560], rax
+      0x1405bbffa: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405bc005: lea    rax, [rbp + 0x560]
+      0x1405bc00c: mov    qword ptr [rbp + 0x720], rax
+      0x1405bc013: lea    rax, [rip - 0x45d9aa]
+      0x1405bc01a: mov    qword ptr [rbp + 0x728], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405be11d imms_before=[]
+      0x1405be11d: lea    rax, [rip + 0x7fc8a4]
+      0x1405be124: mov    qword ptr [rbp + 0x560], rax
+      0x1405be12b: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405be136: lea    rax, [rbp + 0x560]
+      0x1405be13d: mov    qword ptr [rbp + 0x720], rax
+      0x1405be144: lea    rax, [rip - 0x45fadb]
+      0x1405be14b: mov    qword ptr [rbp + 0x728], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405be1fd imms_before=[(5374730693, 43), (5374730737, 1)]
+      0x1405be1fd: lea    rax, [rip + 0x7fc7c4]
+      0x1405be204: mov    qword ptr [rbp + 0x560], rax
+      0x1405be20b: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405be216: lea    rax, [rbp + 0x560]
+      0x1405be21d: mov    qword ptr [rbp + 0x720], rax
+      0x1405be224: lea    rax, [rip - 0x45fbbb]
+      0x1405be22b: mov    qword ptr [rbp + 0x728], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405be2c3 imms_before=[]
+      0x1405be2c3: lea    rax, [rip + 0x7fc6fe]
+      0x1405be2ca: mov    qword ptr [rbp + 0x560], rax
+      0x1405be2d1: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405be2dc: lea    rax, [rbp + 0x560]
+      0x1405be2e3: mov    qword ptr [rbp + 0x720], rax
+      0x1405be2ea: lea    rax, [rip - 0x45fc81]
+      0x1405be2f1: mov    qword ptr [rbp + 0x728], rax
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405be403 imms_before=[(5374731215, 1), (5374731255, 1)]
+      0x1405be403: lea    rax, [rip + 0x7fc5be]
+      0x1405be40a: mov    qword ptr [rbp + 0x560], rax
+      0x1405be411: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405be41c: mov    qword ptr [rbp + 0x720], rdi
+      0x1405be423: lea    rax, [rip - 0x45fdba]
+      0x1405be42a: mov    qword ptr [rbp + 0x728], rax
+      0x1405be431: mov    qword ptr [rbp + 0x860], r14
+  REF delta=0 target=0x140dba9c8 file=0xdb95c8 site=0x1405be585 imms_before=[(5374731637, 55)]
+      0x1405be585: lea    rax, [rip + 0x7fc43c]
+      0x1405be58c: mov    qword ptr [rbp + 0x560], rax
+      0x1405be593: mov    qword ptr [rbp + 0x568], 0x24
+      0x1405be59e: mov    qword ptr [rbp + 0x720], rdi
+      0x1405be5a5: lea    rax, [rip - 0x45ff3c]
+      0x1405be5ac: mov    qword ptr [rbp + 0x728], rax
+      0x1405be5b3: mov    qword ptr [rbp + 0x880], r14
+======================================================================
+FILE 0xdb9638 LEN 97 TEXT 'solara_v3_lib::mcp_bridge::McpStatesolara_v3_lib::AppStatesolara_v3_lib::dll_events::ConsoleState'
+  prev byte 0xdb9637 = 0x0 (0)  next byte 0xdb9699 = 0x0
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x14003c8df imms_before=[(5368957071, 36), (5368957120, 320), (5368957131, 1)]
+      0x14003c8df: lea    rax, [rip + 0xd7e152]
+      0x14003c8e6: mov    qword ptr [rbp + 0x2520], rax
+      0x14003c8ed: mov    qword ptr [rbp + 0x2528], 0x23
+      0x14003c8f8: lea    rcx, [rbp + 0x1370]
+      0x14003c8ff: lea    rdx, [rbp + 0x2600]
+      0x14003c906: call   0x140133e20
+      0x14003c90b: nop    
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x14010790a imms_before=[(5369788609, 1)]
+      0x14010790a: lea    rax, [rip + 0xcb3127]
+      0x140107911: mov    qword ptr [rbp + 0x48], rax
+      0x140107915: mov    qword ptr [rbp + 0x50], 0x23
+      0x14010791d: lea    rax, [rbp + 0x48]
+      0x140107921: mov    qword ptr [rbp - 0x50], rax
+      0x140107925: lea    rax, [rip + 0x56d44]
+      0x14010792c: mov    qword ptr [rbp - 0x48], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140108894 imms_before=[(5369792591, 152), (5369792617, 1)]
+      0x140108894: lea    rax, [rip + 0xcb219d]
+      0x14010889b: mov    qword ptr [rbp + 0x48], rax
+      0x14010889f: mov    qword ptr [rbp + 0x50], 0x23
+      0x1401088a7: lea    rax, [rbp + 0x48]
+      0x1401088ab: mov    qword ptr [rbp - 0x50], rax
+      0x1401088af: lea    rax, [rip + 0x55dba]
+      0x1401088b6: mov    qword ptr [rbp - 0x48], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140111c42 imms_before=[]
+      0x140111c42: lea    rax, [rip + 0xca8def]
+      0x140111c49: mov    qword ptr [rbp - 0x28], rax
+      0x140111c4d: mov    qword ptr [rbp - 0x20], 0x23
+      0x140111c55: lea    rax, [rbp - 0x28]
+      0x140111c59: mov    qword ptr [rbp - 0x10], rax
+      0x140111c5d: lea    rax, [rip + 0x4ca0c]
+      0x140111c64: mov    qword ptr [rbp - 8], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140112344 imms_before=[(5369832200, 10)]
+      0x140112344: lea    rax, [rip + 0xca86ed]
+      0x14011234b: mov    qword ptr [rbp + 0x48], rax
+      0x14011234f: mov    qword ptr [rbp + 0x50], 0x23
+      0x140112357: lea    rax, [rbp + 0x48]
+      0x14011235b: mov    qword ptr [rbp - 0x50], rax
+      0x14011235f: lea    rax, [rip + 0x4c30a]
+      0x140112366: mov    qword ptr [rbp - 0x48], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140116fbc imms_before=[(5369851774, 1), (5369851798, 1)]
+      0x140116fbc: lea    rax, [rip + 0xca3a75]
+      0x140116fc3: mov    qword ptr [rbp - 0x10], rax
+      0x140116fc7: mov    qword ptr [rbp - 8], 0x23
+      0x140116fcf: lea    rax, [rbp - 0x10]
+      0x140116fd3: mov    qword ptr [rbp + 0x10], rax
+      0x140116fd7: lea    rax, [rip + 0x47692]
+      0x140116fde: mov    qword ptr [rbp + 0x18], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140118675 imms_before=[(5369857619, 43)]
+      0x140118675: lea    rax, [rip + 0xca23bc]
+      0x14011867c: mov    qword ptr [rbp + 0x100], rax
+      0x140118683: mov    qword ptr [rbp + 0x108], 0x23
+      0x14011868e: mov    qword ptr [rbp + 0xa8], r14
+      0x140118695: lea    rax, [rip + 0x45fd4]
+      0x14011869c: mov    qword ptr [rbp + 0xb0], rax
+      0x1401186a3: lea    rcx, [rip + 0xca2a0b]
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1401fb866 imms_before=[]
+      0x1401fb866: lea    rax, [rip + 0xbbf1cb]
+      0x1401fb86d: mov    qword ptr [rbp + 0x1d0], rax
+      0x1401fb874: mov    qword ptr [rbp + 0x1d8], 0x23
+      0x1401fb87f: lea    rax, [rbp + 0x1d0]
+      0x1401fb886: mov    qword ptr [rbp + 0x180], rax
+      0x1401fb88d: lea    rax, [rip - 0x9d224]
+      0x1401fb894: mov    qword ptr [rbp + 0x188], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1401fc2ce imms_before=[]
+      0x1401fc2ce: lea    rax, [rip + 0xbbe763]
+      0x1401fc2d5: mov    qword ptr [rbp - 0x58], rax
+      0x1401fc2d9: mov    qword ptr [rbp - 0x50], 0x23
+      0x1401fc2e1: lea    rax, [rbp - 0x58]
+      0x1401fc2e5: mov    qword ptr [rbp - 0x40], rax
+      0x1401fc2e9: lea    rax, [rip - 0x9dc80]
+      0x1401fc2f0: mov    qword ptr [rbp - 0x38], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1401fd5be imms_before=[]
+      0x1401fd5be: lea    rax, [rip + 0xbbd473]
+      0x1401fd5c5: mov    qword ptr [rbp + 0x60], rax
+      0x1401fd5c9: mov    qword ptr [rbp + 0x68], 0x23
+      0x1401fd5d1: lea    rax, [rbp + 0x60]
+      0x1401fd5d5: mov    qword ptr [rbp + 0x130], rax
+      0x1401fd5dc: lea    rax, [rip - 0x9ef73]
+      0x1401fd5e3: mov    qword ptr [rbp + 0x138], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1401fe858 imms_before=[(5370800200, 43)]
+      0x1401fe858: lea    rax, [rip + 0xbbc1d9]
+      0x1401fe85f: mov    qword ptr [rbp - 0x50], rax
+      0x1401fe863: mov    qword ptr [rbp - 0x48], 0x23
+      0x1401fe86b: lea    rax, [rbp - 0x50]
+      0x1401fe86f: mov    qword ptr [rbp + 0x50], rax
+      0x1401fe873: lea    rax, [rip - 0xa020a]
+      0x1401fe87a: mov    qword ptr [rbp + 0x58], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140257095 imms_before=[]
+      0x140257095: lea    rax, [rip + 0xb6399c]
+      0x14025709c: mov    qword ptr [rbp + 0x150], rax
+      0x1402570a3: mov    qword ptr [rbp + 0x158], 0x23
+      0x1402570ae: lea    rax, [rbp + 0x150]
+      0x1402570b5: mov    qword ptr [rbp + 0x1e0], rax
+      0x1402570bc: lea    rax, [rip - 0xf8a53]
+      0x1402570c3: mov    qword ptr [rbp + 0x1e8], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140257135 imms_before=[(5371162917, 43)]
+      0x140257135: lea    rax, [rip + 0xb638fc]
+      0x14025713c: mov    qword ptr [rbp + 0x1e0], rax
+      0x140257143: mov    qword ptr [rbp + 0x1e8], 0x23
+      0x14025714e: lea    rax, [rbp + 0x1e0]
+      0x140257155: mov    qword ptr [rbp], rax
+      0x140257159: lea    rax, [rip - 0xf8af0]
+      0x140257160: mov    qword ptr [rbp + 8], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1402571e5 imms_before=[]
+      0x1402571e5: lea    rax, [rip + 0xb6384c]
+      0x1402571ec: mov    qword ptr [rbp + 0x1e0], rax
+      0x1402571f3: mov    qword ptr [rbp + 0x1e8], 0x23
+      0x1402571fe: mov    qword ptr [rbp], rbx
+      0x140257202: mov    qword ptr [rbp + 8], r14
+      0x140257206: lea    rcx, [rip + 0xb63ea8]
+      0x14025720d: lea    r8, [rip + 0xb63ecc]
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x140448469 imms_before=[]
+      0x140448469: lea    rax, [rip + 0x9725c8]
+      0x140448470: mov    qword ptr [rbp + 0x180], rax
+      0x140448477: mov    qword ptr [rbp + 0x188], 0x23
+      0x140448482: lea    rax, [rbp + 0x180]
+      0x140448489: mov    qword ptr [rbp + 0x1e0], rax
+      0x140448490: lea    rax, [rip - 0x2e9e27]
+      0x140448497: mov    qword ptr [rbp + 0x1e8], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x14044a51c imms_before=[]
+      0x14044a51c: lea    rax, [rip + 0x970515]
+      0x14044a523: mov    qword ptr [rbp + 0x180], rax
+      0x14044a52a: mov    qword ptr [rbp + 0x188], 0x23
+      0x14044a535: lea    rax, [rbp + 0x180]
+      0x14044a53c: mov    qword ptr [rbp + 0x1e0], rax
+      0x14044a543: lea    rax, [rip - 0x2ebeda]
+      0x14044a54a: mov    qword ptr [rbp + 0x1e8], rax
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x14044ca26 imms_before=[(5373217250, 1)]
+      0x14044ca26: lea    rax, [rip + 0x96e00b]
+      0x14044ca2d: mov    qword ptr [rbp + 0x960], rax
+      0x14044ca34: mov    qword ptr [rbp + 0x968], 0x23
+      0x14044ca3f: mov    qword ptr [rbp - 0x50], rsi
+      0x14044ca43: lea    rax, [rip - 0x2ee3da]
+      0x14044ca4a: mov    qword ptr [rbp - 0x48], rax
+      0x14044ca4e: mov    byte ptr [rbp + 0xb2f], 1
+  REF delta=0 target=0x140dbaa38 file=0xdb9638 site=0x1404c4fb8 imms_before=[(5373710217, 1)]
+      0x1404c4fb8: lea    rax, [rip + 0x8f5a79]
+      0x1404c4fbf: mov    qword ptr [rbp + 0x560], rax
+      0x1404c4fc6: mov    qword ptr [rbp + 0x568], 0x23
+      0x1404c4fd1: lea    rax, [rbp + 0x560]
+      0x1404c4fd8: mov    qword ptr [rbp + 0xa0], rax
+      0x1404c4fdf: lea    rax, [rip - 0x366976]
+      0x1404c4fe6: mov    qword ptr [rbp + 0xa8], rax
+======================================================================
+FILE 0xdbf120 LEN 24 TEXT 'SolaraV3_loaded_cBlocked'
+  prev byte 0xdbf11f = 0x5 (5)  next byte 0xdbf138 = 0x0
+  REF delta=0 target=0x140dc0520 file=0xdbf120 site=0x14022bb05 imms_before=[(5370985156, 624)]
+      0x14022bb05: movdqa xmm6, xmmword ptr [rip + 0xb94a13]
+      0x14022bb0d: mov    rcx, rdi
+      0x14022bb10: mov    rdx, rbx
+      0x14022bb13: call   0x140029a50
+      0x14022bb18: nop    
+      0x14022bb19: cmp    qword ptr [rbp - 0x58], 0
+      0x14022bb1e: je     0x14022bdbe
+======================================================================
+FILE 0xdbff77 LEN 68 TEXT 'C. Scripts in autoexec run automatically every time Solara attaches.'
+  prev byte 0xdbff76 = 0xc0 (192)  next byte 0xdbffbb = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdc004e LEN 68 TEXT 'C. Scripts in autoexec run automatically every time Solara attaches.'
+  prev byte 0xdc004d = 0xc0 (192)  next byte 0xdc0092 = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdc0193 LEN 68 TEXT 'C. Scripts in autoexec run automatically every time Solara attaches.'
+  prev byte 0xdc0192 = 0xc0 (192)  next byte 0xdc01d7 = 0x0
+  REF delta=-4 target=0x140dc158f file=0xdc018f site=0x14020ad48 imms_before=[]
+      0x14020ad48: lea    rdx, [rip + 0xbb6840]
+      0x14020ad4f: lea    rcx, [rbp + 0xcf0]
+      0x14020ad56: lea    r8, [rbp + 0xed0]
+      0x14020ad5d: call   0x1401ee020
+      0x14020ad62: nop    
+      0x14020ad63: mov    rdx, qword ptr [rbp + 0xdb0]
+      0x14020ad6a: test   rdx, rdx
+======================================================================
+FILE 0xdc08e9 LEN 12 TEXT 'solara_post '
+  prev byte 0xdc08e8 = 0xc (12)  next byte 0xdc08f5 = 0xc0
+  REF delta=-1 target=0x140dc1ce8 file=0xdc08e8 site=0x14021c43c imms_before=[]
+      0x14021c43c: lea    rdx, [rip + 0xba58a5]
+      0x14021c443: lea    rcx, [rbp + 0x70]
+      0x14021c447: lea    r8, [rbp + 0x1d0]
+      0x14021c44e: call   0x140cfd1d0
+      0x14021c453: nop    
+      0x14021c454: mov    rax, qword ptr [rbp + 0x70]
+      0x14021c458: mov    qword ptr [rbp + 0x3b0], rax
+======================================================================
+FILE 0xdc0931 LEN 12 TEXT 'solara_post '
+  prev byte 0xdc0930 = 0xc (12)  next byte 0xdc093d = 0xc0
+  REF delta=-1 target=0x140dc1d30 file=0xdc0930 site=0x14021cffa imms_before=[]
+      0x14021cffa: lea    rdx, [rip + 0xba4d2f]
+      0x14021d001: lea    rcx, [rbp + 0x70]
+      0x14021d005: lea    r8, [rbp + 0x1d0]
+      0x14021d00c: call   0x140cfd1d0
+      0x14021d011: nop    
+      0x14021d012: mov    rax, qword ptr [rbp + 0x70]
+      0x14021d016: mov    qword ptr [rbp + 0x398], rax
+======================================================================
+FILE 0xdc0961 LEN 12 TEXT 'solara_post '
+  prev byte 0xdc0960 = 0xc (12)  next byte 0xdc096d = 0xc0
+  REF delta=-1 target=0x140dc1d60 file=0xdc0960 site=0x14021d338 imms_before=[]
+      0x14021d338: lea    rdx, [rip + 0xba4a21]
+      0x14021d33f: lea    rcx, [rbp + 0x70]
+      0x14021d343: lea    r8, [rbp + 0x1d0]
+      0x14021d34a: call   0x140cfd1d0
+      0x14021d34f: nop    
+      0x14021d350: mov    rax, qword ptr [rbp + 0x70]
+      0x14021d354: mov    qword ptr [rbp + 0x398], rax
+======================================================================
+FILE 0xdc0996 LEN 88 TEXT 'Solara\'s local server rejected this session. Please restart Solara.solara_post: 401 "B" '
+  prev byte 0xdc0995 = 0x0 (0)  next byte 0xdc09ee = 0xe2
+  REF delta=0 target=0x140dc1d96 file=0xdc0996 site=0x14021d400 imms_before=[(5370926025, 1)]
+      0x14021d400: movups xmm0, xmmword ptr [rip + 0xba498f]
+      0x14021d407: movups xmmword ptr [rax], xmm0
+      0x14021d40a: mov    dword ptr [rax + 0x3f], 0x2e617261
+      0x14021d411: movabs rdi, 0x8000000000000005
+      0x14021d41b: mov    r14d, 0x43
+      0x14021d421: mov    rcx, qword ptr [rbp + 0x3b0]
+      0x14021d428: mov    rdx, qword ptr [rbp + 0x3a8]
+======================================================================
+FILE 0xdc0a0e LEN 16 TEXT 'Solara returned '
+  prev byte 0xdc0a0d = 0x10 (16)  next byte 0xdc0a1e = 0xc0
+  REF delta=-1 target=0x140dc1e0d file=0xdc0a0d site=0x14021d16e imms_before=[(5370925381, 6)]
+      0x14021d16e: lea    rdx, [rip + 0xba4c98]
+      0x14021d175: lea    rcx, [rbp + 0x1d0]
+      0x14021d17c: lea    r8, [rbp + 0x70]
+      0x14021d180: call   0x140cfd1d0
+      0x14021d185: nop    
+      0x14021d186: mov    r15, qword ptr [rbp + 0x1d0]
+      0x14021d18d: mov    rbx, qword ptr [rbp + 0x1d8]
+======================================================================
+FILE 0xdc0a46 LEN 12 TEXT 'solara_post '
+  prev byte 0xdc0a45 = 0xc (12)  next byte 0xdc0a52 = 0xc0
+  REF delta=-1 target=0x140dc1e45 file=0xdc0a45 site=0x14021ca75 imms_before=[(5370923561, 1), (5370923570, 1)]
+      0x14021ca75: lea    rdx, [rip + 0xba53c9]
+      0x14021ca7c: lea    rdi, [rbp + 0x70]
+      0x14021ca80: lea    r8, [rbp + 0x1d0]
+      0x14021ca87: mov    rcx, rdi
+      0x14021ca8a: call   0x140cfd1d0
+      0x14021ca8f: nop    
+      0x14021ca90: mov    rax, qword ptr [rbp + 0x70]
+======================================================================
+FILE 0xdc0b13 LEN 9 TEXT 'Solara V3'
+  prev byte 0xdc0b12 = 0x0 (0)  next byte 0xdc0b1c = 0x1f
+  REF delta=0 target=0x140dc1f13 file=0xdc0b13 site=0x14021f584 imms_before=[(5370934586, 16), (5370934607, 20), (5370934625, 20)]
+      0x14021f584: lea    rcx, [rip + 0xba2988]
+      0x14021f58b: mov    qword ptr [rbp + 0x9c0], rcx
+      0x14021f592: mov    qword ptr [rbp + 0x9c8], 9
+      0x14021f59d: mov    qword ptr [rbp + 0x9d0], rax
+      0x14021f5a4: mov    qword ptr [rbp + 0x9e8], rax
+      0x14021f5ab: mov    qword ptr [rbp + 0xa00], rax
+      0x14021f5b2: mov    qword ptr [rbp + 0xa18], rax
+  REF delta=0 target=0x140dc1f13 file=0xdc0b13 site=0x14021f5f0 imms_before=[]
+      0x14021f5f0: lea    rax, [rip + 0xba291c]
+      0x14021f5f7: mov    qword ptr [rbp - 0x18], rax
+      0x14021f5fb: mov    qword ptr [rbp - 0x10], 9
+      0x14021f603: mov    qword ptr [rbp - 8], rsi
+      0x14021f607: movups xmmword ptr [rbp], xmm0
+      0x14021f60b: movabs rax, 0x8000000000000001
+      0x14021f615: mov    qword ptr [rbp + 0x10], rax
+======================================================================
+FILE 0xdc0e0b LEN 12 TEXT 'SolaraV3.exe'
+  prev byte 0xdc0e0a = 0x0 (0)  next byte 0xdc0e17 = 0x0
+  REF delta=0 target=0x140dc220b file=0xdc0e0b site=0x140234f94 imms_before=[(5371023243, 12)]
+      0x140234f94: lea    r9, [rip + 0xb8d270]
+      0x140234f9b: lea    rcx, [rbp + 0xf0]
+      0x140234fa2: mov    qword ptr [rbp + 0x1a8], rdx
+      0x140234fa9: call   0x140cd7f40
+      0x140234fae: nop    
+      0x140234faf: mov    rdx, qword ptr [rbp + 0x1b0]
+      0x140234fb6: test   rdx, rdx
+  FAT PAIRS: ['0xdc0e18']
+======================================================================
+FILE 0xdc0ed8 LEN 73 TEXT 'updater:ui-readyslaunchSolaraV3.dllSLaunch.exesolara-mcp.exemanifest.json'
+  prev byte 0xdc0ed7 = 0x0 (0)  next byte 0xdc0f21 = 0x0
+  REF delta=0 target=0x140dc22d8 file=0xdc0ed8 site=0x140228a5b imms_before=[]
+      0x140228a5b: lea    r8, [rip + 0xb99876]
+      0x140228a62: lea    rcx, [rbp + 0x730]
+      0x140228a69: mov    r9d, 0x10
+      0x140228a6f: mov    rdx, rdi
+      0x140228a72: call   0x14018ceb0
+      0x140228a77: nop    
+      0x140228a78: movabs rax, 0x8000000000000023
+======================================================================
+FILE 0xdc1298 LEN 115 TEXT 'copy_dll: canonical DLL missing, seeding from bundled resourcecopy_dll: no bundled DLL eitherSolaraV3.dll not found'
+  prev byte 0xdc1297 = 0x0 (0)  next byte 0xdc130b = 0x10
+  REF delta=0 target=0x140dc2698 file=0xdc1298 site=0x14022b271 imms_before=[]
+      0x14022b271: lea    rcx, [rip + 0xb97420]
+      0x14022b278: mov    edx, 0x3e
+      0x14022b27d: call   0x14002cb50
+      0x14022b282: nop    
+      0x14022b283: mov    rax, qword ptr [r15 + 0x88]
+      0x14022b28a: mov    rcx, qword ptr [rax + 0x1370]
+      0x14022b291: add    rcx, 0x10
+======================================================================
+FILE 0xdc130c LEN 16 TEXT 'SolaraV3_loaded_'
+  prev byte 0xdc130b = 0x10 (16)  next byte 0xdc131c = 0xc0
+  REF delta=-1 target=0x140dc270b file=0xdc130b site=0x14022b7e6 imms_before=[(5370984346, 15), (5370984360, 1)]
+      0x14022b7e6: lea    rdx, [rip + 0xb96f1e]
+      0x14022b7ed: lea    rcx, [rbp + 0xeb8]
+      0x14022b7f4: lea    r8, [rbp + 0x460]
+      0x14022b7fb: call   0x140cfd1d0
+      0x14022b800: nop    
+      0x14022b801: mov    r9, qword ptr [rbp + 0xec0]
+      0x14022b808: mov    rax, qword ptr [rbp + 0xec8]
+======================================================================
+FILE 0xdf2518 LEN 55 TEXT 'showChangelogAfterUpdatebindllsolara-mcpsrc\\mcp_docs.rs'
+  prev byte 0xdf2517 = 0x0 (0)  next byte 0xdf254f = 0x0
+  REF delta=0 target=0x140df3918 file=0xdf2518 site=0x14023590e imms_before=[]
+      0x14023590e: lea    r8, [rip + 0xbbe003]
+      0x140235915: lea    rcx, [rbp - 0x58]
+      0x140235919: mov    r9d, 0x18
+      0x14023591f: call   0x1401a8580
+      0x140235924: nop    
+      0x140235925: movabs rax, 0x8000000000000005
+      0x14023592f: cmp    qword ptr [rbp - 0x58], rax
+======================================================================
+FILE 0xdf261f LEN 28 TEXT 'no Solara domains configured'
+  prev byte 0xdf261e = 0x0 (0)  next byte 0xdf263b = 0x0
+  REF delta=0 target=0x140df3a1f file=0xdf261f site=0x1401fffe6 imms_before=[(5370806211, 28), (5370806216, 1)]
+      0x1401fffe6: movups xmm0, xmmword ptr [rip + 0xbf3a32]
+      0x1401fffed: movups xmmword ptr [rax], xmm0
+      0x1401ffff0: mov    rdx, qword ptr [rbp + 0xff0]
+      0x1401ffff7: mov    qword ptr [rdx + 0x60], 0x1c
+      0x1401fffff: mov    qword ptr [rdx + 0x68], rax
+      0x140200003: mov    qword ptr [rdx + 0x70], 0x1c
+      0x14020000b: lea    rax, [rip + 0xbc1f6e]
+======================================================================
+FILE 0xdf2710 LEN 134 TEXT 'SOLARA_BOOTSTRAPPEREnvironmentmigration: removed SOLARA_BOOTSTRAPPER from user environment+migration: could not open Environment key: '
+  prev byte 0xdf270f = 0x0 (0)  next byte 0xdf2796 = 0xc0
+  REF delta=0 target=0x140df3b10 file=0xdf2710 site=0x14023737d imms_before=[]
+      0x14023737d: lea    rsi, [rip + 0xbbc78c]
+      0x140237384: mov    qword ptr [rbp - 0x10], rsi
+      0x140237388: mov    qword ptr [rbp - 8], 0x13
+      0x140237390: mov    edx, 0x13
+      0x140237395: mov    rcx, rsi
+      0x140237398: call   0x140ceb310
+      0x14023739d: test   rax, rax
+  REF delta=0 target=0x140df3b10 file=0xdf2710 site=0x140237c09 imms_before=[]
+      0x140237c09: lea    rdx, [rip + 0xbbbf00]
+      0x140237c10: mov    r8d, 0x13
+      0x140237c16: mov    rcx, rbx
+      0x140237c19: call   0x140ce50b0
+      0x140237c1e: mov    rax, qword ptr [rbp - 0x50]
+      0x140237c22: mov    qword ptr [rbp + 0x180], rax
+      0x140237c29: cmp    rax, r14
+  REF delta=0 target=0x140df3b10 file=0xdf2710 site=0x140238725 imms_before=[(5371037397, 1)]
+      0x140238725: lea    rdx, [rip + 0xbbb3e4]
+      0x14023872c: lea    rcx, [rbp - 0x58]
+      0x140238730: mov    r8d, 0x13
+      0x140238736: call   0x140ce50b0
+      0x14023873b: mov    rdx, qword ptr [rbp - 0x58]
+      0x14023873f: mov    rax, rdx
+      0x140238742: neg    rax
+======================================================================
+FILE 0xdf28c0 LEN 134 TEXT 'migration: SOLARA_BOOTSTRAPPER not set; marking donelegacyBootstrapMigrationDoneEastNorthNorthEastNorthWestSouthSouthEastSouthWestWest'
+  prev byte 0xdf28bf = 0x0 (0)  next byte 0xdf2946 = 0x0
+  REF delta=0 target=0x140df3cc0 file=0xdf28c0 site=0x140237ca4 imms_before=[(5371034722, 104), (5371034781, 1)]
+      0x140237ca4: lea    rcx, [rip + 0xbbc015]
+      0x140237cab: mov    edx, 0x34
+      0x140237cb0: call   0x14002cb50
+      0x140237cb5: nop    
+      0x140237cb6: mov    byte ptr [rbp + 0x18f], 1
+      0x140237cbd: mov    rcx, rdi
+      0x140237cc0: call   0x140238700
+======================================================================
+FILE 0xdfe3d0 LEN 24 TEXT 'infowarnerrorprintsolara'
+  prev byte 0xdfe3cf = 0x0 (0)  next byte 0xdfe3e8 = 0xa0
+  REF delta=0 target=0x140dff7d0 file=0xdfe3d0 site=0x140393bb8 imms_before=[(5372459895, 1), (5372459921, 1)]
+      0x140393bb8: lea    rbx, [rip + 0xa6bc11]
+      0x140393bbf: jmp    0x140393aad
+      0x140393bc4: lea    rbx, [rip + 0xa6bc0d]
+      0x140393bcb: jmp    0x140393aa8
+      0x140393bd0: mov    ecx, 8
+      0x140393bd5: mov    edx, 0x60
+      0x140393bda: call   0x140d4aad1
+  REF delta=4 target=0x140dff7d4 file=0xdfe3d4 site=0x140393a80 imms_before=[(5372459621, 4)]
+      0x140393a80: lea    rbx, [rip + 0xa6bd4d]
+      0x140393a87: jmp    0x140393aad
+      0x140393a89: mov    eax, 0x6f727265
+      0x140393a8e: xor    eax, dword ptr [r8]
+      0x140393a91: movzx  ecx, byte ptr [r8 + 4]
+      0x140393a96: xor    ecx, 0x72
+      0x140393a99: or     ecx, eax
+  REF delta=4 target=0x140dff7d4 file=0xdfe3d4 site=0x1403943fa imms_before=[(5372462065, 6)]
+      0x1403943fa: lea    rdx, [rip + 0xa6b3d3]
+      0x140394401: lea    r9, [rip + 0xa6b3da]
+      0x140394408: lea    rcx, [rbp + 0x20]
+      0x14039440c: mov    r8d, 4
+      0x140394412: call   0x140394ea0
+      0x140394417: nop    
+      0x140394418: mov    rdi, qword ptr [rbp + 0xe0]
+======================================================================
+FILE 0xdfe441 LEN 63 TEXT '> lines: this client printed faster than Solara could take them'
+  prev byte 0xdfe440 = 0xc0 (192)  next byte 0xdfe480 = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xdfe549 LEN 40 TEXT 'pid$source must be game or solara, not "'
+  prev byte 0xdfe548 = 0x0 (0)  next byte 0xdfe571 = 0xc0
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x14038bb15 imms_before=[(5372426953, 1), (5372426972, 100), (5372426981, 3), (5372427006, 3), (5372427017, 1), (5372427024, 3)]
+      0x14038bb15: lea    rcx, [rip + 0xa73e2d]
+      0x14038bb1c: mov    r8, r14
+      0x14038bb1f: call   0x140c92be0
+      0x14038bb24: nop    
+      0x14038bb25: lea    rbx, [rbp - 0x50]
+      0x14038bb29: test   rax, rax
+      0x14038bb2c: jne    0x14038bb35
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x140395a54 imms_before=[(5372467772, 1)]
+      0x140395a54: lea    rcx, [rip + 0xa69eee]
+      0x140395a5b: mov    edx, 3
+      0x140395a60: mov    r8, rbx
+      0x140395a63: call   0x140c92be0
+      0x140395a68: test   rax, rax
+      0x140395a6b: je     0x140395a7e
+      0x140395a6d: lea    rcx, [rbp + 0x88]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403f9b73 imms_before=[]
+      0x1403f9b73: lea    rcx, [rip + 0xa05dcf]
+      0x1403f9b7a: mov    edx, 3
+      0x1403f9b7f: mov    r8, rbx
+      0x1403f9b82: call   0x140c92be0
+      0x1403f9b87: test   rax, rax
+      0x1403f9b8a: jne    0x1403f9b93
+      0x1403f9b8c: mov    rax, qword ptr [rip + 0xed51d5]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403f9bb4 imms_before=[(5372877690, 3)]
+      0x1403f9bb4: lea    rcx, [rip + 0xa05d8e]
+      0x1403f9bbb: mov    edx, 3
+      0x1403f9bc0: mov    r8, rdi
+      0x1403f9bc3: call   0x140c92be0
+      0x1403f9bc8: test   rax, rax
+      0x1403f9bcb: jne    0x1403f9bd4
+      0x1403f9bcd: mov    rax, qword ptr [rip + 0xed5194]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403f9c24 imms_before=[]
+      0x1403f9c24: lea    rbx, [rip + 0xa05d1e]
+      0x1403f9c2b: mov    r12, qword ptr [rip + 0xed5136]
+      0x1403f9c32: jmp    0x1403f9c58
+      0x1403f9c34: nop    word ptr cs:[rax + rax]
+      0x1403f9c40: xor    eax, eax
+      0x1403f9c42: xor    ecx, ecx
+      0x1403f9c44: movzx  eax, al
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa17a imms_before=[]
+      0x1403fa17a: lea    rcx, [rip + 0xa057c8]
+      0x1403fa181: mov    edx, 3
+      0x1403fa186: call   0x140c92be0
+      0x1403fa18b: test   rax, rax
+      0x1403fa18e: jne    0x1403fa197
+      0x1403fa190: mov    rax, qword ptr [rip + 0xed4bd1]
+      0x1403fa197: movabs r13, 0x8000000000000002
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa1b3 imms_before=[(5372879233, 3)]
+      0x1403fa1b3: lea    rcx, [rip + 0xa0578f]
+      0x1403fa1ba: mov    edx, 3
+      0x1403fa1bf: mov    r8, rbx
+      0x1403fa1c2: call   0x140c92be0
+      0x1403fa1c7: test   rax, rax
+      0x1403fa1ca: jne    0x1403fa1d3
+      0x1403fa1cc: mov    rax, qword ptr [rip + 0xed4b95]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa1fa imms_before=[(5372879290, 3)]
+      0x1403fa1fa: lea    rcx, [rip + 0xa05748]
+      0x1403fa201: mov    edx, 3
+      0x1403fa206: mov    r8, rdi
+      0x1403fa209: call   0x140c92be0
+      0x1403fa20e: test   rax, rax
+      0x1403fa211: jne    0x1403fa21a
+      0x1403fa213: mov    rax, qword ptr [rip + 0xed4b4e]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa234 imms_before=[(5372879361, 3)]
+      0x1403fa234: lea    rcx, [rip + 0xa0570e]
+      0x1403fa23b: mov    edx, 3
+      0x1403fa240: mov    r8, r15
+      0x1403fa243: call   0x140c92be0
+      0x1403fa248: test   rax, rax
+      0x1403fa24b: jne    0x1403fa254
+      0x1403fa24d: mov    rax, qword ptr [rip + 0xed4b14]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa289 imms_before=[]
+      0x1403fa289: lea    rcx, [rip + 0xa056b9]
+      0x1403fa290: mov    edx, 3
+      0x1403fa295: mov    qword ptr [rsp + 0x28], r8
+      0x1403fa29a: call   0x140c92be0
+      0x1403fa29f: test   rax, rax
+      0x1403fa2a2: jne    0x1403fa2ab
+      0x1403fa2a4: mov    rax, qword ptr [rip + 0xed4abd]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa2ca imms_before=[(5372879504, 3)]
+      0x1403fa2ca: lea    rcx, [rip + 0xa05678]
+      0x1403fa2d1: mov    edx, 3
+      0x1403fa2d6: mov    r8, r15
+      0x1403fa2d9: call   0x140c92be0
+      0x1403fa2de: test   rax, rax
+      0x1403fa2e1: jne    0x1403fa2ea
+      0x1403fa2e3: mov    rax, qword ptr [rip + 0xed4a7e]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa318 imms_before=[(5372879560, 229), (5372879569, 3)]
+      0x1403fa318: lea    rcx, [rip + 0xa0562a]
+      0x1403fa31f: mov    edx, 3
+      0x1403fa324: mov    r8, rdi
+      0x1403fa327: call   0x140c92be0
+      0x1403fa32c: test   rax, rax
+      0x1403fa32f: movabs r13, 0x8000000000000002
+      0x1403fa339: jne    0x1403fa342
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa359 imms_before=[(5372879647, 3)]
+      0x1403fa359: lea    rcx, [rip + 0xa055e9]
+      0x1403fa360: mov    edx, 3
+      0x1403fa365: mov    r8, rbx
+      0x1403fa368: call   0x140c92be0
+      0x1403fa36d: test   rax, rax
+      0x1403fa370: jne    0x1403fa379
+      0x1403fa372: mov    rax, qword ptr [rip + 0xed49ef]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa3bc imms_before=[]
+      0x1403fa3bc: lea    rcx, [rip + 0xa05586]
+      0x1403fa3c3: mov    edx, 3
+      0x1403fa3c8: mov    r8, r12
+      0x1403fa3cb: call   0x140c92be0
+      0x1403fa3d0: test   rax, rax
+      0x1403fa3d3: jne    0x1403fa3dc
+      0x1403fa3d5: mov    rax, qword ptr [rip + 0xed498c]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fa3fe imms_before=[(5372879811, 3)]
+      0x1403fa3fe: lea    rcx, [rip + 0xa05544]
+      0x1403fa405: mov    edx, 3
+      0x1403fa40a: mov    r8, r13
+      0x1403fa40d: call   0x140c92be0
+      0x1403fa412: test   rax, rax
+      0x1403fa415: jne    0x1403fa41e
+      0x1403fa417: mov    rax, qword ptr [rip + 0xed494a]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fcb42 imms_before=[(5372889895, 1)]
+      0x1403fcb42: lea    rbx, [rip + 0xa02e00]
+      0x1403fcb49: movabs r14, 0x8000000000000002
+      0x1403fcb53: mov    rdi, qword ptr [rbp + 0x38]
+      0x1403fcb57: jmp    0x1403fcba4
+      0x1403fcb59: nop    dword ptr [rax]
+      0x1403fcb60: mov    r12, rax
+      0x1403fcb63: mov    rax, qword ptr [rbp - 0x10]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fcdb6 imms_before=[(5372890475, 1), (5372890486, 1), (5372890499, 1), (5372890518, 1)]
+      0x1403fcdb6: lea    rbx, [rip + 0xa02b8c]
+      0x1403fcdbd: mov    r13, qword ptr [rip + 0xed1fa4]
+      0x1403fcdc4: lea    r14, [rbp - 0x50]
+      0x1403fcdc8: jmp    0x1403fce0b
+      0x1403fcdca: nop    word ptr [rax + rax]
+      0x1403fcdd0: mov    rdi, rax
+      0x1403fcdd3: mov    rax, qword ptr [rbp - 0x10]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fd0e8 imms_before=[(5372891363, 3)]
+      0x1403fd0e8: lea    rcx, [rip + 0xa0285a]
+      0x1403fd0ef: mov    qword ptr [rbp + 0x30], r8
+      0x1403fd0f3: call   0x140c92be0
+      0x1403fd0f8: nop    
+      0x1403fd0f9: test   rax, rax
+      0x1403fd0fc: jne    0x1403fd105
+      0x1403fd0fe: mov    rax, qword ptr [rip + 0xed1c63]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fd12b imms_before=[(5372891430, 3)]
+      0x1403fd12b: lea    rcx, [rip + 0xa02817]
+      0x1403fd132: mov    r8, r14
+      0x1403fd135: call   0x140c92be0
+      0x1403fd13a: nop    
+      0x1403fd13b: test   rax, rax
+      0x1403fd13e: jne    0x1403fd147
+      0x1403fd140: mov    rax, qword ptr [rip + 0xed1c21]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fd1b1 imms_before=[(5372891564, 3)]
+      0x1403fd1b1: lea    rcx, [rip + 0xa02791]
+      0x1403fd1b8: mov    r8, rbx
+      0x1403fd1bb: call   0x140c92be0
+      0x1403fd1c0: nop    
+      0x1403fd1c1: test   rax, rax
+      0x1403fd1c4: jne    0x1403fd1cd
+      0x1403fd1c6: mov    rax, qword ptr [rip + 0xed1b9b]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1403fd1ef imms_before=[(5372891564, 3), (5372891626, 3)]
+      0x1403fd1ef: lea    rcx, [rip + 0xa02753]
+      0x1403fd1f6: mov    r8, rdi
+      0x1403fd1f9: call   0x140c92be0
+      0x1403fd1fe: nop    
+      0x1403fd1ff: test   rax, rax
+      0x1403fd202: jne    0x1403fd20b
+      0x1403fd204: mov    rax, qword ptr [rip + 0xed1b5d]
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1404000be imms_before=[(5372903609, 3)]
+      0x1404000be: lea    rcx, [rip + 0x9ff884]
+      0x1404000c5: call   0x140c92be0
+      0x1404000ca: test   rax, rax
+      0x1404000cd: jne    0x1404000d6
+      0x1404000cf: mov    rax, qword ptr [rip + 0xecec92]
+      0x1404000d6: movabs rcx, 0x8000000000000002
+      0x1404000e0: cmp    qword ptr [rax], rcx
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1404000fb imms_before=[(5372903609, 3), (5372903670, 3)]
+      0x1404000fb: lea    rcx, [rip + 0x9ff847]
+      0x140400102: mov    r8, qword ptr [rsp + 0x40]
+      0x140400107: call   0x140c92be0
+      0x14040010c: test   rax, rax
+      0x14040010f: jne    0x140400118
+      0x140400111: mov    rax, qword ptr [rip + 0xecec50]
+      0x140400118: movabs rcx, 0x8000000000000002
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x140400189 imms_before=[(5372903760, 2), (5372903766, 1), (5372903776, 2), (5372903812, 3)]
+      0x140400189: lea    rcx, [rip + 0x9ff7b9]
+      0x140400190: mov    r8, r15
+      0x140400193: call   0x140c92be0
+      0x140400198: test   rax, rax
+      0x14040019b: jne    0x1404001a4
+      0x14040019d: mov    rax, qword ptr [rip + 0xecebc4]
+      0x1404001a4: movabs rcx, 0x8000000000000002
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1404001c2 imms_before=[(5372903812, 3), (5372903869, 3)]
+      0x1404001c2: lea    rcx, [rip + 0x9ff780]
+      0x1404001c9: mov    r8, rbx
+      0x1404001cc: call   0x140c92be0
+      0x1404001d1: test   rax, rax
+      0x1404001d4: jne    0x1404001dd
+      0x1404001d6: mov    rax, qword ptr [rip + 0xeceb8b]
+      0x1404001dd: movabs rcx, 0x8000000000000002
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x140400269 imms_before=[]
+      0x140400269: lea    rcx, [rip + 0x9ff6d9]
+      0x140400270: mov    r8, r15
+      0x140400273: call   0x140c92be0
+      0x140400278: test   rax, rax
+      0x14040027b: jne    0x140400284
+      0x14040027d: mov    rax, qword ptr [rip + 0xeceae4]
+      0x140400284: movabs rcx, 0x8000000000000002
+  REF delta=0 target=0x140dff949 file=0xdfe549 site=0x1404002a2 imms_before=[(5372904036, 3), (5372904093, 3)]
+      0x1404002a2: lea    rcx, [rip + 0x9ff6a0]
+      0x1404002a9: mov    r8, rbx
+      0x1404002ac: call   0x140c92be0
+      0x1404002b1: test   rax, rax
+      0x1404002b4: jne    0x1404002bd
+      0x1404002b6: mov    rax, qword ptr [rip + 0xeceaab]
+      0x1404002bd: movabs rcx, 0x8000000000000002
+  REF delta=3 target=0x140dff94c file=0xdfe54c site=0x140395b04 imms_before=[]
+      0x140395b04: lea    rdx, [rip + 0xa69e41]
+      0x140395b0b: lea    rcx, [rbp - 0x50]
+      0x140395b0f: lea    r8, [rbp + 0x200]
+      0x140395b16: call   0x140cfd1d0
+      0x140395b1b: nop    
+      0x140395b1c: mov    rax, qword ptr [rbp - 0x40]
+      0x140395b20: mov    qword ptr [r12 + 0x18], rax
+======================================================================
+FILE 0xe04550 LEN 131 TEXT 'The user did not allow this connection in Solara.connection not approvedserverall branches are disabled and there is no else branch'
+  prev byte 0xe0454f = 0x0 (0)  next byte 0xe045d3 = 0x0
+  REF delta=0 target=0x140e05950 file=0xe04550 site=0x140449788 imms_before=[]
+      0x140449788: lea    r8, [rip + 0x9bc1c1]
+      0x14044978f: mov    r9d, 0x31
+      0x140449795: mov    rcx, rdi
+      0x140449798: call   0x14010b800
+      0x14044979d: nop    
+      0x14044979e: mov    r14, qword ptr [rbp + 0x2d0]
+      0x1404497a5: mov    qword ptr [r14 + 0x2e8], rbx
+======================================================================
+FILE 0xe046f9 LEN 45 TEXT 'Too many MCP clients are connected to Solara.'
+  prev byte 0xe046f8 = 0x0 (0)  next byte 0xe04726 = 0x0
+  REF delta=0 target=0x140e05af9 file=0xe046f9 site=0x140447ebb imms_before=[]
+      0x140447ebb: lea    r8, [rip + 0x9bdc37]
+      0x140447ec2: mov    r9d, 0x2d
+      0x140447ec8: mov    rcx, rbx
+      0x140447ecb: xor    edx, edx
+      0x140447ecd: call   0x14010b800
+      0x140447ed2: nop    
+      0x140447ed3: mov    rax, qword ptr [rbp + 0x2c8]
+======================================================================
+FILE 0xe049d9 LEN 12 TEXT 'solara_post '
+  prev byte 0xe049d8 = 0xc (12)  next byte 0xe049e5 = 0xc0
+  REF delta=-1 target=0x140e05dd8 file=0xe049d8 site=0x14055f783 imms_before=[]
+      0x14055f783: lea    rdx, [rip + 0x8a664e]
+      0x14055f78a: lea    rcx, [rbp + 0x200]
+      0x14055f791: lea    r8, [rbp + 0x3b0]
+      0x14055f798: call   0x140cfd1d0
+      0x14055f79d: nop    
+      0x14055f79e: mov    rax, qword ptr [rbp + 0x200]
+      0x14055f7a5: mov    qword ptr [rbp + 0x640], rax
+======================================================================
+FILE 0xe04a21 LEN 12 TEXT 'solara_post '
+  prev byte 0xe04a20 = 0xc (12)  next byte 0xe04a2d = 0xc0
+  REF delta=-1 target=0x140e05e20 file=0xe04a20 site=0x14055ff3d imms_before=[]
+      0x14055ff3d: lea    rdx, [rip + 0x8a5edc]
+      0x14055ff44: lea    rcx, [rbp + 0x200]
+      0x14055ff4b: lea    r8, [rbp + 0x3b0]
+      0x14055ff52: call   0x140cfd1d0
+      0x14055ff57: nop    
+      0x14055ff58: mov    rax, qword ptr [rbp + 0x200]
+      0x14055ff5f: mov    qword ptr [rbp + 0x618], rax
+======================================================================
+FILE 0xe04a51 LEN 12 TEXT 'solara_post '
+  prev byte 0xe04a50 = 0xc (12)  next byte 0xe04a5d = 0xc0
+  REF delta=-1 target=0x140e05e50 file=0xe04a50 site=0x1405602d8 imms_before=[]
+      0x1405602d8: lea    rdx, [rip + 0x8a5b71]
+      0x1405602df: lea    rcx, [rbp + 0x200]
+      0x1405602e6: lea    r8, [rbp + 0x3b0]
+      0x1405602ed: call   0x140cfd1d0
+      0x1405602f2: nop    
+      0x1405602f3: mov    rax, qword ptr [rbp + 0x200]
+      0x1405602fa: mov    qword ptr [rbp + 0x618], rax
+======================================================================
+FILE 0xe04a86 LEN 88 TEXT 'Solara\'s local server rejected this session. Please restart Solara.solara_post: 401 "B" '
+  prev byte 0xe04a85 = 0x0 (0)  next byte 0xe04ade = 0xe2
+  REF delta=0 target=0x140e05e86 file=0xe04a86 site=0x1405603a9 imms_before=[(5374346098, 1)]
+      0x1405603a9: movups xmm0, xmmword ptr [rip + 0x8a5ad6]
+      0x1405603b0: movups xmmword ptr [rax], xmm0
+      0x1405603b3: mov    dword ptr [rax + 0x3f], 0x2e617261
+      0x1405603ba: movq   xmm6, r14
+      0x1405603bf: movabs rsi, 0x8000000000000005
+      0x1405603c9: mov    rdi, qword ptr [rbp + 0x660]
+      0x1405603d0: mov    r12, qword ptr [rbp + 0x648]
+======================================================================
+FILE 0xe04afe LEN 16 TEXT 'Solara returned '
+  prev byte 0xe04afd = 0x10 (16)  next byte 0xe04b0e = 0xc0
+  REF delta=-1 target=0x140e05efd file=0xe04afd site=0x1405600b4 imms_before=[(5374345316, 6), (5374345321, 1)]
+      0x1405600b4: lea    rdx, [rip + 0x8a5e42]
+      0x1405600bb: lea    rcx, [rbp + 0x3b0]
+      0x1405600c2: lea    r8, [rbp + 0x200]
+      0x1405600c9: call   0x140cfd1d0
+      0x1405600ce: nop    
+      0x1405600cf: mov    r14, qword ptr [rbp + 0x3b0]
+      0x1405600d6: mov    rbx, qword ptr [rbp + 0x3b8]
+======================================================================
+FILE 0xe04b59 LEN 12 TEXT 'solara_post '
+  prev byte 0xe04b58 = 0xc (12)  next byte 0xe04b65 = 0xc0
+  REF delta=-1 target=0x140e05f58 file=0xe04b58 site=0x14055f9f8 imms_before=[]
+      0x14055f9f8: lea    rdx, [rip + 0x8a6559]
+      0x14055f9ff: lea    rsi, [rbp + 0x200]
+      0x14055fa06: lea    r8, [rbp + 0x3b0]
+      0x14055fa0d: mov    rcx, rsi
+      0x14055fa10: call   0x140cfd1d0
+      0x14055fa15: nop    
+      0x14055fa16: mov    rax, qword ptr [rbp + 0x200]
+======================================================================
+FILE 0xe04c30 LEN 21 TEXT 'solara-theme.jsonjson'
+  prev byte 0xe04c2f = 0x0 (0)  next byte 0xe04c45 = 0x0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xe04c68 LEN 12 TEXT 'Solara theme'
+  prev byte 0xe04c67 = 0x0 (0)  next byte 0xe04c74 = 0x0
+  REF delta=0 target=0x140e06068 file=0xe04c68 site=0x140523b18 imms_before=[(5374098146, 514), (5374098155, 4), (5374098162, 13), (5374098172, 1), (5374098191, 2)]
+      0x140523b18: lea    r8, [rip + 0x8e2549]
+      0x140523b1f: lea    rcx, [rbp + 0x2f0]
+      0x140523b26: mov    r9d, 0xc
+      0x140523b2c: mov    rdx, rbx
+      0x140523b2f: call   0x1403cd0f0
+      0x140523b34: nop    
+      0x140523b35: mov    rax, qword ptr [rbp + 0x8a0]
+======================================================================
+FILE 0xe04da8 LEN 12 TEXT 'SolaraUI/3.0'
+  prev byte 0xe04da7 = 0x0 (0)  next byte 0xe04db4 = 0x0
+  REF delta=0 target=0x140e061a8 file=0xe04da8 site=0x1404c7a03 imms_before=[]
+      0x1404c7a03: lea    rax, [rip + 0x93e79e]
+      0x1404c7a0a: mov    qword ptr [rsp + 0x20], rax
+      0x1404c7a0f: mov    qword ptr [rsp + 0x28], 0xc
+      0x1404c7a18: lea    r8, [rip + 0x93e55d]
+      0x1404c7a1f: lea    rcx, [rbp - 0x50]
+      0x1404c7a23: lea    rdx, [rbp + 0x3e0]
+      0x1404c7a2a: mov    r9d, 0xa
+======================================================================
+FILE 0xe05200 LEN 26 TEXT 'no reachable Solara domain'
+  prev byte 0xe051ff = 0x0 (0)  next byte 0xe0521a = 0x8
+  REF delta=0 target=0x140e06600 file=0xe05200 site=0x1405585cb imms_before=[(5374313851, 1), (5374313888, 26), (5374313893, 26), (5374313898, 1)]
+      0x1405585cb: movups xmm0, xmmword ptr [rip + 0x8ae02e]
+      0x1405585d2: movups xmmword ptr [rax], xmm0
+      0x1405585d5: mov    rcx, qword ptr [rbp + 0x860]
+      0x1405585dc: mov    rax, qword ptr [rcx]
+      0x1405585df: lock dec qword ptr [rax]
+      0x1405585e3: mov    bl, 1
+      0x1405585e5: jne    0x14055861d
+======================================================================
+FILE 0xe052f0 LEN 415 TEXT 'save_splash_imageappdataUrlsave_theme_imagepick_splash_imagewindowsave_file_dialogdefaultNamelaunch_slaunchcheck_for_updatessolara_postendpointbodyfetch_theme_imagesave_splash_cachesave_background_imagedownload_pending_updatesstateapply_ui_updatesave_editor_background_imagepick_editor_background_imagepick_background_imagemcp_app_setidaddedmcp_set_enabledenabledsave_theme_fileresolve_migrationacceptdiffersmissing'
+  prev byte 0xe052ef = 0x0 (0)  next byte 0xe0548f = 0x9
+  REF delta=0 target=0x140e066f0 file=0xe052f0 site=0x1405258ae imms_before=[]
+      0x1405258ae: lea    r12, [rip + 0x8e0e3b]
+      0x1405258b5: mov    qword ptr [rbp + 0x290], r12
+      0x1405258bc: mov    qword ptr [rbp + 0x298], 0x11
+      0x1405258c7: lea    rax, [rip + 0x8e0e33]
+      0x1405258ce: mov    qword ptr [rbp + 0x2a0], rax
+      0x1405258d5: mov    qword ptr [rbp + 0x2a8], 3
+      0x1405258e0: mov    qword ptr [rbp + 0x338], rsi
+======================================================================
+FILE 0xe05ce0 LEN 8 TEXT ' solara '
+  prev byte 0xe05cdf = 0x8 (8)  next byte 0xe05ce8 = 0xc0
+  REFS: none (rip-mem)
+======================================================================
+FILE 0xe14038 LEN 13637 TEXT 'youSolara V3 IDEsolara-v3core:path:defaultcore:event:defaultcore:window:defaultcore:webview:defaultcore:app:defaultcore:image:defaultcore:resources:defaultcore:menu:defaultcore:tray:defaultallow-tauri-versionallow-identifierallow-bundle-typeallow-register-listenerallow-remove-listenerallow-supports-multiple-windowsallow-default-window-icondefault_window_iconallow-fetch-data-store-identifiersfetch_data_store_identifiersregister_listenerallow-remove-data-storeremove_data_storeallow-set-app-themeallow-set-dock-visibilityset_dock_visibilitysupports_multiple_windowsdeny-bundle-typedeny-default-window-icondeny-fetch-data-store-identifiersdeny-register-listenerdeny-remove-data-storedeny-remove-listenerdeny-set-app-themedeny-set-dock-visibilitydeny-supports-multiple-windowsdeny-tauri-versionallow-from-bytesallow-create-defaultallow-set-as-app-menuallow-set-as-window-menuallow-is-enabledallow-set-enabledallow-set-acceleratorallow-set-as-windows-menu-for-nsappallow-set-as-help-menu-for-nsappallow-is-checkedallow-set-checkedset_as_help_menu_for_nsappset_as_window_menuset_as_windows_menu_for_nsappdeny-create-defaultdeny-set-acceleratordeny-set-as-app-menudeny-set-as-help-menu-for-nsappdeny-set-as-window-menudeny-set-as-windows-menu-for-nsappdeny-set-checkeddeny-set-enabledallow-resolve-directoryallow-is-absoluteresolve_directorydeny-is-absolutedeny-resolve-directoryallow-remove-by-idallow-set-tooltipallow-set-visibleallow-set-temp-dir-pathallow-set-icon-as-templateallow-set-icon-with-as-templateallow-set-show-menu-on-left-clickset_icon_as_templateset_icon_with_as_templateset_show_menu_on_left_clickset_temp_dir_pathdeny-remove-by-iddeny-set-icon-as-templatedeny-set-icon-with-as-templatedeny-set-show-menu-on-left-clickdeny-set-temp-dir-pathdeny-set-tooltipdeny-set-visibleallow-get-all-webviewsallow-webview-positionallow-webview-sizeallow-internal-toggle-devtoolsallow-clear-all-browsing-dataclear_all_browsing_dataallow-create-webviewallow-create-webview-windowcreate_webview_windowget_all_webviewsinternal_toggle_devtoolsallow-set-webview-auto-resizeset_webview_auto_resizeallow-set-webview-background-colorset_webview_background_colorallow-set-webview-focusset_webview_focusallow-set-webview-positionset_webview_positionallow-set-webview-sizeset_webview_sizeallow-set-webview-zoomset_webview_zoomallow-webview-closeallow-webview-hidewebview_positionallow-webview-showdeny-clear-all-browsing-datadeny-create-webviewdeny-create-webview-windowdeny-get-all-webviewsdeny-internal-toggle-devtoolsdeny-set-webview-auto-resizedeny-set-webview-background-colordeny-set-webview-focusdeny-set-webview-positiondeny-set-webview-sizedeny-set-webview-zoomdeny-webview-closedeny-webview-hidedeny-webview-positiondeny-webview-showdeny-webview-sizeallow-get-all-windowsallow-scale-factorallow-inner-positionallow-outer-positionallow-inner-sizeallow-outer-sizeallow-is-fullscreenallow-is-minimizedallow-is-maximizedallow-is-focusedallow-is-decoratedallow-is-resizableallow-is-maximizableallow-is-minimizableallow-is-closableallow-is-visibleallow-current-monitorallow-primary-monitorallow-monitor-from-pointallow-available-monitorsallow-cursor-positionallow-is-always-on-topallow-activity-nameallow-scene-identifierallow-internal-toggle-maximizeavailable_monitorsinternal_toggle_maximizeis_always_on_topmonitor_from_pointallow-request-user-attentionrequest_user_attentionscene_identifierallow-set-always-on-bottomset_always_on_bottomallow-set-always-on-topset_always_on_topallow-set-background-colorset_background_colorallow-set-badge-countallow-set-badge-labelallow-set-closableallow-set-content-protectedset_content_protectedallow-set-cursor-graballow-set-cursor-iconallow-set-cursor-positionset_cursor_positionallow-set-cursor-visibleset_cursor_visibleallow-set-decorationsallow-set-effectsallow-set-focusableallow-set-fullscreenallow-set-ignore-cursor-eventsset_ignore_cursor_eventsallow-set-max-sizeallow-set-maximizableallow-set-min-sizeallow-set-minimizableallow-set-overlay-iconset_overlay_iconallow-set-positionallow-set-progress-barset_progress_barallow-set-resizableallow-set-shadowallow-set-simple-fullscreenset_simple_fullscreenallow-set-size-constraintsset_size_constraintsallow-set-skip-taskbarset_skip_taskbarallow-set-title-bar-styleset_title_bar_styleallow-set-visible-on-all-workspacesset_visible_on_all_workspacesallow-start-draggingallow-start-resize-draggingstart_resize_draggingallow-toggle-maximizeallow-unmaximizeallow-unminimizedeny-activity-namedeny-available-monitorsdeny-current-monitordeny-cursor-positiondeny-get-all-windowsdeny-inner-positiondeny-internal-toggle-maximizedeny-is-always-on-topdeny-is-closabledeny-is-decorateddeny-is-fullscreendeny-is-maximizabledeny-is-maximizeddeny-is-minimizabledeny-is-minimizeddeny-is-resizabledeny-monitor-from-pointdeny-outer-positiondeny-primary-monitordeny-request-user-attentiondeny-scale-factordeny-scene-identifierdeny-set-always-on-bottomdeny-set-always-on-topdeny-set-background-colordeny-set-badge-countdeny-set-badge-labeldeny-set-closabledeny-set-content-protecteddeny-set-cursor-grabdeny-set-cursor-icondeny-set-cursor-positiondeny-set-cursor-visibledeny-set-decorationsdeny-set-effectsdeny-set-focusabledeny-set-fullscreendeny-set-ignore-cursor-eventsdeny-set-max-sizedeny-set-maximizabledeny-set-min-sizedeny-set-minimizabledeny-set-overlay-icondeny-set-positiondeny-set-progress-bardeny-set-resizabledeny-set-simple-fullscreendeny-set-size-constraintsdeny-set-skip-taskbardeny-set-title-bar-styledeny-set-visible-on-all-workspacesdeny-start-draggingdeny-start-resize-draggingdeny-toggle-maximizecreate-app-specific-dirsread-app-specific-dirs-recursiveallow-read-text-fileallow-read-text-file-linesread_text_file_linesread_text_file_lines_nextallow-read-text-file-lines-nextallow-start-accessing-security-scoped-resourcestart_accessing_security_scoped_resourceallow-stop-accessing-security-scoped-resourcestop_accessing_security_scoped_resourceallow-write-fileallow-write-text-filedeny-read-text-filedeny-read-text-file-linesdeny-read-text-file-lines-nextdeny-start-accessing-security-scoped-resourcedeny-stop-accessing-security-scoped-resourcedeny-webview-data-linuxdeny-webview-data-windowsdeny-write-text-filescope-app-recursive$APPLOCALDATA/**scope-appcache-indexscope-appcache-recursivescope-appconfig-indexscope-appconfig-recursivescope-appdata-indexscope-appdata-recursivescope-applocaldatascope-applocaldata-indexscope-applocaldata-recursivescope-applog-indexscope-applog-recursivescope-audio-indexscope-audio-recursivescope-cache-indexscope-cache-recursivescope-config-indexscope-config-recursivescope-data-indexscope-data-recursivescope-desktop-indexscope-desktop-recursivescope-document-indexscope-document-recursivescope-download-indexscope-download-recursivescope-exe-recursivescope-font-indexscope-font-recursivescope-home-indexscope-home-recursivescope-localdata-indexscope-localdata-recursivescope-log-recursivescope-picture-indexscope-picture-recursivescope-public-indexscope-public-recursivescope-resource-indexscope-resource-recursivescope-runtime-indexscope-runtime-recursivescope-temp-indexscope-temp-recursivescope-template-indexscope-template-recursivescope-video-indexscope-video-recursiveallow-app-meta-recursiveallow-app-read-recursiveallow-app-write-recursiveallow-appcache-metaallow-appcache-meta-recursiveallow-appcache-readallow-appcache-read-recursiveallow-appcache-writeallow-appcache-write-recursiveallow-appconfig-metaallow-appconfig-meta-recursiveallow-appconfig-readallow-appconfig-read-recursiveallow-appconfig-writeallow-appconfig-write-recursiveallow-appdata-metaallow-appdata-meta-recursiveallow-appdata-readallow-appdata-read-recursiveallow-appdata-writeallow-appdata-write-recursiveallow-applocaldata-metaallow-applocaldata-meta-recursiveallow-applocaldata-readallow-applocaldata-read-recursiveallow-applocaldata-writeallow-applocaldata-write-recursiveallow-applog-metaallow-applog-meta-recursiveallow-applog-readallow-applog-read-recursiveallow-applog-writeallow-applog-write-recursiveallow-audio-metaallow-audio-meta-recursiveallow-audio-readallow-audio-read-recursiveallow-audio-writeallow-audio-write-recursiveallow-cache-metaallow-cache-meta-recursiveallow-cache-readallow-cache-read-recursiveallow-cache-writeallow-cache-write-recursiveallow-config-metaallow-config-meta-recursiveallow-config-readallow-config-read-recursiveallow-config-writeallow-config-write-recursiveallow-data-meta-recursiveallow-data-read-recursiveallow-data-writeallow-data-write-recursiveallow-desktop-metaallow-desktop-meta-recursiveallow-desktop-readallow-desktop-read-recursiveallow-desktop-writeallow-desktop-write-recursiveallow-document-metaallow-document-meta-recursiveallow-document-readallow-document-read-recursiveallow-document-writeallow-document-write-recursiveallow-download-metaallow-download-meta-recursiveallow-download-readallow-download-read-recursiveallow-download-writeallow-download-write-recursiveallow-exe-meta-recursiveallow-exe-read-recursiveallow-exe-write-recursiveallow-font-meta-recursiveallow-font-read-recursiveallow-font-writeallow-font-write-recursiveallow-home-meta-recursiveallow-home-read-recursiveallow-home-writeallow-home-write-recursiveallow-localdata-metaallow-localdata-meta-recursiveallow-localdata-readallow-localdata-read-recursiveallow-localdata-writeallow-localdata-write-recursiveallow-log-meta-recursiveallow-log-read-recursiveallow-log-write-recursiveallow-picture-metaallow-picture-meta-recursiveallow-picture-readallow-picture-read-recursiveallow-picture-writeallow-picture-write-recursiveallow-public-metaallow-public-meta-recursiveallow-public-readallow-public-read-recursiveallow-public-writeallow-public-write-recursiveallow-resource-metaallow-resource-meta-recursiveallow-resource-readallow-resource-read-recursiveallow-resource-writeallow-resource-write-recursiveallow-runtime-metaallow-runtime-meta-recursiveallow-runtime-readallow-runtime-read-recursiveallow-runtime-writeallow-runtime-write-recursiveallow-temp-meta-recursiveallow-temp-read-recursiveallow-temp-writeallow-temp-write-recursiveallow-template-metaallow-template-meta-recursiveallow-template-readallow-template-read-recursiveallow-template-writeallow-template-write-recursiveallow-video-metaallow-video-meta-recursiveallow-video-readallow-video-read-recursiveallow-video-writeallow-video-write-recursiveallow-fetch-cancelallow-fetch-sendallow-fetch-read-bodyallow-fetch-cancel-bodyfetch_cancel_bodydeny-fetch-canceldeny-fetch-cancel-bodydeny-fetch-read-bodyplugin:app|bundle_typeplugin:app|identifierplugin:app|register_listenerplugin:app|remove_listenerplugin:app|supports_multiple_windowsplugin:app|tauri_versionplugin:app|versionplugin:dialog|messageplugin:dialog|openplugin:dialog|saveplugin:event|emitplugin:event|emit_toplugin:event|listenplugin:event|unlistenplugin:fs|existsplugin:fs|read_dirplugin:fs|read_fileplugin:fs|read_text_fileplugin:fs|read_text_file_linesplugin:fs|read_text_file_lines_nextplugin:fs|scope-app-indexplugin:fs|scope-app-recursiveplugin:http|fetchplugin:http|fetch_cancelplugin:http|fetch_cancel_bodyplugin:http|fetch_read_bodyplugin:http|fetch_sendplugin:image|from_bytesplugin:image|from_pathplugin:image|newplugin:image|rgbaplugin:image|sizeplugin:menu|appendplugin:menu|create_defaultplugin:menu|insertplugin:menu|is_checkedplugin:menu|is_enabledplugin:menu|itemsplugin:menu|popupplugin:menu|prependplugin:menu|removeplugin:menu|remove_atplugin:menu|set_acceleratorplugin:menu|set_as_app_menuplugin:menu|set_as_help_menu_for_nsappplugin:menu|set_as_window_menuplugin:menu|set_as_windows_menu_for_nsappplugin:menu|set_checkedplugin:menu|set_enabledplugin:menu|set_iconplugin:menu|set_textplugin:menu|textplugin:path|basenameplugin:path|dirnameplugin:path|extnameplugin:path|is_absoluteplugin:path|joinplugin:path|normalizeplugin:path|resolveplugin:path|resolve_directoryplugin:resources|closeplugin:store|clearplugin:store|deleteplugin:store|entriesplugin:store|getplugin:store|get_storeplugin:store|hasplugin:store|keysplugin:store|lengthplugin:store|loadplugin:store|reloadplugin:store|resetplugin:store|saveplugin:store|setplugin:store|valuesplugin:tray|get_by_idplugin:tray|remove_by_idplugin:tray|set_iconplugin:tray|set_icon_as_templateplugin:tray|set_icon_with_as_templateplugin:tray|set_menuplugin:tray|set_show_menu_on_left_clickplugin:tray|set_temp_dir_pathplugin:tray|set_titleplugin:tray|set_tooltipplugin:tray|set_visibleplugin:webview|get_all_webviewsplugin:webview|internal_toggle_devtoolsplugin:webview|set_webview_zoomplugin:webview|webview_positionplugin:webview|webview_sizeplugin:window|activity_nameplugin:window|available_monitorsplugin:window|current_monitorplugin:window|cursor_positionplugin:window|get_all_windowsplugin:window|inner_positionplugin:window|inner_sizeplugin:window|internal_toggle_maximizeplugin:window|is_always_on_topplugin:window|is_closableplugin:window|is_decoratedplugin:window|is_enabledplugin:window|is_focusedplugin:window|is_fullscreenplugin:window|is_maximizableplugin:window|is_maximizedplugin:window|is_minimizableplugin:window|is_minimizedplugin:window|is_resizableplugin:window|is_visibleplugin:window|maximizeplugin:window|monitor_from_pointplugin:window|outer_positionplugin:window|outer_sizeplugin:window|primary_monitorplugin:window|scale_factorplugin:window|scene_identifierplugin:window|set_sizeplugin:window|themeplugin:window|titleplugin:window|unmaximizehttps://scriptblox.com/**https://robloxscripts.com/**https://api.rscripts.net/**https://redacted.dev/**https://redacted.gg/**https://redacted.net/**C:\\Users\\quivi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tauri-plugin-dialog-2.7.1\\src\\lib.rs'
+  prev byte 0xe14037 = 0x2 (2)  next byte 0xe1757d = 0x0
+  REF delta=0 target=0x140e15438 file=0xe14038 site=0x1405c3d37 imms_before=[]
+      0x1405c3d37: lea    rax, [rip + 0x8516fa]
+      0x1405c3d3e: mov    qword ptr [rbp + 0x1a90], rax
+      0x1405c3d45: mov    qword ptr [rbp + 0x1a98], 3
+      0x1405c3d50: lea    rax, [rip + 0x8516e4]
+      0x1405c3d57: mov    qword ptr [rbp + 0x1aa0], rax
+      0x1405c3d5e: mov    qword ptr [rbp + 0x1aa8], 0xd
+      0x1405c3d69: lea    rax, [rip + 0x8516d8]
+  REF delta=3 target=0x140e1543b file=0xe1403b site=0x1405c3d50 imms_before=[(5374754067, 9), (5374754092, 9), (5374754117, 3)]
+      0x1405c3d50: lea    rax, [rip + 0x8516e4]
+      0x1405c3d57: mov    qword ptr [rbp + 0x1aa0], rax
+      0x1405c3d5e: mov    qword ptr [rbp + 0x1aa8], 0xd
+      0x1405c3d69: lea    rax, [rip + 0x8516d8]
+      0x1405c3d70: mov    qword ptr [rbp + 0x1ab0], rax
+      0x1405c3d77: mov    qword ptr [rbp + 0x1ab8], 9
+      0x1405c3d82: mov    qword ptr [rbp + 0x1eb8], 0
+======================================================================
+FILE 0xfdc694 LEN 12 TEXT 'SolaraV3.pdb'
+  prev byte 0xfdc693 = 0x0 (0)  next byte 0xfdc6a0 = 0x0
+  REFS: none (rip-mem)

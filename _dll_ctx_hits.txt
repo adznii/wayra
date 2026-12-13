@@ -1,0 +1,218 @@
+﻿== ctx around 0x180177e7a (file 0x17727a) ==
+  0x180177e2a: 00 00                        add byte ptr [rax], al
+  0x180177e2c: 00 00                        add byte ptr [rax], al
+  0x180177e2e: 00 48 c7                     add byte ptr [rax - 0x39], cl
+  0x180177e31: 85 b8 06 00 00 00            test dword ptr [rax + 6], edi
+  0x180177e37: 00 00                        add byte ptr [rax], al
+  0x180177e39: 00 41 b8                     add byte ptr [rcx - 0x48], al
+  0x180177e3c: 08 00                        or byte ptr [rax], al
+  0x180177e3e: 00 00                        add byte ptr [rax], al
+  0x180177e40: 48 8d 15 19 2a e8 00         lea rdx, [rip + 0xe82a19]
+  0x180177e47: 48 8d 8d a0 06 00 00         lea rcx, [rbp + 0x6a0]
+  0x180177e4e: e8 5d 84 01 00               call 0x1801902b0
+  0x180177e53: 90                           nop 
+  0x180177e54: 0f 57 c0                     xorps xmm0, xmm0
+  0x180177e57: 0f 11 85 c0 06 00 00         movups xmmword ptr [rbp + 0x6c0], xmm0
+  0x180177e5e: 48 c7 85 d0 06 00 00 00 00 00 00 mov qword ptr [rbp + 0x6d0], 0
+  0x180177e69: 48 c7 85 d8 06 00 00 00 00 00 00 mov qword ptr [rbp + 0x6d8], 0
+  0x180177e74: 41 b8 06 00 00 00            mov r8d, 6
+  0x180177e7a: 48 8d 15 73 f1 e7 00         lea rdx, [rip + 0xe7f173]  <<<
+  0x180177e81: 48 8d 8d c0 06 00 00         lea rcx, [rbp + 0x6c0]
+  0x180177e88: e8 23 84 01 00               call 0x1801902b0
+  0x180177e8d: 90                           nop 
+  0x180177e8e: 0f 57 c0                     xorps xmm0, xmm0
+  0x180177e91: 0f 11 85 e0 06 00 00         movups xmmword ptr [rbp + 0x6e0], xmm0
+  0x180177e98: 48 c7 85 f0 06 00 00 00 00 00 00 mov qword ptr [rbp + 0x6f0], 0
+  0x180177ea3: 48 c7 85 f8 06 00 00 00 00 00 00 mov qword ptr [rbp + 0x6f8], 0
+  0x180177eae: 41 b8 06 00 00 00            mov r8d, 6
+  0x180177eb4: 48 8d 15 b1 29 e8 00         lea rdx, [rip + 0xe829b1]
+  0x180177ebb: 48 8d 8d e0 06 00 00         lea rcx, [rbp + 0x6e0]
+  0x180177ec2: e8 e9 83 01 00               call 0x1801902b0
+  0x180177ec7: 90                           nop 
+  0x180177ec8: 0f 57 c0                     xorps xmm0, xmm0
+  0x180177ecb: 0f 11 85 00 07 00 00         movups xmmword ptr [rbp + 0x700], xmm0
+  0x180177ed2: 48 c7 85 10 07 00 00 00 00 00 00 mov qword ptr [rbp + 0x710], 0
+  0x180177edd: 48 c7 85 18 07 00 00 00 00 00 00 mov qword ptr [rbp + 0x718], 0
+  0x180177ee8: 41 b8 07 00 00 00            mov r8d, 7
+== ctx around 0x180180a6d (file 0x17fe6d) ==
+  0x180180a1d: b6 c0                        mov dh, 0xc0
+  0x180180a1f: 69 c8 fe 00 00 00            imul ecx, eax, 0xfe
+  0x180180a25: 41 02 ca                     add cl, r10b
+  0x180180a28: 02 d1                        add dl, cl
+  0x180180a2a: 80 c2 22                     add dl, 0x22
+  0x180180a2d: 80 c2 12                     add dl, 0x12
+  0x180180a30: 0f b6 fa                     movzx edi, dl
+  0x180180a33: e9 50 f1 ff ff               jmp 0x18017fb88
+  0x180180a38: 48 81 c6 48 ce 71 01         add rsi, 0x171ce48
+  0x180180a3f: eb 07                        jmp 0x180180a48
+  0x180180a41: 48 81 c6 fe 4d 67 00         add rsi, 0x674dfe
+  0x180180a48: 48 8b d6                     mov rdx, rsi
+  0x180180a4b: 48 8d 8d c0 02 00 00         lea rcx, [rbp + 0x2c0]
+  0x180180a52: e8 a9 aa 02 00               call 0x1801ab500
+  0x180180a57: 90                           nop 
+  0x180180a58: 41 b8 01 00 00 00            mov r8d, 1
+  0x180180a5e: 49 6b c0 00                  imul rax, r8, 0
+  0x180180a62: 48 8d 15 97 f5 e7 ff         lea rdx, [rip - 0x180a69]
+  0x180180a69: 0f b6 8c 10 48 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb548]  <<<
+  0x180180a71: 80 c1 c1                     add cl, 0xc1
+  0x180180a74: 80 f1 f7                     xor cl, 0xf7
+  0x180180a77: 88 4d 50                     mov byte ptr [rbp + 0x50], cl
+  0x180180a7a: 49 6b c0 01                  imul rax, r8, 1
+  0x180180a7e: 0f b6 8c 10 48 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb548]
+  0x180180a86: 80 c1 c1                     add cl, 0xc1
+  0x180180a89: 80 f1 f8                     xor cl, 0xf8
+  0x180180a8c: 88 4d 51                     mov byte ptr [rbp + 0x51], cl
+  0x180180a8f: b8 02 00 00 00               mov eax, 2
+  0x180180a94: 48 6b c0 01                  imul rax, rax, 1
+  0x180180a98: 0f b6 8c 10 48 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb548]
+  0x180180aa0: 80 c1 c1                     add cl, 0xc1
+  0x180180aa3: 80 f1 f9                     xor cl, 0xf9
+  0x180180aa6: 88 4d 52                     mov byte ptr [rbp + 0x52], cl
+  0x180180aa9: b8 03 00 00 00               mov eax, 3
+  0x180180aae: 48 6b c0 01                  imul rax, rax, 1
+  0x180180ab2: 0f b6 8c 10 48 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb548]
+  0x180180aba: 80 c1 c1                     add cl, 0xc1
+  0x180180abd: 80 f1 fa                     xor cl, 0xfa
+  0x180180ac0: 88 4d 53                     mov byte ptr [rbp + 0x53], cl
+  0x180180ac3: b8 04 00 00 00               mov eax, 4
+  0x180180ac8: 48 6b c0 01                  imul rax, rax, 1
+  0x180180acc: 0f b6 8c 10 48 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb548]
+  0x180180ad4: 80 c1 c1                     add cl, 0xc1
+  0x180180ad7: 80 f1 fb                     xor cl, 0xfb
+  0x180180ada: 88 4d 54                     mov byte ptr [rbp + 0x54], cl
+  0x180180add: b8 05 00 00 00               mov eax, 5
+== ctx around 0x1801819cf (file 0x180dcf) ==
+  0x18018197f: b6 c0                        mov dh, 0xc0
+  0x180181981: 69 c8 fe 00 00 00            imul ecx, eax, 0xfe
+  0x180181987: 41 02 ca                     add cl, r10b
+  0x18018198a: 02 d1                        add dl, cl
+  0x18018198c: 80 c2 65                     add dl, 0x65
+  0x18018198f: 80 c2 3d                     add dl, 0x3d
+  0x180181992: 0f b6 fa                     movzx edi, dl
+  0x180181995: e9 66 f2 ff ff               jmp 0x180180c00
+  0x18018199a: 48 81 c6 f4 dd 4c 01         add rsi, 0x14cddf4
+  0x1801819a1: eb 07                        jmp 0x1801819aa
+  0x1801819a3: 48 81 c6 eb 08 51 00         add rsi, 0x5108eb
+  0x1801819aa: 48 8b d6                     mov rdx, rsi
+  0x1801819ad: 48 8d 8d e0 02 00 00         lea rcx, [rbp + 0x2e0]
+  0x1801819b4: e8 47 9b 02 00               call 0x1801ab500
+  0x1801819b9: 90                           nop 
+  0x1801819ba: 41 b8 01 00 00 00            mov r8d, 1
+  0x1801819c0: 49 6b c0 00                  imul rax, r8, 0
+  0x1801819c4: 48 8d 15 35 e6 e7 ff         lea rdx, [rip - 0x1819cb]
+  0x1801819cb: 0f b6 8c 10 58 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb558]  <<<
+  0x1801819d3: 80 c1 14                     add cl, 0x14
+  0x1801819d6: 80 f1 4c                     xor cl, 0x4c
+  0x1801819d9: 88 4d 70                     mov byte ptr [rbp + 0x70], cl
+  0x1801819dc: 49 6b c0 01                  imul rax, r8, 1
+  0x1801819e0: 0f b6 8c 10 58 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb558]
+  0x1801819e8: 80 c1 14                     add cl, 0x14
+  0x1801819eb: 80 f1 4d                     xor cl, 0x4d
+  0x1801819ee: 88 4d 71                     mov byte ptr [rbp + 0x71], cl
+  0x1801819f1: b8 02 00 00 00               mov eax, 2
+  0x1801819f6: 48 6b c0 01                  imul rax, rax, 1
+  0x1801819fa: 0f b6 8c 10 58 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb558]
+  0x180181a02: 80 c1 14                     add cl, 0x14
+  0x180181a05: 80 f1 4e                     xor cl, 0x4e
+  0x180181a08: 88 4d 72                     mov byte ptr [rbp + 0x72], cl
+  0x180181a0b: b8 03 00 00 00               mov eax, 3
+  0x180181a10: 48 6b c0 01                  imul rax, rax, 1
+  0x180181a14: 0f b6 8c 10 58 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb558]
+  0x180181a1c: 80 c1 14                     add cl, 0x14
+  0x180181a1f: 80 f1 4f                     xor cl, 0x4f
+  0x180181a22: 88 4d 73                     mov byte ptr [rbp + 0x73], cl
+  0x180181a25: b8 04 00 00 00               mov eax, 4
+  0x180181a2a: 48 6b c0 01                  imul rax, rax, 1
+  0x180181a2e: 0f b6 8c 10 58 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb558]
+  0x180181a36: 80 c1 14                     add cl, 0x14
+  0x180181a39: 80 f1 50                     xor cl, 0x50
+  0x180181a3c: 88 4d 74                     mov byte ptr [rbp + 0x74], cl
+  0x180181a3f: b8 05 00 00 00               mov eax, 5
+== ctx around 0x180182a59 (file 0x181e59) ==
+  0x180182a09: b6 c0                        mov dh, 0xc0
+  0x180182a0b: 69 c8 fe 00 00 00            imul ecx, eax, 0xfe
+  0x180182a11: 41 02 ca                     add cl, r10b
+  0x180182a14: 02 d1                        add dl, cl
+  0x180182a16: 80 c2 e4                     add dl, 0xe4
+  0x180182a19: 80 ea 3c                     sub dl, 0x3c
+  0x180182a1c: 0f b6 fa                     movzx edi, dl
+  0x180182a1f: e9 2e f1 ff ff               jmp 0x180181b52
+  0x180182a24: 48 81 c6 10 43 43 01         add rsi, 0x1434310
+  0x180182a2b: eb 07                        jmp 0x180182a34
+  0x180182a2d: 48 81 c6 5c 8f af 00         add rsi, 0xaf8f5c
+  0x180182a34: 48 8b d6                     mov rdx, rsi
+  0x180182a37: 48 8d 8d 00 03 00 00         lea rcx, [rbp + 0x300]
+  0x180182a3e: e8 bd 8a 02 00               call 0x1801ab500
+  0x180182a43: 90                           nop 
+  0x180182a44: 41 b8 01 00 00 00            mov r8d, 1
+  0x180182a4a: 49 6b c0 00                  imul rax, r8, 0
+  0x180182a4e: 48 8d 15 ab d5 e7 ff         lea rdx, [rip - 0x182a55]
+  0x180182a55: 0f b6 8c 10 68 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb568]  <<<
+  0x180182a5d: 80 c1 53                     add cl, 0x53
+  0x180182a60: 80 f1 55                     xor cl, 0x55
+  0x180182a63: 88 8d 90 00 00 00            mov byte ptr [rbp + 0x90], cl
+  0x180182a69: 49 6b c0 01                  imul rax, r8, 1
+  0x180182a6d: 0f b6 8c 10 68 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb568]
+  0x180182a75: 80 c1 53                     add cl, 0x53
+  0x180182a78: 80 f1 56                     xor cl, 0x56
+  0x180182a7b: 88 8d 91 00 00 00            mov byte ptr [rbp + 0x91], cl
+  0x180182a81: b8 02 00 00 00               mov eax, 2
+  0x180182a86: 48 6b c0 01                  imul rax, rax, 1
+  0x180182a8a: 0f b6 8c 10 68 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb568]
+  0x180182a92: 80 c1 53                     add cl, 0x53
+  0x180182a95: 80 f1 57                     xor cl, 0x57
+  0x180182a98: 88 8d 92 00 00 00            mov byte ptr [rbp + 0x92], cl
+  0x180182a9e: b8 03 00 00 00               mov eax, 3
+  0x180182aa3: 48 6b c0 01                  imul rax, rax, 1
+  0x180182aa7: 0f b6 8c 10 68 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb568]
+  0x180182aaf: 80 c1 53                     add cl, 0x53
+  0x180182ab2: 80 f1 58                     xor cl, 0x58
+  0x180182ab5: 88 8d 93 00 00 00            mov byte ptr [rbp + 0x93], cl
+  0x180182abb: b8 04 00 00 00               mov eax, 4
+  0x180182ac0: 48 6b c0 01                  imul rax, rax, 1
+  0x180182ac4: 0f b6 8c 10 68 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb568]
+  0x180182acc: 80 c1 53                     add cl, 0x53
+== ctx around 0x180183b22 (file 0x182f22) ==
+  0x180183ad2: b6 c0                        mov dh, 0xc0
+  0x180183ad4: 69 c8 fe 00 00 00            imul ecx, eax, 0xfe
+  0x180183ada: 41 02 ca                     add cl, r10b
+  0x180183add: 02 d1                        add dl, cl
+  0x180183adf: 80 c2 7f                     add dl, 0x7f
+  0x180183ae2: 80 ea 79                     sub dl, 0x79
+  0x180183ae5: 0f b6 fa                     movzx edi, dl
+  0x180183ae8: e9 33 f1 ff ff               jmp 0x180182c20
+  0x180183aed: 48 81 c6 1c 89 67 01         add rsi, 0x167891c
+  0x180183af4: eb 07                        jmp 0x180183afd
+  0x180183af6: 48 81 c6 71 05 27 01         add rsi, 0x1270571
+  0x180183afd: 48 8b d6                     mov rdx, rsi
+  0x180183b00: 48 8d 8d 20 03 00 00         lea rcx, [rbp + 0x320]
+  0x180183b07: e8 f4 79 02 00               call 0x1801ab500
+  0x180183b0c: 90                           nop 
+  0x180183b0d: 41 b8 01 00 00 00            mov r8d, 1
+  0x180183b13: 49 6b c0 00                  imul rax, r8, 0
+  0x180183b17: 48 8d 15 e2 c4 e7 ff         lea rdx, [rip - 0x183b1e]
+  0x180183b1e: 0f b6 8c 10 78 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb578]  <<<
+  0x180183b26: 80 c1 89                     add cl, 0x89
+  0x180183b29: 80 f1 ef                     xor cl, 0xef
+  0x180183b2c: 88 8d 10 01 00 00            mov byte ptr [rbp + 0x110], cl
+  0x180183b32: 49 6b c0 01                  imul rax, r8, 1
+  0x180183b36: 0f b6 8c 10 78 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb578]
+  0x180183b3e: 80 c1 89                     add cl, 0x89
+  0x180183b41: 80 f1 f0                     xor cl, 0xf0
+  0x180183b44: 88 8d 11 01 00 00            mov byte ptr [rbp + 0x111], cl
+  0x180183b4a: b8 02 00 00 00               mov eax, 2
+  0x180183b4f: 48 6b c0 01                  imul rax, rax, 1
+  0x180183b53: 0f b6 8c 10 78 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb578]
+  0x180183b5b: 80 c1 89                     add cl, 0x89
+  0x180183b5e: 80 f1 f1                     xor cl, 0xf1
+  0x180183b61: 88 8d 12 01 00 00            mov byte ptr [rbp + 0x112], cl
+  0x180183b67: b8 03 00 00 00               mov eax, 3
+  0x180183b6c: 48 6b c0 01                  imul rax, rax, 1
+  0x180183b70: 0f b6 8c 10 78 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb578]
+  0x180183b78: 80 c1 89                     add cl, 0x89
+  0x180183b7b: 80 f1 f2                     xor cl, 0xf2
+  0x180183b7e: 88 8d 13 01 00 00            mov byte ptr [rbp + 0x113], cl
+  0x180183b84: b8 04 00 00 00               mov eax, 4
+  0x180183b89: 48 6b c0 01                  imul rax, rax, 1
+  0x180183b8d: 0f b6 8c 10 78 b5 ff 00      movzx ecx, byte ptr [rax + rdx + 0xffb578]
+  0x180183b95: 80 c1 89                     add cl, 0x89

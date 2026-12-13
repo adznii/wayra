@@ -1,0 +1,145 @@
+﻿== matches: 48 across 41 entries  (apply=False)
+  dlg_title      off 0xd4db31 va 0x140d4ef31 28->24
+  dlg_body       off 0xd4db4d va 0x140d4ef4d 59->57
+  dll_title      off 0xd4dd3a va 0x140d4f13a 37->33
+  panic_title    off 0xdaf0d0 va 0x140db04d0 25->21
+  panic_msg      off 0xdaf00a va 0x140db040a 47->43
+  start_load     off 0xd4d50d va 0x140d4e90d 30->29
+  start_libok    off 0xd4d52d va 0x140d4e92d 52->51
+  start_call     off 0xd4d567 va 0x140d4e967 40->39
+  start_ret      off 0xd4d592 va 0x140d4e992 31->30
+  start_nofound  off 0xd4d5b4 va 0x140d4e9b4 38->37
+  start_libfail  off 0xd4d5dd va 0x140d4e9dd 34->33
+  ed_err         off 0xdb4ae8 va 0x140db5ee8 33->32
+  mcp_busy       off 0xdb4b09 va 0x140db5f09 51->50
+  not_client     off 0xdb48d1 va 0x140db5cd1 38->37
+  json_left      off 0xdb5027 va 0x140db6427 62->60
+  json_left      off 0xdb5080 va 0x140db6480 62->60
+  nothing_api    off 0xdb55ab va 0x140db69ab 33->32
+  no_function    off 0xdb5663 va 0x140db6a63 31->30
+  rob_process    off 0xdbf9fb va 0x140dc0dfb 114->112
+  rob_version    off 0xdbfa6d va 0x140dc0e6d 81->80
+  outside_ws     off 0xdbfe58 va 0x140dc1258 120->119
+  attaches       off 0xdbffa0 va 0x140dc13a0 27->26
+  attaches       off 0xdc0077 va 0x140dc1477 27->26
+  attaches       off 0xdc01bc va 0x140dc15bc 27->26
+  declined       off 0xdc03c9 va 0x140dc17c9 63->62
+  win_noans      off 0xdc0498 va 0x140dc1898 29->28
+  win_slow       off 0xdc04b5 va 0x140dc18b5 39->38
+  unreachable    off 0xdc090b va 0x140dc1d0b 37->36
+  unreachable    off 0xe049fb va 0x140e05dfb 37->36
+  rejected       off 0xdc0996 va 0x140dc1d96 67->65
+  rejected       off 0xe04a86 va 0x140e05e86 67->65
+  returned       off 0xdc0a0e va 0x140dc1e0e 16->15
+  returned       off 0xe04afe va 0x140e05efe 16->15
+  not_ready      off 0xdc0a22 va 0x140dc1e22 35->34
+  not_ready      off 0xe04b10 va 0x140e05f10 35->34
+  mcp_dl         off 0xe05c71 va 0x140e07071 74->72
+  apiref_load    off 0xdf25dd va 0x140df39dd 38->37
+  no_domains     off 0xdf261f va 0x140df3a1f 28->27
+  no_reach       off 0xe05200 va 0x140e06600 26->25
+  user_deny      off 0xe04550 va 0x140e05950 49->48
+  too_many       off 0xe046f9 va 0x140e05af9 45->44
+  theme_lbl      off 0xe04c68 va 0x140e06068 12->11
+  theme_ui       off 0xe04da8 va 0x140e061a8 12->12
+  discord_name   off 0xdc0b13 va 0x140dc1f13 9->5
+  console_fast   off 0xdfe44f va 0x140dff84f 49->48
+  console_restart off 0xdfe693 va 0x140dffa93 61->60
+  console_stream off 0xdfe6ed va 0x140dffaed 92->90
+  apiref_none    off 0xdf26a0 va 0x140df3aa0 38->37
+== static pair scan
+  pair dlg_title      none
+  pair dlg_body       none
+  pair dll_title      none
+  pair panic_title    none
+  pair panic_msg      none
+  pair start_load     none
+  pair start_libok    none
+  pair start_call     none
+  pair start_ret      none
+  pair start_nofound  none
+  pair start_libfail  none
+  pair ed_err         none
+  pair mcp_busy       none
+  pair not_client     none
+  pair json_left      none
+  pair json_left      none
+  pair nothing_api    none
+  pair no_function    none
+  pair rob_process    none
+  pair rob_version    none
+  pair outside_ws     none
+  pair attaches       none
+  pair attaches       none
+  pair attaches       none
+  pair declined       none
+  pair win_noans      none
+  pair win_slow       none
+  pair unreachable    none
+  pair unreachable    none
+  pair rejected       none
+  pair rejected       none
+  pair returned       none
+  pair returned       none
+  pair not_ready      none
+  pair not_ready      none
+  pair mcp_dl         none
+  pair apiref_load    none
+  pair no_domains     none
+  pair no_reach       none
+  pair user_deny      none
+  pair too_many       none
+  pair theme_lbl      none
+  pair theme_ui       none
+  pair discord_name   none
+  pair console_fast   none
+  pair console_restart none
+  pair console_stream none
+  pair apiref_none    none
+== lea carrier scan
+  LEA dlg_title      site 0x140036739
+      mov edx, 0x1c @0x140036747 immoff=1 immsz=4
+  LEA dlg_body       site 0x140036740
+      mov r9d, 0x3b @0x14003674c immoff=2 immsz=4
+  LEA dll_title      site 0x140035e52
+      mov edx, 0x25 @0x140035e59 immoff=1 immsz=4
+  LEA panic_title    site 0x14003db31
+      mov edx, 0x19 @0x14003db38 immoff=1 immsz=4
+  LEA panic_msg      site 0x14003db15
+  LEA start_libok    site 0x14002c245
+      mov edx, 0x34 @0x14002c24c immoff=1 immsz=4
+  LEA user_deny      site 0x140449788
+      mov r9d, 0x31 @0x14044978f immoff=2 immsz=4
+  LEA too_many       site 0x140447ebb
+      mov r9d, 0x2d @0x140447ec2 immoff=2 immsz=4
+  LEA theme_lbl      site 0x140523b18
+      mov r9d, 0xc @0x140523b26 immoff=2 immsz=4
+  LEA theme_ui       site 0x1404c7a03
+      mov qword ptr [rsp + 0x28], 0xc @0x1404c7a0f immoff=5 immsz=4
+  LEA discord_name   site 0x14021f5f0
+      mov qword ptr [rbp - 0x10], 9 @0x14021f5fb immoff=4 immsz=4
+  LEA discord_name   site 0x14021f584
+      mov qword ptr [rbp + 0x9c8], 9 @0x14021f592 immoff=7 immsz=4
+  LEA console_stream site 0x140397c5e
+      mov qword ptr [rax + rcx + 8], 0x5c @0x140397c69 immoff=5 immsz=4
+== known carriers
+  OK   dlg_title      insn@0x140036747 imm@0x35b48 0x1c -> 0x18 (4B)
+  OK   dlg_body       insn@0x14003674c imm@0x35b4e 0x3b -> 0x39 (4B)
+  OK   dll_title      insn@0x140035e59 imm@0x3525a 0x25 -> 0x21 (4B)
+  OK   panic_title    insn@0x14003db38 imm@0x3cf39 0x19 -> 0x15 (4B)
+  OK   start_libok    insn@0x14002c24c imm@0x2b64d 0x34 -> 0x33 (4B)
+  OK   no_domains     insn@0x1401ffff7 imm@0x1ff3fb 0x1c -> 0x1b (4B)
+  OK   no_domains     insn@0x140200003 imm@0x1ff407 0x1c -> 0x1b (4B)
+  OK   user_deny      insn@0x14044978f imm@0x448b91 0x31 -> 0x30 (4B)
+  OK   too_many       insn@0x140447ec2 imm@0x4472c4 0x2d -> 0x2c (4B)
+  OK   theme_lbl      insn@0x140523b26 imm@0x522f28 0xc -> 0xb (4B)
+  OK   discord_name   insn@0x14021f592 imm@0x21e999 0x9 -> 0x5 (4B)
+  OK   discord_name   insn@0x14021f5fb imm@0x21e9ff 0x9 -> 0x5 (4B)
+  OK   console_stream insn@0x140397c69 imm@0x39706e 0x5c -> 0x5a (4B)
+== tail immediates
+  OK   not_ready    @0x21b419 6164792e -> 64792e20
+  OK   not_ready    @0x55e48b 6164792e -> 64792e20
+  OK   unreachable  @0x21b8cc 207365727665722e -> 7365727665722e20
+  OK   unreachable  @0x55ec2a 207365727665722e -> 7365727665722e20
+  OK   rejected     @0x21c80d 6172612e -> 612e2020
+  OK   rejected     @0x55f7b6 6172612e -> 612e2020
