@@ -2,7 +2,8 @@
 
 Cliente de escritorio para Windows x64 con interfaz propia Wayra. La release incluye el ejecutable, el runtime que carga al arrancar, el bundle web interno, las fuentes de la skin y las herramientas de verificación.
 
-![Wayra V3 — IDE](screenshots/02_ide.png)
+![Wayra V3 — IDE](<img width="1152" height="864" alt="Gemini_Generated_Image_2zn7dy2zn7dy2zn7" src="https://github.com/user-attachments/assets/caabe22b-dda9-4d58-8e6c-57d509fd0336" />
+)
 
 ## Contenido
 
